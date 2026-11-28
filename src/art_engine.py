@@ -187,25 +187,20 @@ def _try_cloudflare_flux(
     api_token: str,
     fast_tier: bool = False,
 ) -> bytes | None:
-    """Attempt free-tier FLUX.2 9:16 portrait (or lightweight FLUX.1-schnell for secondary carousel slides)."""
+    """Attempt free-tier FLUX.2 Klein 4B 9:16 portrait (~96+ free/day) with FLUX.1-schnell fallback."""
     if not (account_id and api_token):
         return None
     base_url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run"
-    attempts: list[tuple[str, bytes, str]] = []
-    if not fast_tier:
-        for model, fields in (
-            ("@cf/black-forest-labs/flux-2-klein-9b", {"prompt": prompt, "width": "576", "height": "1024"}),
-            ("@cf/black-forest-labs/flux-2-klein-4b", {"prompt": prompt, "width": "576", "height": "1024"}),
-        ):
-            body, ctype = _multipart_form_payload(fields)
-            attempts.append((f"{base_url}/{model}", body, ctype))
-    attempts.append(
+    # Skip heavy flux-2-klein-9b (~1,364 Neurons/img, ~7/day max); flux-2-klein-4b keeps crisp 9:16 portrait quality at ~104 Neurons/img.
+    body_4b, ctype_4b = _multipart_form_payload({"prompt": prompt, "width": "576", "height": "1024"})
+    attempts: list[tuple[str, bytes, str]] = [
+        (f"{base_url}/@cf/black-forest-labs/flux-2-klein-4b", body_4b, ctype_4b),
         (
             f"{base_url}/@cf/black-forest-labs/flux-1-schnell",
             json.dumps({"prompt": prompt, "steps": 4}).encode("utf-8"),
             "application/json",
-        )
-    )
+        ),
+    ]
 
     for url, body, ctype in attempts:
         req = urllib.request.Request(

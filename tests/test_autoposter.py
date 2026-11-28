@@ -162,7 +162,11 @@ class TestRenderingAndArt(unittest.TestCase):
         with mock.patch("urllib.request.urlopen", side_effect=fake_cf_open):
             out = _try_cloudflare_flux("cinematic cliff climber at sunrise", "acc123", "tok123")
             self.assertEqual(out, fake_png)
-            self.assertIn("flux-2-klein-9b", seen_cf_urls[0])
+            self.assertIn("flux-2-klein-4b", seen_cf_urls[0])
+            seen_cf_urls.clear()
+            out_fast = _try_cloudflare_flux("cinematic cliff climber at sunrise", "acc123", "tok123", fast_tier=True)
+            self.assertEqual(out_fast, fake_png)
+            self.assertIn("flux-2-klein-4b", seen_cf_urls[0])
 
         def fake_deepai_open(req, timeout=60):
             class Resp:
@@ -424,6 +428,13 @@ class TestComposioPublisher(unittest.TestCase):
             self.assertIsNotNone(custom_track)
             self.assertEqual(custom_track["source"], "custom")
             self.assertEqual(custom_track["path"], m4a)
+
+            # Repo music pool (3 custom + 9 CC0 trending) picks distinct tracks across 3 pages
+            real_picks = [
+                select_background_track("vibrant_magazine", seed=100 + i * 1009, allow_download=False, cache_dir=tmp_path)["path"]
+                for i in range(3)
+            ]
+            self.assertEqual(len(set(real_picks)), 3)
 
             img1 = tmp_path / "c1.jpg"
             img2 = tmp_path / "c2.jpg"
