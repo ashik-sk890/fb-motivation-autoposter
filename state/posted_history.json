@@ -39,7 +39,10 @@
     "17e1a1b2a81586b5",
     "7b22b7f332907a46",
     "b32af377203ab432",
-    "406c92fd1df58085"
+    "406c92fd1df58085",
+    "2e4948e8a7175237",
+    "16c29b3b016ff9a4",
+    "bb9b1ddb8eda7b0a"
   ],
   "posts": [
     {
@@ -721,6 +724,57 @@
           "id": "953433237701535"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-29T12:31:53.824831+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "2e4948e8a7175237",
+      "headline": "THE LOUDEST REVENGE IS TO SUCCEED IN TOTAL SILENCE WITHOUT EXPLANATION",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1649473496646887"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-29T12:32:27.823338+00:00",
+      "slot": 3,
+      "archetype_id": 20,
+      "archetype_name": "Watch How Quiet People Move",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "16c29b3b016ff9a4",
+      "headline": "THE LOUDEST VOICES IN THE ROOM ARE ALWAYS THE ONES CARRYING THE LEAST WEIGHT",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1844354890038238"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-29T12:33:02.395119+00:00",
+      "slot": 3,
+      "archetype_id": 41,
+      "archetype_name": "Cold Mornings Build Warm Futures",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "bb9b1ddb8eda7b0a",
+      "headline": "THE BITTER COLD OF YOUR MORNING HUSTLE FORGES THE UNBREAKABLE WARMTH OF TOMORROW",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2987521908270205"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -728,6 +782,7 @@
     "2026-11-28:s2",
     "2026-11-28:s3",
     "2026-11-29:s1",
-    "2026-11-29:s2"
+    "2026-11-29:s2",
+    "2026-11-29:s3"
   ]
 }
