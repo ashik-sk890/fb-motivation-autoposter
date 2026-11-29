@@ -217,6 +217,62 @@ class TestRenderingAndArt(unittest.TestCase):
         )
         self.assertIn("mix-blend-mode: multiply", html_ai)
 
+    def test_cloudflare_backup_first_and_fallback_on_429(self) -> None:
+        import base64
+        import io
+        import urllib.error
+        from unittest import mock
+
+        fake_png = b"\x89PNG\r\n\x1a\n" + b"0" * 16000
+        b64_png = base64.b64encode(fake_png).decode("ascii")
+
+        class FakeOkResp:
+            def read(self) -> bytes:
+                return json.dumps({"success": True, "result": {"image": b64_png}}).encode("utf-8")
+
+            def __enter__(self) -> "FakeOkResp":
+                return self
+
+            def __exit__(self, *args) -> None:
+                return None
+
+        cfg_dual = _test_config(
+            cloudflare_account_id="acc_primary",
+            cloudflare_api_token="tok_primary",
+            cloudflare_backup_account_id="acc_backup",
+            cloudflare_backup_api_token="tok_backup",
+        )
+
+        # Dedicated backup account is tried first and skips primary on success
+        seen_first: list[str] = []
+
+        def fake_backup_ok(req, timeout=75):
+            seen_first.append(req.full_url)
+            return FakeOkResp()
+
+        with mock.patch("urllib.request.urlopen", side_effect=fake_backup_ok):
+            uri, src = resolve_artwork_data_uri(cfg_dual, {}, seed=1, allow_remote_art=True)
+            self.assertEqual(src, "ai_image")
+            self.assertTrue(uri.startswith("data:image/png;base64,"))
+            self.assertEqual(len(seen_first), 1)
+            self.assertIn("/accounts/acc_backup/", seen_first[0])
+
+        # HTTP 429 on backup falls back cleanly to primary account
+        seen_fallback: list[str] = []
+
+        def fake_backup_429(req, timeout=75):
+            seen_fallback.append(req.full_url)
+            if "/accounts/acc_backup/" in req.full_url:
+                raise urllib.error.HTTPError(req.full_url, 429, "Too Many Requests", {}, io.BytesIO(b"rate limit"))
+            return FakeOkResp()
+
+        with mock.patch("urllib.request.urlopen", side_effect=fake_backup_429):
+            uri, src = resolve_artwork_data_uri(cfg_dual, {}, seed=2, allow_remote_art=True)
+            self.assertEqual(src, "ai_image")
+            self.assertTrue(uri.startswith("data:image/png;base64,"))
+            self.assertTrue(any("/accounts/acc_backup/" in u for u in seen_fallback))
+            self.assertIn("/accounts/acc_primary/", seen_fallback[-1])
+
     def test_multi_page_manifest_produces_distinct_posts_per_page(self) -> None:
         config = _test_config()
         pages = [

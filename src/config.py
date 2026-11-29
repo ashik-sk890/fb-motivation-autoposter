@@ -42,6 +42,8 @@ class AppConfig:
     image_height: int = 1920
     max_history_items: int = 4000
     require_ai_art: bool = False
+    cloudflare_backup_account_id: str = ""
+    cloudflare_backup_api_token: str = ""
 
     @classmethod
     def from_env(cls) -> "AppConfig":
@@ -74,4 +76,6 @@ class AppConfig:
             use_composio_fal=os.getenv("USE_COMPOSIO_FAL", "false").lower() == "true",
             public_media_base_url=explicit_base or auto_base,
             require_ai_art=os.getenv("REQUIRE_AI_ART", "false").lower() == "true",
+            cloudflare_backup_account_id=os.getenv("CLOUDFLARE_BACKUP_ACCOUNT_ID", "").strip(),
+            cloudflare_backup_api_token=os.getenv("CLOUDFLARE_BACKUP_API_TOKEN", "").strip(),
         )

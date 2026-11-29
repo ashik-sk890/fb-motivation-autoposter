@@ -181,6 +181,24 @@ def _multipart_form_payload(fields: dict[str, str]) -> tuple[bytes, str]:
     return b"".join(chunks), f"multipart/form-data; boundary={boundary}"
 
 
+def _try_cloudflare_accounts(
+    prompt: str,
+    accounts: list[tuple[str, str]],
+    fast_tier: bool = False,
+) -> bytes | None:
+    """Try configured Cloudflare accounts in priority order, deduplicating credentials."""
+    seen: set[tuple[str, str]] = set()
+    for account_id, api_token in accounts:
+        pair = (account_id.strip(), api_token.strip())
+        if not all(pair) or pair in seen:
+            continue
+        seen.add(pair)
+        image_bytes = _try_cloudflare_flux(prompt, pair[0], pair[1], fast_tier=fast_tier)
+        if image_bytes:
+            return image_bytes
+    return None
+
+
 def _try_cloudflare_flux(
     prompt: str,
     account_id: str,
@@ -846,7 +864,14 @@ def resolve_artwork_data_uri(
 
     if allow_remote_art:
         image_bytes = (
-            _try_cloudflare_flux(prompt, config.cloudflare_account_id, config.cloudflare_api_token, fast_tier=fast_tier)
+            _try_cloudflare_accounts(
+                prompt,
+                [
+                    (config.cloudflare_backup_account_id, config.cloudflare_backup_api_token),
+                    (config.cloudflare_account_id, config.cloudflare_api_token),
+                ],
+                fast_tier=fast_tier,
+            )
             or _try_deepai(prompt, config.deepai_api_key)
             or _try_gemini_imagen(prompt, config.gemini_api_key)
             or _try_huggingface(prompt, config.hf_token)
