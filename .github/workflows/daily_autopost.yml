@@ -76,12 +76,6 @@ jobs:
           path: ~/.cache/ms-playwright
           key: playwright-chromium-${{ hashFiles('requirements.txt') }}
 
-      - name: Cache CC0 OpenLo-Fi background music
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/openlofi
-          key: openlofi-cc0-v1
-
       - name: Ensure FFmpeg is available for video + music posts
         run: |
           if ! command -v ffmpeg >/dev/null 2>&1; then

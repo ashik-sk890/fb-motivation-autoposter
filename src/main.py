@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import secrets
 import sys
 import time
 from datetime import datetime, timezone
@@ -47,6 +48,7 @@ def _render_single_job(
     seed: int,
     extra_used_hashes: set[str],
     media_mode: str = "auto",
+    extra_used_music: set[Path] | None = None,
 ) -> dict[str, Any]:
     """Generate unique content and render card assets for one target Facebook Page."""
     plan = build_post_plan(
@@ -115,8 +117,11 @@ def _render_single_job(
             layout_style=primary_style,
             seed=seed,
             allow_download=allow_remote_art,
+            exclude_paths=extra_used_music,
         )
         audio_path = Path(track["path"]) if track else None
+        if extra_used_music is not None and audio_path is not None:
+            extra_used_music.add(audio_path)
         if track:
             music_meta = {
                 "title": track["title"],
@@ -183,8 +188,9 @@ def generate_and_render(
         else:
             pages = [{"id": config.facebook_page_id or "preview", "name": config.brand_name}]
 
-    base_seed = seed if seed is not None else int(time.time() * 1000)
+    base_seed = seed if seed is not None else secrets.randbits(48)
     extra_used_hashes: set[str] = set()
+    extra_used_music: set[Path] = set()
     jobs: list[dict[str, Any]] = []
 
     for page_idx, page in enumerate(pages):
@@ -198,6 +204,7 @@ def generate_and_render(
             seed=base_seed + page_idx * 1009,
             extra_used_hashes=extra_used_hashes,
             media_mode=media_mode,
+            extra_used_music=extra_used_music,
         )
         job["account"] = page.get("account", "")
         jobs.append(job)

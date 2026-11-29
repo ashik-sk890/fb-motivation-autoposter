@@ -485,11 +485,30 @@ class TestComposioPublisher(unittest.TestCase):
             self.assertEqual(custom_track["source"], "custom")
             self.assertEqual(custom_track["path"], m4a)
 
-            # Repo music pool (3 custom + 9 CC0 trending) picks distinct tracks across 3 pages
-            real_picks = [
-                select_background_track("vibrant_magazine", seed=100 + i * 1009, allow_download=False, cache_dir=tmp_path)["path"]
-                for i in range(3)
-            ]
+            # Repo music pool holds only the 7 user-provided custom tracks and picks randomly without collisions across pages
+            from src.music_engine import CUSTOM_MUSIC_DIR, _list_audio_files
+
+            repo_tracks = _list_audio_files(CUSTOM_MUSIC_DIR)
+            self.assertEqual([p.name for p in repo_tracks], [f"fb_trending_{i}.m4a" for i in range(1, 8)])
+
+            sampled = {
+                select_background_track("vibrant_magazine", seed=i, allow_download=False, cache_dir=tmp_path)["path"].name
+                for i in range(60)
+            }
+            self.assertEqual(sampled, {f"fb_trending_{i}.m4a" for i in range(1, 8)})
+
+            excluded: set[Path] = set()
+            real_picks: list[Path] = []
+            for i in range(3):
+                picked = select_background_track(
+                    "vibrant_magazine",
+                    seed=100 + i * 1009,
+                    allow_download=False,
+                    cache_dir=tmp_path,
+                    exclude_paths=excluded,
+                )["path"]
+                excluded.add(picked)
+                real_picks.append(picked)
             self.assertEqual(len(set(real_picks)), 3)
 
             img1 = tmp_path / "c1.jpg"

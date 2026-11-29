@@ -102,15 +102,18 @@ def select_background_track(
     allow_download: bool = True,
     cache_dir: Path | None = None,
     custom_dir: Path = CUSTOM_MUSIC_DIR,
+    exclude_paths: set[Path] | None = None,
 ) -> dict[str, Any] | None:
-    """Select custom user audio first (guaranteed every post) or mood-matched CC0 OpenLo-Fi."""
+    """Select randomly from user custom tracks first, or mood-matched CC0 OpenLo-Fi fallback."""
     rng = random.Random(seed)
     preferred_cats = LAYOUT_TO_CATEGORIES.get(layout_style, ("late-night", "ambient-lofi"))
+    excluded = exclude_paths or set()
     custom_tracks = _list_audio_files(custom_dir)
     if custom_tracks:
         mood_custom = [p for p in custom_tracks if p.parent.name in preferred_cats]
         pool = mood_custom or custom_tracks
-        chosen = pool[seed % len(pool)] if len(pool) > 1 else pool[0]
+        available = [p for p in pool if p not in excluded] or pool
+        chosen = rng.choice(available)
         return {
             "path": chosen,
             "title": chosen.stem.replace("-", " ").replace("_", " ").title(),
