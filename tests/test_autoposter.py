@@ -100,6 +100,32 @@ class TestContentAndData(unittest.TestCase):
             dt = datetime(2026, 11, 27, hour, 30, tzinfo=timezone.utc)
             self.assertEqual(resolve_slot("auto", utc_now=dt), slot)
 
+    def test_llm_preserves_sentence_case_for_story_quotes(self) -> None:
+        from unittest import mock
+
+        sample_llm = {
+            "caption": "Watch both hands carefully.",
+            "lead": "quiet truths",
+            "hash": "sentcase1",
+            "slides": [
+                {
+                    "quote": "Kindness with conditions.",
+                    "accent": "conditions.",
+                    "badge": "",
+                    "visual_theme": "dark_lion",
+                    "image_prompt": "Black ink sketch on crisp white paper.",
+                }
+            ],
+        }
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            mock.patch("src.content_engine._generate_via_llm", return_value=sample_llm),
+        ):
+            plan = build_post_plan(_test_config(), slot=1, seed=9, history_path=Path(tmp) / "hist.json")
+            self.assertEqual(plan.slides[0].quote, "Kindness with conditions.")
+            self.assertEqual(plan.slides[0].accent, "conditions.")
+            self.assertEqual(plan.slides[0].badge, "")
+
 
 class TestRenderingAndArt(unittest.TestCase):
     def test_all_modern_visual_styles_render_valid_svg_and_html(self) -> None:
@@ -585,13 +611,17 @@ class TestComposioPublisher(unittest.TestCase):
             all_three = resolve_target_pages(_test_config(facebook_page_id="all"))
             self.assertEqual([p["id"] for p in all_three], ["1443084575557354", "1423121790882352", "237094056146383"])
 
-        self.assertIn("mask", _infer_metaphor_prompt("NEVER TRUST FAKE FRIENDS BEHIND KIND WORDS").lower())
-        self.assertIn("dome", _infer_metaphor_prompt("PROTECT YOUR PEACE AND IGNORE TOXIC NOISE").lower())
+        self.assertIn("white background", _infer_metaphor_prompt("NEVER TRUST FAKE FRIENDS BEHIND KIND WORDS").lower())
+        self.assertIn("white paper", _infer_metaphor_prompt("PROTECT YOUR PEACE AND IGNORE TOXIC NOISE").lower())
 
-        slide = SlideContent("NEVER LOOK BACK.", "LOOK BACK.", "", "dark_lion")
-        html_anime = build_card_html(_test_config(), slide, "data:image/png;base64,AA", page_brand="Anime kid Story")
-        self.assertIn(">AKS<", html_anime)
-        self.assertIn(">@animekidstory<", html_anime)
+        slide = SlideContent("Sometimes you have to walk alone.", "walk alone.", "", "lone_wolf")
+        html_sketch = build_card_html(_test_config(), slide, "data:image/png;base64,AA", layout_style="saffron_editorial", page_brand="Anime kid Story", is_ai_art=True)
+        self.assertIn(">@animekidstory<", html_sketch)
+        self.assertIn("mix-blend-mode: multiply", html_sketch)
+
+        html_sky = build_card_html(_test_config(), slide, "data:image/png;base64,AA", layout_style="pastel_viral", page_brand="Anime kid Story")
+        self.assertIn(">AKS<", html_sky)
+        self.assertIn(">@animekidstory<", html_sky)
 
     def test_publish_manifest_jobs_paces_pages_with_delay(self) -> None:
         from unittest import mock

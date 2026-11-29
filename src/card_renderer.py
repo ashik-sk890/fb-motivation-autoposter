@@ -1,4 +1,4 @@
-"""Modern multi-style HTML/CSS + Playwright/Pillow renderer matching viral Facebook cards."""
+"""Viral Facebook Reels sketchbook, parchment, yellow ink, and anime story HTML/Playwright renderer."""
 
 from __future__ import annotations
 
@@ -9,6 +9,40 @@ from typing import Any
 from src.art_engine import resolve_artwork_data_uri
 from src.config import AppConfig
 from src.content_engine import SlideContent
+
+
+_PAPER_NOISE_URI = (
+    "data:image/svg+xml;utf8,"
+    "<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'>"
+    "<filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/></filter>"
+    "<rect width='220' height='220' filter='url(%23n)' opacity='0.14'/></svg>"
+)
+
+_RED_SWOOSH_SVG = (
+    '<svg viewBox="0 0 360 18" width="320" height="16" style="display:block;margin:14px auto 0;overflow:visible;">'
+    '<path d="M 10 11 Q 180 2 350 10" stroke="#dc2626" stroke-width="4.5" fill="none" stroke-linecap="round" opacity="0.88"/>'
+    '</svg>'
+)
+
+_INK_SLASH_SVG = (
+    '<svg viewBox="0 0 380 22" width="340" height="20" style="display:block;margin:18px auto 0;overflow:visible;">'
+    '<path d="M 8 14 Q 190 3 372 13" stroke="#1c1917" stroke-width="3.6" fill="none" stroke-linecap="round" opacity="0.85"/>'
+    '<circle cx="190" cy="8" r="4" fill="#991b1b" opacity="0.9"/>'
+    '</svg>'
+)
+
+_TWIG_CORNER_SVG = (
+    '<svg viewBox="0 0 260 240" width="240" height="220" '
+    'style="position:absolute;top:0;left:0;pointer-events:none;opacity:0.78;">'
+    '<g stroke="#1c1917" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">'
+    '<path d="M -8 18 C 52 55 112 95 196 118"/>'
+    '<path d="M 55 56 C 74 28 96 18 118 20 C 100 44 80 56 55 56 Z" fill="rgba(28,25,23,0.08)"/>'
+    '<path d="M 105 85 C 122 54 148 42 172 46 C 154 70 132 82 105 85 Z" fill="rgba(28,25,23,0.08)"/>'
+    '<path d="M 84 74 C 68 104 42 122 18 124 C 36 98 60 80 84 74 Z" fill="rgba(28,25,23,0.08)"/>'
+    '<path d="M 148 103 C 142 136 122 158 98 168 C 110 138 128 116 148 103 Z" fill="rgba(28,25,23,0.08)"/>'
+    '<path d="M 186 115 C 204 94 226 88 242 94 C 228 112 208 118 186 115 Z" fill="rgba(28,25,23,0.08)"/>'
+    '</g></svg>'
+)
 
 
 def _highlight_html(text: str, accent_phrase: str, highlight_class: str = "accent") -> str:
@@ -24,12 +58,12 @@ def _highlight_html(text: str, accent_phrase: str, highlight_class: str = "accen
     return html.escape(clean_text)
 
 
-def _scale_font(text: str, large: int = 58, medium: int = 48, compact: int = 40) -> int:
-    """Choose responsive font size based on quote character length."""
+def _scale_font(text: str, large: int = 66, medium: int = 54, compact: int = 44) -> int:
+    """Choose responsive font size tuned for top-of-Reel readability."""
     n = len(text.strip())
-    if n <= 54:
+    if n <= 36:
         return large
-    if n <= 92:
+    if n <= 68:
         return medium
     return compact
 
@@ -48,17 +82,90 @@ def _derive_page_branding(config: AppConfig, page_brand: str | None) -> tuple[st
     return effective_name, config.brand_monogram, config.brand_handle
 
 
+def _render_paper_sketch_template(
+    *,
+    slide: SlideContent,
+    art_uri: str,
+    handle: str,
+    badge: str,
+    is_ai_art: bool,
+    bg_css: str,
+    vignette_css: str,
+    font_link: str,
+    quote_font: str,
+    text_color: str,
+    accent_color: str,
+    accent_underline_css: str,
+    underline_svg: str,
+    show_twig: bool = False,
+) -> str:
+    """Render shared paper-cardstock layout cleanly across sketchbook, parchment, and yellow themes."""
+    quote_txt = slide.quote.strip()
+    q_html = _highlight_html(quote_txt, slide.accent, "key-accent")
+    font_px = _scale_font(quote_txt, large=72, medium=58, compact=48)
+    badge_html = f'<div class="slide-num">{badge}</div>' if badge else ""
+    twig_html = _TWIG_CORNER_SVG if show_twig else ""
+
+    if is_ai_art:
+        art_css = (
+            f'.art-layer {{ position: absolute; left: 0; right: 0; top: 320px; bottom: 0; '
+            f'background: url("{art_uri}") center bottom / cover no-repeat; '
+            f'mix-blend-mode: multiply; filter: contrast(1.26) brightness(1.09); '
+            f'-webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 14%, black 28%, black 92%, transparent 100%); '
+            f'mask-image: linear-gradient(to bottom, transparent 0%, transparent 14%, black 28%, black 92%, transparent 100%); }}'
+        )
+        art_div = '<div class="art-layer"></div>'
+    else:
+        art_css = (
+            f'.art-layer {{ position: absolute; left: 0; right: 0; top: 340px; bottom: 0; '
+            f'background: url("{art_uri}") center bottom / cover no-repeat; '
+            f'mix-blend-mode: multiply; opacity: 0.92; }}'
+        )
+        art_div = '<div class="art-layer"></div>'
+
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" />
+<meta name="viewport" content="width=1080, initial-scale=1.0" />
+{font_link}
+<style>
+  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
+  html, body {{ width: 1080px; height: 1920px; overflow: hidden; color: {text_color}; }}
+  .card {{ position: relative; width: 1080px; height: 1920px; background: {bg_css}; }}
+  .grain {{ position: absolute; inset: 0; background-image: url("{_PAPER_NOISE_URI}"); opacity: 0.55; pointer-events: none; }}
+  .vignette {{ position: absolute; inset: 0; pointer-events: none; {vignette_css} }}
+  {art_css}
+  .top-text {{ position: absolute; top: 145px; left: 82px; right: 82px; text-align: center; z-index: 3; }}
+  .slide-num {{ display: inline-block; margin-bottom: 14px; font-family: 'Lora', Georgia, serif; font-size: 23px; font-weight: 700; letter-spacing: 3px; color: {accent_color}; opacity: 0.9; }}
+  .quote {{ font-family: {quote_font}; font-size: {font_px}px; line-height: 1.24; font-weight: 700; color: {text_color}; letter-spacing: 0.2px; }}
+  .key-accent {{ color: {accent_color}; {accent_underline_css} }}
+  .sig {{ position: absolute; left: 68px; bottom: 235px; z-index: 3; font-family: 'Caveat', 'Lora', cursive, serif; font-size: 30px; font-weight: 700; color: {text_color}; opacity: 0.62; }}
+</style></head><body>
+  <div class="card">
+    <div class="grain"></div>
+    {twig_html}
+    {art_div}
+    <div class="vignette"></div>
+    <div class="top-text">
+      {badge_html}
+      <div class="quote">{q_html}</div>
+      {underline_svg}
+    </div>
+    <div class="sig">{handle}</div>
+  </div>
+</body></html>"""
+
+
 def build_card_html(
     config: AppConfig,
     slide: SlideContent,
     artwork_data_uri: str,
-    accent_color: str = "#FF3B30",
-    layout_style: str = "monochrome_alpha",
-    svg_motif: str = "lion",
+    accent_color: str = "#991B1B",
+    layout_style: str = "saffron_editorial",
+    svg_motif: str = "sunburst_peak",
     page_brand: str | None = None,
     is_ai_art: bool = False,
 ) -> str:
-    """Render self-contained 1080x1350 HTML tailored to one of 6 modern viral visual styles."""
+    """Render self-contained 1080x1920 HTML tuned cleanly to viral Facebook Reels reference aesthetics."""
     raw_brand, raw_mono, raw_handle = _derive_page_branding(config, page_brand)
     brand_label = html.escape(raw_brand)
     handle = html.escape(raw_handle)
@@ -66,360 +173,150 @@ def build_card_html(
     badge = html.escape(slide.badge)
 
     if layout_style == "paper_sketch":
-        return _tpl_paper_sketch(slide, artwork_data_uri, brand_label, badge, is_ai_art=is_ai_art)
-    if layout_style == "sunrise_metaphor":
-        return _tpl_sunrise_metaphor(slide, artwork_data_uri, brand_label, badge)
-    if layout_style == "saffron_editorial":
-        return _tpl_saffron_editorial(slide, artwork_data_uri, brand_label, badge, is_ai_art=is_ai_art)
-    if layout_style == "cartoon_metaphor":
-        return _tpl_cartoon_metaphor(slide, artwork_data_uri, brand_label, badge)
-    if layout_style == "pastel_viral":
-        return _tpl_pastel_viral(slide, artwork_data_uri, brand_label, monogram, handle, badge, accent_color)
-    if layout_style == "vibrant_magazine":
-        return _tpl_vibrant_magazine(slide, artwork_data_uri, brand_label, monogram, handle, badge, accent_color)
-    if layout_style == "gold_spotlight":
-        return _tpl_gold_spotlight(slide, artwork_data_uri, brand_label, monogram, handle, badge, svg_motif)
-    return _tpl_monochrome_alpha(slide, artwork_data_uri, accent_color, monogram, handle, badge)
+        return _tpl_paper_sketch(slide, artwork_data_uri, handle, badge, is_ai_art=is_ai_art)
+    if layout_style in ("cartoon_metaphor", "vibrant_magazine"):
+        return _tpl_electric_yellow_ink(slide, artwork_data_uri, handle, badge, is_ai_art=is_ai_art)
+    if layout_style in ("sunrise_metaphor", "gold_spotlight"):
+        return _tpl_sepia_story_noir(slide, artwork_data_uri, handle, badge)
+    if layout_style in ("pastel_viral", "monochrome_alpha"):
+        return _tpl_sky_horizon(slide, artwork_data_uri, brand_label, monogram, handle, badge)
+    return _tpl_saffron_editorial(slide, artwork_data_uri, handle, badge, is_ai_art=is_ai_art)
 
 
-def _tpl_paper_sketch(slide: SlideContent, art_uri: str, brand: str, badge: str, is_ai_art: bool = False) -> str:
-    """Full-screen 9:16 sketchbook paper + dark handwritten/serif ink + crimson swoosh."""
-    quote_txt = slide.quote.strip().title() if len(slide.quote) > 35 else slide.quote.strip()
-    q_html = _highlight_html(quote_txt, slide.accent, "red-accent")
-    font_px = _scale_font(quote_txt, large=64, medium=54, compact=46)
-    badge_html = f'<div class="pill">{badge}</div>' if badge else ""
-    art_layer_css = (
-        f'.art-inset {{ position: absolute; left: 24px; right: 24px; top: 580px; bottom: 210px; background: url("{art_uri}") center/112% no-repeat; mix-blend-mode: multiply; filter: contrast(1.22) brightness(1.08); -webkit-mask-image: radial-gradient(ellipse 66% 64% at 50% 50%, black 52%, transparent 92%); mask-image: radial-gradient(ellipse 66% 64% at 50% 50%, black 52%, transparent 92%); }}'
-        if is_ai_art
-        else f'.card {{ background: #faf6ee url("{art_uri}") center/cover no-repeat; }}'
+def _tpl_paper_sketch(slide: SlideContent, art_uri: str, handle: str, badge: str, is_ai_art: bool = False) -> str:
+    """Crisp off-white watercolor sketchbook + hanging botanical twig + handwritten crimson script."""
+    return _render_paper_sketch_template(
+        slide=slide,
+        art_uri=art_uri,
+        handle=handle,
+        badge=badge,
+        is_ai_art=is_ai_art,
+        bg_css="radial-gradient(circle at 50% 44%, #fcfaf6 48%, #ebe5d8 100%)",
+        vignette_css="box-shadow: inset 0 0 90px rgba(87, 83, 78, 0.14);",
+        font_link='<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Lora:wght@600;700&family=Patrick+Hand&display=swap" rel="stylesheet" />',
+        quote_font="'Caveat', 'Patrick Hand', cursive",
+        text_color="#18181b",
+        accent_color="#dc2626",
+        accent_underline_css="text-decoration: underline; text-decoration-color: rgba(220,38,38,0.8); text-underline-offset: 8px; text-decoration-thickness: 4px;",
+        underline_svg=_RED_SWOOSH_SVG,
+        show_twig=True,
     )
-    art_div = '<div class="art-inset"></div>' if is_ai_art else ""
+
+
+def _tpl_saffron_editorial(slide: SlideContent, art_uri: str, handle: str, badge: str, is_ai_art: bool = False) -> str:
+    """Warm golden/kraft aged parchment ink illustration with burnt vignette & classic editorial serif."""
+    use_kraft = (sum(ord(c) for c in slide.quote) % 2) == 1
+    bg_css = (
+        "radial-gradient(circle at 50% 42%, #e6bc7c 0%, #d29c56 64%, #b57b36 100%)"
+        if use_kraft
+        else "radial-gradient(circle at 50% 42%, #f9df8a 0%, #efc254 58%, #cf952c 100%)"
+    )
+    return _render_paper_sketch_template(
+        slide=slide,
+        art_uri=art_uri,
+        handle=handle,
+        badge=badge,
+        is_ai_art=is_ai_art,
+        bg_css=bg_css,
+        vignette_css="box-shadow: inset 0 0 130px rgba(68, 38, 12, 0.34);",
+        font_link='<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Lora:wght@600;700&display=swap" rel="stylesheet" />',
+        quote_font="'Playfair Display', 'Lora', Georgia, serif",
+        text_color="#16110d",
+        accent_color="#991b1b",
+        accent_underline_css="",
+        underline_svg=_INK_SLASH_SVG,
+        show_twig=False,
+    )
+
+
+def _tpl_electric_yellow_ink(slide: SlideContent, art_uri: str, handle: str, badge: str, is_ai_art: bool = False) -> str:
+    """Electric canary yellow cardstock + bold high-contrast black/crimson serif + sharp ink drawing."""
+    return _render_paper_sketch_template(
+        slide=slide,
+        art_uri=art_uri,
+        handle=handle,
+        badge=badge,
+        is_ai_art=is_ai_art,
+        bg_css="linear-gradient(170deg, #fef03b 0%, #facc15 68%, #eab308 100%)",
+        vignette_css="box-shadow: inset 0 0 85px rgba(120, 80, 0, 0.16);",
+        font_link='<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Playfair+Display:wght@700;800&family=Lora:wght@700&display=swap" rel="stylesheet" />',
+        quote_font="'Playfair Display', 'Lora', Georgia, serif",
+        text_color="#111111",
+        accent_color="#991b1b",
+        accent_underline_css="",
+        underline_svg=_RED_SWOOSH_SVG,
+        show_twig=False,
+    )
+
+
+def _tpl_sepia_story_noir(slide: SlideContent, art_uri: str, handle: str, badge: str) -> str:
+    """Sepia anime-sketch storytelling card with clean warm parchment sky wash at top for dark ink serif."""
+    quote_txt = slide.quote.strip()
+    q_html = _highlight_html(quote_txt, slide.accent, "crimson")
+    font_px = _scale_font(quote_txt, large=68, medium=56, compact=46)
+    badge_html = f'<div class="slide-num">{badge}</div>' if badge else ""
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8" />
 <meta name="viewport" content="width=1080, initial-scale=1.0" />
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,600&family=Patrick+Hand&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Lora:wght@700&display=swap" rel="stylesheet" />
 <style>
   * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-  html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #faf6ee; font-family: 'Patrick Hand', 'Lora', Georgia, serif; color: #18181b; }}
-  .card {{ position: relative; width: 1080px; height: 1920px; background: radial-gradient(circle at 50% 45%, #fffdf8 52%, #efe8d8 100%); }}
-  {art_layer_css}
-  .top-text {{ position: absolute; top: 195px; left: 76px; right: 76px; text-align: center; }}
-  .pill {{ display: inline-block; margin-bottom: 18px; padding: 6px 22px; border: 2px solid #dc2626; border-radius: 999px; color: #dc2626; font-family: Arial, sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 3px; }}
-  .quote {{ font-size: {font_px}px; line-height: 1.28; font-weight: 600; color: #1c1917; letter-spacing: 0.4px; }}
-  .red-accent {{ color: #dc2626; text-decoration: underline; text-decoration-color: rgba(220,38,38,0.72); text-underline-offset: 10px; text-decoration-thickness: 4px; }}
-  .divider {{ margin: 30px auto 0; width: 280px; height: 18px; display: flex; align-items: center; justify-content: center; gap: 12px; color: #44403c; font-size: 20px; }}
-  .line {{ flex: 1; height: 2px; background: #44403c; opacity: 0.55; }}
-  .brand {{ position: absolute; bottom: 185px; left: 0; right: 0; text-align: center; font-family: 'Lora', Georgia, serif; font-size: 22px; color: #44403c; letter-spacing: 1px; opacity: 0.8; }}
+  html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #dfd1b8; color: #19120c; }}
+  .card {{ position: relative; width: 1080px; height: 1920px; background: #dfd1b8 url("{art_uri}") center bottom/cover no-repeat; }}
+  .sky-wash {{ position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(226,208,176,0.95) 0%, rgba(226,208,176,0.88) 25%, rgba(226,208,176,0.35) 39%, transparent 52%); }}
+  .top-text {{ position: absolute; top: 145px; left: 82px; right: 82px; text-align: center; }}
+  .slide-num {{ margin-bottom: 12px; font-family: 'Lora', serif; font-size: 22px; font-weight: 700; letter-spacing: 3px; color: #991b1b; }}
+  .quote {{ font-family: 'Playfair Display', 'Lora', Georgia, serif; font-style: italic; font-size: {font_px}px; line-height: 1.24; font-weight: 800; color: #1a120b; text-shadow: 0 2px 14px rgba(238,224,198,0.85); }}
+  .crimson {{ color: #991b1b; }}
+  .sig {{ position: absolute; left: 68px; bottom: 235px; font-family: 'Caveat', cursive; font-size: 29px; font-weight: 700; color: rgba(255,255,255,0.78); text-shadow: 0 2px 10px rgba(0,0,0,0.85); }}
 </style></head><body>
   <div class="card">
-    {art_div}
+    <div class="sky-wash"></div>
     <div class="top-text">
       {badge_html}
       <div class="quote">{q_html}</div>
-      <div class="divider"><span class="line"></span><span>◆</span><span class="line"></span></div>
+      {_INK_SLASH_SVG}
     </div>
-    <div class="brand">{brand}</div>
+    <div class="sig">{handle}</div>
   </div>
 </body></html>"""
 
 
-def _tpl_sunrise_metaphor(slide: SlideContent, art_uri: str, brand: str, badge: str) -> str:
-    """Full-bleed 9:16 golden sunrise cinema poster above Facebook Reels caption zone."""
-    headline = badge or "TRUTH"
-    body_text = slide.quote.strip().upper()
-    q_html = _highlight_html(body_text, slide.accent, "sun-accent")
-    font_px = _scale_font(body_text, large=56, medium=48, compact=41)
+def _tpl_sky_horizon(
+    slide: SlideContent,
+    art_uri: str,
+    brand: str,
+    monogram: str,
+    handle: str,
+    badge: str,
+) -> str:
+    """Clean serene twilight horizon with open sky typography and zero heavy overlays."""
+    quote_txt = slide.quote.strip()
+    q_html = _highlight_html(quote_txt, slide.accent, "sky-accent")
+    font_px = _scale_font(quote_txt, large=62, medium=52, compact=44)
+    badge_html = f'<div class="slide-num">{badge}</div>' if badge else ""
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8" />
 <meta name="viewport" content="width=1080, initial-scale=1.0" />
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@700;900&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Inter:wght@500;600&display=swap" rel="stylesheet" />
 <style>
   * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-  html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #0a0c14; font-family: 'Montserrat', Arial, sans-serif; color: #ffffff; }}
-  .card {{ position: relative; width: 1080px; height: 1920px; background: #0a0c14 url("{art_uri}") center center/cover no-repeat; }}
-  .scrim {{ position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(8,10,18,0.12) 0%, rgba(8,10,18,0.0) 18%, rgba(8,10,18,0.0) 46%, rgba(8,10,18,0.78) 68%, rgba(6,8,14,0.96) 100%); }}
-  .panel {{ position: absolute; left: 58px; right: 118px; bottom: 385px; display: flex; flex-direction: column; align-items: flex-start; }}
-  .headline {{ padding: 7px 22px; border-radius: 999px; background: #ef4444; color: #ffffff; font-size: 19px; font-weight: 900; letter-spacing: 3px; margin-bottom: 18px; }}
-  .quote {{ font-family: 'Anton', 'Montserrat', sans-serif; font-size: {font_px + 4}px; line-height: 1.16; letter-spacing: 0.8px; color: #ffffff; text-shadow: 0 6px 24px rgba(0,0,0,0.95); }}
-  .sun-accent {{ color: #fde047; }}
-  .brand {{ margin-top: 18px; font-size: 18px; font-weight: 800; letter-spacing: 2.5px; text-transform: uppercase; color: rgba(255,255,255,0.88); }}
+  html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #1e293b; color: #0f172a; }}
+  .card {{ position: relative; width: 1080px; height: 1920px; background: #1e293b url("{art_uri}") center bottom/cover no-repeat; }}
+  .mist {{ position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(226,232,240,0.52) 0%, rgba(226,232,240,0.34) 36%, transparent 56%); }}
+  .top-text {{ position: absolute; top: 230px; left: 86px; right: 86px; text-align: center; }}
+  .slide-num {{ margin-bottom: 12px; font-family: 'Inter', sans-serif; font-size: 20px; font-weight: 600; letter-spacing: 3px; color: #0f172a; opacity: 0.85; }}
+  .quote {{ font-family: 'Lora', 'Inter', Georgia, sans-serif; font-size: {font_px}px; line-height: 1.32; font-weight: 600; color: #0f172a; text-shadow: 0 2px 18px rgba(255,255,255,0.68); }}
+  .sky-accent {{ color: #991b1b; }}
+  .sig {{ position: absolute; left: 68px; bottom: 235px; font-family: 'Inter', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: 1px; color: rgba(255,255,255,0.82); text-shadow: 0 2px 10px rgba(0,0,0,0.85); }}
 </style></head><body>
   <div class="card">
-    <div class="scrim"></div>
-    <div class="panel">
-      <div class="headline">{headline}</div>
-      <div class="quote">{q_html}</div>
-      <div class="brand">{brand}</div>
-    </div>
-  </div>
-</body></html>"""
-
-
-def _tpl_saffron_editorial(slide: SlideContent, art_uri: str, brand: str, badge: str, is_ai_art: bool = False) -> str:
-    """Full-screen 9:16 vibrant saffron editorial ink canvas."""
-    quote_txt = slide.quote.strip().capitalize()
-    q_html = _highlight_html(quote_txt, slide.accent, "ink-emphasis")
-    font_px = _scale_font(quote_txt, large=64, medium=54, compact=46)
-    badge_html = f'<div class="pill">{badge}</div>' if badge else ""
-    art_layer_css = (
-        f'.art-inset {{ position: absolute; left: 32px; right: 32px; top: 610px; bottom: 180px; background: url("{art_uri}") center bottom/contain no-repeat; mix-blend-mode: multiply; filter: contrast(1.2) brightness(1.07); -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 20%, black 100%); mask-image: linear-gradient(to bottom, transparent 0%, black 20%, black 100%); }}'
-        if is_ai_art
-        else f'.card {{ background: #f59e0b url("{art_uri}") center/cover no-repeat; }}'
-    )
-    art_div = '<div class="art-inset"></div>' if is_ai_art else ""
-    return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8" />
-<meta name="viewport" content="width=1080, initial-scale=1.0" />
-<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&display=swap" rel="stylesheet" />
-<style>
-  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-  html, body {{ width: 1080px; height: 1920px; overflow: hidden; font-family: 'Lora', Georgia, serif; }}
-  .card {{ position: relative; width: 1080px; height: 1920px; background: radial-gradient(circle at 50% 42%, #fde047 0%, #fbbf24 52%, #f59e0b 100%); }}
-  {art_layer_css}
-  .top-text {{ position: absolute; top: 205px; left: 78px; right: 78px; text-align: center; }}
-  .pill {{ display: inline-block; margin-bottom: 16px; padding: 6px 20px; border: 2px solid #111111; border-radius: 999px; font-family: Arial, sans-serif; font-weight: 800; font-size: 19px; letter-spacing: 3px; color: #111111; }}
-  .quote {{ font-size: {font_px}px; line-height: 1.26; font-weight: 700; color: #111111; text-shadow: 0 2px 14px rgba(251,191,36,0.55); }}
-  .ink-emphasis {{ text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 8px; }}
-  .sig {{ position: absolute; left: 60px; bottom: 205px; font-style: italic; font-size: 20px; font-weight: 700; color: #111111; background: rgba(251, 191, 36, 0.9); padding: 5px 16px; border-radius: 999px; }}
-</style></head><body>
-  <div class="card">
-    {art_div}
+    <div class="mist"></div>
     <div class="top-text">
       {badge_html}
       <div class="quote">{q_html}</div>
     </div>
-    <div class="sig">{brand}</div>
-  </div>
-</body></html>"""
-
-
-def _tpl_cartoon_metaphor(slide: SlideContent, art_uri: str, brand: str, badge: str) -> str:
-    """Full-bleed 9:16 Pixar/Shinkai 3D animated cinema poster with edge-free Reels typography."""
-    quote_txt = slide.quote.strip().upper()
-    q_html = _highlight_html(quote_txt, slide.accent, "blue-accent")
-    font_px = _scale_font(quote_txt, large=56, medium=48, compact=41)
-    badge_html = f'<div class="pill">{badge}</div>' if badge else '<div class="pill">INSIGHT</div>'
-    return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8" />
-<meta name="viewport" content="width=1080, initial-scale=1.0" />
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@700;900&display=swap" rel="stylesheet" />
-<style>
-  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-  html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #0a101d; font-family: 'Montserrat', Arial, sans-serif; color: #ffffff; }}
-  .card {{ position: relative; width: 1080px; height: 1920px; background: #0a101d url("{art_uri}") center center/cover no-repeat; }}
-  .scrim {{ position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(10,16,29,0.12) 0%, rgba(10,16,29,0.0) 18%, rgba(10,16,29,0.0) 46%, rgba(10,16,29,0.78) 68%, rgba(7,11,20,0.96) 100%); }}
-  .banner {{ position: absolute; bottom: 385px; left: 58px; right: 118px; display: flex; flex-direction: column; align-items: flex-start; }}
-  .pill {{ display: inline-block; margin-bottom: 16px; padding: 7px 20px; background: #0284c7; color: #ffffff; border-radius: 999px; font-size: 18px; font-weight: 900; letter-spacing: 3px; }}
-  .quote {{ font-family: 'Anton', 'Montserrat', sans-serif; font-size: {font_px + 4}px; line-height: 1.16; letter-spacing: 0.8px; color: #ffffff; text-shadow: 0 6px 26px rgba(0,0,0,0.95); }}
-  .blue-accent {{ color: #fde047; }}
-  .brand {{ margin-top: 18px; font-size: 18px; font-weight: 800; letter-spacing: 2.5px; text-transform: uppercase; color: rgba(255,255,255,0.88); }}
-</style></head><body>
-  <div class="card">
-    <div class="scrim"></div>
-    <div class="banner">
-      {badge_html}
-      <div class="quote">{q_html}</div>
-      <div class="brand">{brand}</div>
-    </div>
-  </div>
-</body></html>"""
-
-
-def _tpl_pastel_viral(
-    slide: SlideContent,
-    art_uri: str,
-    brand: str,
-    monogram: str,
-    handle: str,
-    badge: str,
-    accent_color: str,
-) -> str:
-    """Full-bleed 9:16 edge-to-edge cinematic scene with glowing highlights & Reels-safe typography."""
-    quote_txt = slide.quote.strip().upper()
-    q_html = _highlight_html(quote_txt, slide.accent, "cine-accent")
-    font_px = _scale_font(quote_txt, large=58, medium=48, compact=41)
-    hi = accent_color if accent_color and accent_color != "#111111" else "#FACC15"
-    badge_html = f'<div class="pill">{badge}</div>' if badge else '<div class="pill">MINDSET</div>'
-    return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8" />
-<meta name="viewport" content="width=1080, initial-scale=1.0" />
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet" />
-<style>
-  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-  html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #070b14; font-family: 'Montserrat', Arial, sans-serif; color: #ffffff; }}
-  .card {{ position: relative; width: 1080px; height: 1920px; background: #070b14 url("{art_uri}") center center/cover no-repeat; }}
-  .cinema-scrim {{ position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(7,11,20,0.12) 0%, rgba(7,11,20,0.0) 18%, rgba(7,11,20,0.0) 46%, rgba(7,11,20,0.78) 68%, rgba(5,8,16,0.96) 100%); }}
-  .panel {{ position: absolute; left: 58px; right: 118px; bottom: 385px; display: flex; flex-direction: column; align-items: flex-start; }}
-  .top-tag {{ display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }}
-  .pill {{ padding: 7px 20px; background: {hi}; color: #ffffff; border-radius: 999px; font-size: 18px; font-weight: 900; letter-spacing: 3px; box-shadow: 0 6px 20px rgba(0,0,0,0.35); }}
-  .seal {{ width: 48px; height: 48px; border-radius: 50%; border: 2px solid #facc15; background: rgba(7,11,20,0.72); color: #facc15; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 900; }}
-  .quote {{ font-family: 'Anton', 'Montserrat', sans-serif; font-size: {font_px + 4}px; line-height: 1.15; letter-spacing: 0.8px; color: #ffffff; text-transform: uppercase; text-shadow: 0 6px 26px rgba(0,0,0,0.95); }}
-  .cine-accent {{ color: #fde047; }}
-  .bar {{ width: 220px; height: 5px; border-radius: 4px; background: linear-gradient(90deg, {hi}, #fde047); margin: 20px 0 12px; }}
-  .brand {{ font-size: 18px; font-weight: 800; letter-spacing: 2.5px; color: rgba(255,255,255,0.88); text-transform: uppercase; text-shadow: 0 2px 10px rgba(0,0,0,0.9); }}
-</style></head><body>
-  <div class="card">
-    <div class="cinema-scrim"></div>
-    <div class="panel">
-      <div class="top-tag">{badge_html}<span class="seal">{monogram}</span></div>
-      <div class="quote">{q_html}</div>
-      <div class="bar"></div>
-      <div class="brand">{brand}</div>
-    </div>
-  </div>
-</body></html>"""
-
-
-def _tpl_vibrant_magazine(
-    slide: SlideContent,
-    art_uri: str,
-    brand: str,
-    monogram: str,
-    handle: str,
-    badge: str,
-    accent_color: str,
-) -> str:
-    """Full-bleed 9:16 ultra-vibrant cinema poster positioned cleanly above Reels overlays."""
-    quote_txt = slide.quote.strip().upper()
-    q_html = _highlight_html(quote_txt, slide.accent, "mag-accent")
-    font_px = _scale_font(quote_txt, large=58, medium=48, compact=41)
-    hi = accent_color if accent_color and accent_color != "#111111" else "#F97316"
-    badge_html = f'<div class="pill">{badge}</div>' if badge else ""
-    return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8" />
-<meta name="viewport" content="width=1080, initial-scale=1.0" />
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet" />
-<style>
-  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-  html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #090d16; font-family: 'Montserrat', Arial, sans-serif; color: #ffffff; }}
-  .card {{ position: relative; width: 1080px; height: 1920px; background: #090d16 url("{art_uri}") center center/cover no-repeat; }}
-  .cine-fade {{ position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(9,13,22,0.12) 0%, rgba(9,13,22,0.0) 18%, rgba(9,13,22,0.0) 46%, rgba(9,13,22,0.78) 68%, rgba(6,9,16,0.96) 100%); }}
-  .panel {{ position: absolute; left: 58px; right: 118px; bottom: 385px; text-align: left; display: flex; flex-direction: column; align-items: flex-start; }}
-  .pill {{ margin-bottom: 14px; padding: 7px 22px; background: {hi}; color: #ffffff; border-radius: 999px; font-size: 18px; font-weight: 800; letter-spacing: 3px; }}
-  .quote {{ font-family: 'Anton', 'Montserrat', sans-serif; font-size: {font_px + 4}px; line-height: 1.16; color: #ffffff; text-transform: uppercase; letter-spacing: 0.8px; text-shadow: 0 6px 24px rgba(0,0,0,0.95); }}
-  .mag-accent {{ color: #fde047; }}
-  .bar {{ width: 280px; max-width: 80%; height: 4px; border-radius: 4px; background: linear-gradient(90deg, #fde047, {hi}, transparent); margin: 20px 0 14px; }}
-  .sig-row {{ display: flex; align-items: center; gap: 14px; font-size: 18px; font-weight: 800; color: rgba(255,255,255,0.88); letter-spacing: 2px; text-transform: uppercase; }}
-  .seal {{ width: 48px; height: 48px; border-radius: 50%; border: 2px solid #fde047; background: rgba(9,13,22,0.85); color: #fde047; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 900; }}
-</style></head><body>
-  <div class="card">
-    <div class="cine-fade"></div>
-    <div class="panel">
-      {badge_html}
-      <div class="quote">{q_html}</div>
-      <div class="bar"></div>
-      <div class="sig-row"><span class="seal">{monogram}</span><span>{brand}</span></div>
-    </div>
-  </div>
-</body></html>"""
-
-
-def _tpl_gold_spotlight(
-    slide: SlideContent,
-    art_uri: str,
-    brand: str,
-    monogram: str,
-    handle: str,
-    badge: str,
-    motif: str,
-) -> str:
-    """Split or bottom-overlay dark-and-gold editorial poster (9:16 Reels full-view)."""
-    q_html = _highlight_html(slide.quote.strip().upper(), slide.accent, "gold")
-    font_px = _scale_font(slide.quote, large=60, medium=50, compact=42)
-    badge_html = f'<div class="pill">{badge}</div>' if badge else ""
-
-    if motif == "mentor_split":
-        return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8" />
-<meta name="viewport" content="width=1080, initial-scale=1.0" />
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap" rel="stylesheet" />
-<style>
-  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-  html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #050507; color: #ffffff; font-family: 'Montserrat', Arial, sans-serif; }}
-  .card {{ position: relative; width: 1080px; height: 1920px; background: #050507 url("{art_uri}") center/cover no-repeat; }}
-  .right-fade {{ position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(5,5,7,0.12) 0%, rgba(5,5,7,0.45) 54%, rgba(5,5,7,0.92) 74%, #050507 100%); }}
-  .col {{ position: absolute; left: 64px; right: 112px; bottom: 235px; display: flex; flex-direction: column; justify-content: flex-end; }}
-  .eyebrow {{ font-size: 26px; font-weight: 800; letter-spacing: 3px; color: #facc15; text-transform: uppercase; margin-bottom: 18px; border-bottom: 3px solid #facc15; padding-bottom: 10px; display: inline-block; align-self: flex-start; }}
-  .quote {{ font-size: {font_px}px; line-height: 1.24; font-weight: 900; color: #ffffff; text-transform: uppercase; text-shadow: 0 4px 20px rgba(0,0,0,0.9); }}
-  .gold {{ color: #facc15; }}
-  .attr {{ margin-top: 28px; font-size: 22px; font-style: italic; font-weight: 700; color: rgba(255,255,255,0.85); }}
-</style></head><body>
-  <div class="card">
-    <div class="right-fade"></div>
-    <div class="col">
-      <div class="eyebrow">{badge or 'DAILY MINDSET'}</div>
-      <div class="quote">“{q_html}”</div>
-      <div class="attr">— {brand}</div>
-    </div>
-  </div>
-</body></html>"""
-
-    return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8" />
-<meta name="viewport" content="width=1080, initial-scale=1.0" />
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@700;900&display=swap" rel="stylesheet" />
-<style>
-  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-  html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #050507; color: #ffffff; font-family: 'Anton', 'Montserrat', Impact, sans-serif; }}
-  .card {{ position: relative; width: 1080px; height: 1920px; background: #050507 url("{art_uri}") center top/cover no-repeat; }}
-  .grad {{ position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.35) 52%, rgba(0,0,0,0.9) 74%, #050507 100%); }}
-  .content {{ position: absolute; left: 64px; right: 104px; bottom: 235px; text-align: center; display: flex; flex-direction: column; align-items: center; }}
-  .pill {{ margin-bottom: 18px; padding: 6px 22px; border: 2px solid #facc15; border-radius: 999px; color: #facc15; font-family: 'Montserrat', sans-serif; font-size: 20px; font-weight: 900; letter-spacing: 4px; }}
-  .quote {{ font-size: {font_px + 4}px; line-height: 1.18; letter-spacing: 1px; color: #ffffff; text-transform: uppercase; text-shadow: 0 4px 20px rgba(0,0,0,0.9); }}
-  .gold {{ color: #facc15; }}
-  .gold-bar {{ width: 520px; max-width: 85%; height: 3px; background: linear-gradient(90deg, transparent, #facc15, transparent); margin: 24px 0 18px; }}
-  .seal {{ width: 82px; height: 82px; border-radius: 50%; border: 3px solid #facc15; display: flex; align-items: center; justify-content: center; font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 24px; color: #facc15; background: rgba(5,5,7,0.88); letter-spacing: 2px; }}
-  .handle {{ margin-top: 12px; font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 700; letter-spacing: 3px; color: rgba(255,255,255,0.72); text-transform: uppercase; }}
-</style></head><body>
-  <div class="card">
-    <div class="grad"></div>
-    <div class="content">
-      {badge_html}
-      <div class="quote">{q_html}</div>
-      <div class="gold-bar"></div>
-      <div class="seal">{monogram}</div>
-      <div class="handle">{handle}</div>
-    </div>
-  </div>
-</body></html>"""
-
-
-def _tpl_monochrome_alpha(
-    slide: SlideContent,
-    art_uri: str,
-    accent_color: str,
-    monogram: str,
-    handle: str,
-    badge: str,
-) -> str:
-    """Full-bleed 9:16 monochrome/storm alpha wildlife & warrior poster."""
-    q_html = _highlight_html(slide.quote.strip().upper(), slide.accent, "accent")
-    font_px = _scale_font(slide.quote, large=64, medium=54, compact=46)
-    badge_html = f'<div class="badge" style="border-color:{accent_color};color:{accent_color};">{badge}</div>' if badge else ""
-    return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8" />
-<meta name="viewport" content="width=1080, initial-scale=1.0" />
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
-<style>
-  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-  html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #040406; color: #ffffff; font-family: 'Oswald', Impact, sans-serif; }}
-  .card {{ position: relative; width: 1080px; height: 1920px; background: #040406 url("{art_uri}") center/cover no-repeat; }}
-  .vignette {{ position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.25) 50%, rgba(0,0,0,0.82) 74%, rgba(0,0,0,0.96) 100%); }}
-  .content {{ position: absolute; left: 64px; right: 104px; bottom: 235px; text-align: center; display: flex; flex-direction: column; align-items: center; }}
-  .monogram {{ font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 5px; padding: 4px 16px; border-top: 1px solid rgba(255,255,255,0.45); border-bottom: 1px solid rgba(255,255,255,0.45); margin-bottom: 16px; }}
-  .badge {{ margin-bottom: 14px; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 4px; padding: 6px 20px; border: 2px solid; border-radius: 999px; background: rgba(0,0,0,0.68); }}
-  .quote {{ font-size: {font_px}px; line-height: 1.20; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; text-shadow: 0 6px 26px rgba(0,0,0,0.98); }}
-  .accent {{ color: {accent_color}; }}
-  .handle {{ margin-top: 22px; font-family: 'Montserrat', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 3.5px; color: rgba(255,255,255,0.62); text-transform: uppercase; }}
-</style></head><body>
-  <div class="card">
-    <div class="vignette"></div>
-    <div class="content">
-      <div class="monogram">{monogram}</div>
-      {badge_html}
-      <div class="quote">{q_html}</div>
-      <div class="handle">{handle}</div>
-    </div>
+    <div class="sig"><span>{monogram}</span> &middot; <span>{handle}</span></div>
   </div>
 </body></html>"""
 
@@ -451,18 +348,18 @@ def _render_fallback_with_pillow(
     image_path: Path,
     accent_color: str,
 ) -> bool:
-    """Render a clean card directly with Pillow when Playwright is unavailable."""
+    """Render a clean parchment fallback card directly with Pillow when Playwright is unavailable."""
     try:
         from PIL import Image, ImageDraw, ImageFont  # type: ignore
     except ImportError:
         return False
 
     w, h = config.image_width, config.image_height
-    img = Image.new("RGB", (w, h), (10, 10, 14))
+    img = Image.new("RGB", (w, h), (242, 203, 108))
     draw = ImageDraw.Draw(img)
     font = ImageFont.load_default()
 
-    words = slide.quote.upper().split()
+    words = slide.quote.split()
     lines: list[str] = []
     current = ""
     for word in words:
@@ -475,9 +372,9 @@ def _render_fallback_with_pillow(
     if current:
         lines.append(current)
 
-    y_pos = h // 2 - (len(lines) * 22)
+    y_pos = h // 4 - (len(lines) * 20)
     for line in lines:
-        color = accent_color if slide.accent and slide.accent.upper() in line else "#FFFFFF"
+        color = accent_color if slide.accent and slide.accent.lower() in line.lower() else "#16110d"
         draw.text((w // 2, y_pos), line, fill=color, anchor="mm", font=font)
         y_pos += 44
 
@@ -499,9 +396,9 @@ def render_slide_assets(
 ) -> dict[str, Any]:
     """Generate artwork + HTML + rendered JPEG image (when Chromium/Pillow is available)."""
     output_dir.mkdir(parents=True, exist_ok=True)
-    accent_color = str(theme_meta.get("accent", "#FF3B30"))
-    layout_style = str(theme_meta.get("layout_style", "monochrome_alpha"))
-    svg_motif = str(theme_meta.get("svg_motif", "lion"))
+    accent_color = str(theme_meta.get("accent", "#991B1B"))
+    layout_style = str(theme_meta.get("layout_style", "saffron_editorial"))
+    svg_motif = str(theme_meta.get("svg_motif", "sunburst_peak"))
     art_cache_path = output_dir / f"{stem}_art.jpg"
     art_uri, art_source = resolve_artwork_data_uri(
         config=config,

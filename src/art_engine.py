@@ -208,14 +208,15 @@ def _try_cloudflare_flux(
     """Attempt free-tier FLUX.2 Klein 4B 9:16 portrait (~96+ free/day) with FLUX.1-schnell fallback."""
     if not (account_id and api_token):
         return None
+    safe_prompt = _shorten_prompt(prompt.encode("ascii", "ignore").decode("ascii") or prompt, max_len=300)
     base_url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run"
     # Skip heavy flux-2-klein-9b (~1,364 Neurons/img, ~7/day max); flux-2-klein-4b keeps crisp 9:16 portrait quality at ~104 Neurons/img.
-    body_4b, ctype_4b = _multipart_form_payload({"prompt": prompt, "width": "576", "height": "1024"})
+    body_4b, ctype_4b = _multipart_form_payload({"prompt": safe_prompt, "width": "576", "height": "1024"})
     attempts: list[tuple[str, bytes, str]] = [
         (f"{base_url}/@cf/black-forest-labs/flux-2-klein-4b", body_4b, ctype_4b),
         (
             f"{base_url}/@cf/black-forest-labs/flux-1-schnell",
-            json.dumps({"prompt": prompt, "steps": 4}).encode("utf-8"),
+            json.dumps({"prompt": safe_prompt, "steps": 4}).encode("utf-8"),
             "application/json",
         ),
     ]

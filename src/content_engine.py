@@ -180,35 +180,35 @@ def _post_json(url: str, payload: dict[str, Any], headers: dict[str, str], timeo
 
 
 _STYLE_HINTS: dict[str, str] = {
-    "paper_sketch": "minimalist editorial ink illustration centered cleanly on #FFFFFF background, zero text",
-    "saffron_editorial": "minimalist editorial ink illustration centered cleanly on #FFFFFF background, zero text",
-    "cartoon_metaphor": "Pixar and Makoto Shinkai 3D animated cinema movie frame literally depicting the quote's story, lush sunlit depth, natural 9:16 portrait framing, no text",
-    "sunrise_metaphor": "gorgeous golden-hour 35mm film still literally embodying the quote's exact theme with natural sunlight, rich color grading, vertical 9:16 framing, no text",
-    "pastel_viral": "breathtaking 35mm ARRI Alexa photorealistic movie still literally showing the quote's story with expressive subject & dramatic film lighting, vertical 9:16 framing, clean calm lower foreground for text, zero abstract CGI blasts, no text",
-    "vibrant_magazine": "Oscar-caliber 35mm cinema still photorealistically depicting the quote's exact theme, rich bokeh & authentic textures, upper-center subject focus with dark serene lower foreground, vertical 9:16 framing, no text",
-    "gold_spotlight": "golden-hour studio cinema portrait literally depicting the quote's core theme, 35mm film grain, vertical 9:16 framing, no text",
-    "monochrome_alpha": "dramatic Leica silver-gelatin cinema still literally illustrating the quote theme, vertical 9:16 framing, no text",
+    "paper_sketch": "graphite pencil and black fineliner sketchbook illustration on pure stark #FFFFFF white background, completely blank empty white space across upper 35%, subject drawn cleanly in lower two-thirds with optional single crimson-red accent detail, zero text, zero borders",
+    "saffron_editorial": "vintage black fountain pen crosshatch ink etching illustration on pure stark #FFFFFF white paper background, completely blank empty white space across upper 35%, detailed storytelling drawing in lower two-thirds, zero text, zero borders",
+    "cartoon_metaphor": "expressive sepia-black pen-and-ink ironic fable illustration on pure stark #FFFFFF white paper background, completely blank empty white space across upper 35%, visual storytelling subject in lower half, zero text, zero frame",
+    "sunrise_metaphor": "moody sepia-brown anime pen-and-ink story illustration with clean uncluttered pale cream parchment sky across upper 35% and emotional lone figure facing warm distant sunrise horizon below, zero text, zero borders",
+    "pastel_viral": "serene authentic vertical 9:16 twilight mountain/landscape vista with calm open uncluttered sky filling upper half above quiet distant lone silhouette overlooking hills, zero text",
+    "vibrant_magazine": "bold black ink etching on pure stark #FFFFFF white background, completely blank empty white space across upper 35%, dramatic storytelling metaphor below, zero text",
+    "gold_spotlight": "warm sepia-brown ink story illustration with clean uncluttered upper sky for dark serif headline and expressive figure below, zero text",
+    "monochrome_alpha": "clean charcoal graphite drawing on pure stark #FFFFFF white background with empty upper 35% for headline and lone expressive scene below, zero text",
 }
 
 
 def _infer_metaphor_prompt(quote: str) -> str:
-    """Create a literal quote-relevant 35mm visual metaphor prompt when using vault/combinatorial text."""
+    """Create a literal quote-relevant sketchbook ink visual metaphor on clean white paper."""
     q = quote.upper()
-    if any(w in q for w in ("FAKE", "LOYAL", "BETRAY", "TRUST", "TWO-FACED", "TWO FACED", "MASK")):
-        return "Dramatic 35mm close shot of a Venetian porcelain theater mask resting beside a cold steel dagger under warm amber chiaroscuro window light, shallow depth of field, tranquil darker lower third, no text"
-    if any(w in q for w in ("EAGLE", "FLY", "SOAR", "CROW", "BIRD")):
-        return "National Geographic wildlife 35mm photograph of a golden eagle soaring high above sunlit alpine peaks and breaking storm clouds, dramatic golden-hour rays, dark valley below, no text"
-    if any(w in q for w in ("PRISON", "THOUGHT", "MIND", "FREE", "FEAR")):
-        return "35mm movie still of a lone traveler walking out from a shadowy stone archway into bright golden morning sunlight overlooking mist, deep atmospheric contrast, calm lower foreground, no text"
-    if any(w in q for w in ("SILENCE", "QUIET", "REACT", "PEACE", "NOISE", "IGNORE")):
-        return "35mm movie still of a calm composed man seated quietly reading under warm amber light inside a historic stone dome library while rain streaks dark tall arched windows outside, no text"
-    if any(w in q for w in ("EFFORT", "WATER", "STONE", "SEED", "GROW", "WRONG PERSON", "WASTED")):
-        return "35mm cinematic outdoor photograph of a focused gardener pouring clear spring water from a weathered brass can onto fertile green saplings in rich golden-hour sunlight beside barren rock, no text"
-    if any(w in q for w in ("VISION", "EMPIRE", "BUILD", "FUTURE", "FOCUS", "ALONE", "WALK AWAY", "PRIORITY")):
-        return "35mm cinema still of a sharp-suited founder standing alone on a rain-slicked skyscraper rooftop terrace at golden sunrise overlooking a misty metropolis, rich teal-and-amber grading, no text"
-    if any(w in q for w in ("LION", "KING", "CROWN", "DOMINATE")):
-        return "National Geographic 35mm golden-hour photograph of a scarred wild alpha lion standing alert on dark granite savanna rock backlit by warm dusty sunrise beams, calm darker foreground, no text"
-    return "35mm film still of a solitary runner climbing mist-shrouded stone mountain steps toward golden dawn sunlight breaking over the ridge, rich natural shadows below, no text"
+    if any(w in q for w in ("FAKE", "LOYAL", "BETRAY", "TRUST", "CONDITION", "DOG", "PROMISE")):
+        return "Detailed graphite pencil and ink sketch on pure stark white background, upper 35 percent completely blank empty white space, lower half showing a loyal shepherd dog with red collar placing its paw calmly into an open human palm, heartfelt realism, zero text"
+    if any(w in q for w in ("TIME", "CLOCK", "WAIT", "PATIENCE", "SLOW", "SEASON", "ROW", "FOG")):
+        return "Clean pencil and ink sketchbook drawing on pure flat white background, upper 35 percent completely blank white space, lower half showing a calm youth resting beside a giant antique wooden hourglass gazing at a warm sunrise over hills, zero text"
+    if any(w in q for w in ("DIG", "ACTION", "QUIT", "SUCCESS", "DIAMOND", "WORK", "BUILD", "CLIMB")):
+        return "Vintage black fountain pen crosshatch illustration on pure stark white paper, upper 35 percent completely blank white space, lower half showing an earthen cliff cross-section where a determined miner digs deep right above a sparkling huge buried diamond, zero text"
+    if any(w in q for w in ("FIGHT", "GIVE UP", "STRONG", "RESILIEN", "ENEM", "CRITIC", "CROWN")):
+        return "Expressive black ink sketchbook drawing on pure flat white background, upper 35 percent completely blank white space, lower half showing a small brave frog hanging mid-air gripping a giant heron beak above pond ripples, dramatic resilience fable, zero text"
+    if any(w in q for w in ("ALONE", "SOLITUDE", "NOISE", "SILENCE", "CROWD", "WALK AWAY", "LET GO")):
+        return "Vintage black fountain pen crosshatch sketch on pure flat white paper background, upper 35 percent completely blank white space, lower two-thirds showing a solitary hooded traveler with backpack walking forward along a quiet village lane past trees and streetlamp, zero text"
+    if any(w in q for w in ("PAST", "PRISON", "LESSON", "CHAIN", "MISTAKE", "HEAVY", "WEIGHT")):
+        return "Moody sepia-brown anime pen-and-ink illustration, clean pale parchment sky across upper 35 percent, lower half showing a thoughtful young man sitting calmly atop broken chains overlooking distant sunrise buildings and calm hills, zero text"
+    if any(w in q for w in ("WATER", "SEED", "GROW", "ROOT", "KIND", "USEFUL", "SOCIETY")):
+        return "Delicate black ink sketch on pure crisp white paper background, upper 35 percent completely blank white space, lower half showing a lonely gardener pouring water onto a small vibrant crimson-blossomed sapling beside barren stone, zero text"
+    return "Clean charcoal and black fineliner sketchbook drawing on pure crisp white paper background, upper 35 percent completely blank white space, lower half showing a lone traveler walking peacefully along wet beach shoreline beside a bright crimson-red setting sun, zero text"
 
 
 def _generate_via_llm(
@@ -226,40 +226,43 @@ def _generate_via_llm(
         k for k in (
             "vibrant_sunrise_pop",
             "bright_pastel_path",
+            "dark_lion",
+            "dark_knight",
+            "lone_wolf",
+            "noir_suit",
+            "dark_eagle",
+            "dark_anime_moody",
+            "dark_anime_rain",
             "dark_anime_warm",
+            "shadow_boxer",
+            "obsidian_statue",
+            "masked_samurai",
             "scarred_bear",
             "sunny_sky_growth",
-            "dark_knight",
-            "shadow_boxer",
-            "night_city_silhouette",
-            "dark_anime_rain",
-            "dark_eagle",
-            "noir_suit",
-            "masked_samurai",
         )
         if not theme_map or k in theme_map
     ]
     suggested_theme = (rng or random).choice(preferred_pool)
     theme_guide = "; ".join(
         f"{k} ({_STYLE_HINTS.get(str(theme_map[k].get('layout_style', '')), str(theme_map[k].get('label', '')))})"
-        for k in preferred_pool
+        for k in preferred_pool[:8]
     ) if theme_map else ", ".join(preferred_pool)
 
     prompt = (
-        f"Create an original viral high-CTR FULL CINEMATIC Facebook Reels/Video {post_type} post.\n"
+        f"Create a deeply relatable, high-save, high-share Facebook Reels visual-storytelling {post_type} post.\n"
         f"Topic: {archetype['name']} (tone: {archetype['tone']}).\n"
+        f"STYLE REFERENCE: Classic viral sketchbook quote reels (pen-and-ink / graphite drawing on paper, fable irony, quiet human emotion, crisp top headline).\n"
         f"STRICT RULES:\n"
         f"- Output strict JSON only, no markdown fences.\n"
-        f"- Return object with keys: caption (1 crisp short engaging sentence), lead (short phrase after 'Follow for '), "
+        f"- Return object with keys: caption (1 warm relatable human line that makes people save/share), lead (short natural phrase), "
         f"slides (array of {slide_count} objects with keys: quote, accent, badge, visual_theme, visual_metaphor, image_prompt).\n"
-        f"- 'quote': Write a punchy, memorable 8-to-18 word HUMAN ADVICE / MINDSET QUOTE in ALL CAPS (examples: 'STOP EXPLAINING YOUR SILENCE TO PEOPLE WHO ONLY LISTEN TO REACT', 'LEAVE ENVIRONMENTS THAT SILENTLY KILL YOUR AMBITION'). NEVER describe scenery or objects inside 'quote' — 'quote' must sound like timeless spoken life advice.\n"
-        f"- 'accent': Exact uppercase substring of 'quote' (2 to 5 impactful words to color highlight).\n"
-        f"- 'visual_metaphor': Explain in 1 crisp sentence how a REAL, grounded photographic or movie-still scene visually tells the exact story of THIS quote so a viewer connects image + words instantly in 1 second (examples: focus despite critics -> person working calmly at warm lamp-lit desk beside rainy window overlooking blurred busy street; leaving toxic table -> sharply dressed traveler striding peacefully out golden door leaving blurred noisy dinner table behind; hard work before success -> athlete tying cleats on empty foggy stadium track at dawn; quiet power -> calm suited founder overlooking golden-hour skyscrapers).\n"
-        f"- STRICT RELEVANCE & QUALITY BAN: NEVER generate surreal fantasy clichés (zero lasers, floating cubes, crystal domes, neon portals, sci-fi explosions, line drawings, or unrelated lions/wolves). Every visual MUST look like an authentic, grounded 35mm movie still or breathtaking National Geographic wildlife/nature shot that directly illustrates the quote's human meaning.\n"
-        f"- 'visual_theme': Prefer '{suggested_theme}' (or best match from: {', '.join(preferred_pool)}).\n"
-        f"- 'image_prompt': Put the visual_metaphor REAL SUBJECT + ACTION + SETTING in the VERY FIRST 12 WORDS framed vertically in 9:16 portrait shot on ARRI Alexa 35mm lens, shallow depth of field, rich sunset/golden/teal film grading, clean darker or tranquil lower third for crisp readable subtitles, zero borders, zero text inside image:\n"
+        f"- 'quote': Write a SHORT, punchy, emotionally hitting 4-to-13 word quote in NATURAL Sentence Case (NOT all caps! Good examples: 'Sometimes you have to walk alone.', 'Kindness with conditions.', 'Everyone has a different clock. Wait for your time.', 'More action means more success.', 'Society loves you when useful, and forgets when not.'). Simple everyday words anyone feels instantly.\n"
+        f"- 'accent': Exact substring of 'quote' (1 to 3 key impactful words to highlight in crimson red or underline).\n"
+        f"- 'visual_metaphor': 1 crisp sentence describing a literal visual fable, irony, or emotional contrast drawing that completes the quote without words (examples: smiling boy feeding birds while hiding a birdcage behind his back; hare napping under oak while tortoise passes; digger right above huge diamond; frog gripping heron neck mid-air; giant hand unscrewing human lightbulb; hooded traveler on village road; boy watching crimson sun on beach).\n"
+        f"- 'visual_theme': Prefer '{suggested_theme}' (or choose from: {', '.join(preferred_pool)}).\n"
+        f"- 'image_prompt': MUST produce clean artwork ready to blend onto paper! For white-paper ink styles, start with 'Traditional black pen-and-ink and graphite sketch illustration on pure flat stark #FFFFFF white background, upper 35 percent completely blank empty white space, lower two-thirds depicting ...' (optional ONE small crimson red watercolor accent detail like setting sun, collar, or heart). Keep under 42 words, pure ASCII, zero words/letters/text inside the image.\n"
         f"  Theme styles: {theme_guide}.\n"
-        f"- For carousel slides, set badge to '01 / 04', '02 / 04', etc. For single post, badge is empty string.\n"
+        f"- For carousel slides, set badge to '01 / 04', '02 / 04', etc. For single post, badge MUST be empty string ''.\n"
     )
 
     raw_text = ""
@@ -472,11 +475,11 @@ def build_post_plan(
         theme = archetype.get("visual_theme", "dark_lion")
         slides = [
             SlideContent(
-                quote=str(s["quote"]).upper().strip(),
-                accent=str(s.get("accent", "")).upper().strip(),
+                quote=str(s["quote"]).strip(),
+                accent=str(s.get("accent", "")).strip(),
                 badge=str(s.get("badge", "")).upper().strip(),
                 visual_theme=s.get("visual_theme") if s.get("visual_theme") in valid_themes else theme,
-                image_prompt=str(s.get("image_prompt", "")).strip(),
+                image_prompt=str(s.get("image_prompt", "")).strip() or _infer_metaphor_prompt(str(s["quote"])),
             )
             for s in llm_data["slides"]
         ]

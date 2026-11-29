@@ -1,341 +1,460 @@
 {
   "visual_themes": {
     "vibrant_sunrise_pop": {
-      "label": "Cinematic Horizon Mountain Overlook",
-      "layout_style": "vibrant_magazine",
-      "accent": "#EA580C",
+      "label": "Golden Parchment Diamond Effort Ink",
+      "layout_style": "saffron_editorial",
+      "accent": "#991B1B",
       "svg_motif": "sunburst_peak",
-      "ai_prompt": "Breathtaking cinematic 8k wide-vista scene of a lone explorer standing atop a dramatic cliff overlooking an ocean of glowing amber clouds and sunlit turquoise mountain peaks at golden hour, volumetric god rays, full-screen atmospheric depth, no text, no watermark"
+      "ai_prompt": "Traditional black fountain pen crosshatch ink sketch illustration on pure flat crisp white paper background, upper 35 percent completely blank empty white space, lower half showing two determined miners in a canyon cross-section where one celebrates a tiny stone above while the other digs deeper right over a huge glowing diamond, detailed vintage etching, zero text, zero borders"
     },
     "bright_pastel_path": {
-      "label": "Cinematic Sunlit Ascent Path",
-      "layout_style": "pastel_viral",
-      "accent": "#F97316",
+      "label": "White Watercolor Ink Crimson Sun",
+      "layout_style": "paper_sketch",
+      "accent": "#DC2626",
       "svg_motif": "pastel_ladder",
-      "ai_prompt": "35mm movie still of weathered stone steps ascending a misty mountain ridge into bright golden-hour sunrise light above an ocean of valley clouds, rich teal and amber palette, calm darker lower foreground, no text, no watermark"
+      "ai_prompt": "Clean charcoal and black fineliner sketchbook illustration on pure crisp white paper background, upper 35 percent completely empty blank white space, lower half showing a lone boy in a hoodie walking peacefully along wet beach shoreline beside a bright crimson red watercolor setting sun and distant birds, expressive pencil lines, zero text, zero borders"
     },
     "dark_lion": {
-      "label": "Cinematic Golden Sovereign Lion",
-      "layout_style": "pastel_viral",
-      "accent": "#F59E0B",
+      "label": "Electric Yellow Irony Ink Poster",
+      "layout_style": "cartoon_metaphor",
+      "accent": "#991B1B",
       "svg_motif": "lion",
-      "ai_prompt": "Epic hyper-realistic 8k full-screen wildlife cinema shot of a majestic golden-maned alpha lion silhouetted by blazing warm sunrise volumetric rays through golden savannah dust, shallow depth of field, centered hero framing, vibrant amber and sapphire sky, no text, no watermark"
+      "ai_prompt": "Detailed black sepia fountain pen ink illustration on pure crisp white background, upper 35 percent completely blank empty white space, lower half showing a smiling young boy crouching gently to hand-feed wild birds perched on stones while quietly holding a birdcage behind his back, dramatic visual storytelling metaphor, crisp line art, zero text, zero frame"
     },
     "dark_knight": {
-      "label": "Vibrant Daylight Strategist Magazine",
-      "layout_style": "vibrant_magazine",
-      "accent": "#2563EB",
+      "label": "Notebook Loyalty Sketch",
+      "layout_style": "saffron_editorial",
+      "accent": "#B91C1C",
       "svg_motif": "knight",
-      "ai_prompt": "Bright golden-hour editorial wide shot of a confident sharp-dressed strategist overlooking a sunlit modern glass skyline, luminous daylight rim lighting fading softly into clean bright sky below, ultra crisp, no text, no watermark"
+      "ai_prompt": "Detailed graphite pencil and brown ink sketch illustration on pure flat white background, upper 35 percent completely empty blank white space, lower half showing an elderly smiling couple walking arm in arm calmly down a quiet path with warm autumn leaves and one tiny hand-drawn red heart between them, heartfelt realistic pencil shading, zero text, zero border"
     },
     "lone_wolf": {
-      "label": "Cinematic Summit Sovereign Horizon",
-      "layout_style": "vibrant_magazine",
-      "accent": "#F97316",
-      "svg_motif": "sunburst_peak",
-      "ai_prompt": "Cinematic 8k full-screen film still of a lone climber silhouetted on a rugged sunlit alpine summit overlooking glowing clouds below, radiant sunrise rim lighting, deep cyan sky above, calm lower space, no text, no watermark"
+      "label": "Aged Parchment Walk Alone Ink",
+      "layout_style": "saffron_editorial",
+      "accent": "#18181B",
+      "svg_motif": "cliff_birds",
+      "ai_prompt": "Vintage black fountain pen crosshatch sketch illustration on pure crisp white background, upper 35 percent completely blank empty white space, lower two-thirds showing a solitary hooded traveler with backpack walking forward along a quiet rural dirt path past an old wooden fence, bare autumn trees and an antique streetlamp, detailed ink hatching, zero text"
     },
     "noir_suit": {
-      "label": "Cinematic Amber Glass Strategist",
-      "layout_style": "vibrant_magazine",
-      "accent": "#FACC15",
-      "svg_motif": "sunburst_peak",
-      "ai_prompt": "Epic 8k cinematic cinema frame of a poised sharp-suited strategist standing inside a gleaming glass penthouse lit by warm golden sunset rays, crisp sapphire twilight city outside, no text, no watermark"
+      "label": "Charcoal Sketch Selective Red Trust",
+      "layout_style": "paper_sketch",
+      "accent": "#DC2626",
+      "svg_motif": "chained_mind",
+      "ai_prompt": "Expressive graphite pencil drawing on pure stark white sketchbook paper, upper 35 percent completely blank empty white space, lower half showing a loyal shepherd dog gently placing its paw into a human hand with only a vivid red collar tag and tiny red heart accent, monochrome pencil shading with selective red pop, zero text, zero borders"
     },
     "dark_eagle": {
-      "label": "Cinematic Soaring Eagle Horizon",
-      "layout_style": "pastel_viral",
-      "accent": "#F59E0B",
-      "svg_motif": "pastel_ladder",
-      "ai_prompt": "Epic 8k wildlife movie still of a majestic golden eagle breaking cleanly upward through illuminated amber storm clouds into dazzling sunlight above, volumetric god rays, crisp full-screen depth, no text, no watermark"
+      "label": "Yellow Ink Sovereign Stand",
+      "layout_style": "cartoon_metaphor",
+      "accent": "#991B1B",
+      "svg_motif": "knight",
+      "ai_prompt": "Bold black ink comic etching illustration on pure clean white paper background, upper 35 percent completely blank empty white space, lower half showing a lone crowned warrior standing heroically on a jagged mountain peak under a full moon facing a massive towering hooded shadow giant without flinching, dramatic crosshatching, zero text"
     },
     "dark_anime_moody": {
-      "label": "Cinematic Shinkai Twilight Path",
+      "label": "Dark Sepia Anime Past & Horizon",
       "layout_style": "sunrise_metaphor",
-      "accent": "#F97316",
+      "accent": "#991B1B",
       "svg_motif": "crimson_tree",
-      "ai_prompt": "Breathtaking Makoto Shinkai style 8k animated cinema vista of a glowing golden footbridge spanning across crystal turquoise mirror water toward radiant sunrise clouds, atmospheric light shafts, no text, no watermark"
+      "ai_prompt": "Moody sepia-brown anime ink illustration in vertical 9:16 framing, clean pale warm parchment sky across upper 35 percent for dark typography, lower half showing a weary young man sitting on broken stone chains leaving shadowy jagged rock shards behind him as he gazes calmly toward a bright glowing sunrise city on the distant horizon, detailed pen shading, zero text"
     },
     "dark_anime_rain": {
-      "label": "Sunrise Crimson Tree Reality",
-      "layout_style": "sunrise_metaphor",
+      "label": "Sketchbook Hourglass Dawn",
+      "layout_style": "paper_sketch",
       "accent": "#DC2626",
       "svg_motif": "crimson_tree",
-      "ai_prompt": "Radiant golden morning sunrise landscape with a vivid crimson-red tree on a crystal mirror lake shore, clear pastel warm sky across the upper half for crisp dark headline, bright uplifting light, no text, no watermark"
+      "ai_prompt": "Minimalist black pencil sketchbook drawing on pure flat white background, upper 35 percent completely blank empty white space, lower half showing a calm young man sitting beside a large ornate antique wooden hourglass watching a warm orange-red rising sun over quiet hills and small flying birds, clean ink hatching, zero text, zero borders"
     },
     "dark_anime_warm": {
-      "label": "Cinematic Golden Hour Sanctuary",
-      "layout_style": "cartoon_metaphor",
-      "accent": "#F59E0B",
+      "label": "Parchment Mist Fisherman Rowing",
+      "layout_style": "saffron_editorial",
+      "accent": "#18181B",
       "svg_motif": "wrong_person_tap",
-      "ai_prompt": "35mm film still of clear mountain spring water cascading beside moss-covered dark river stones through sunlit misty cedar woods at warm golden hour, rich natural shadows below, no text, no watermark"
+      "ai_prompt": "Gentle vintage pencil and ink sketch on pure crisp white paper background, upper 40 percent completely empty blank white space, lower half showing an old fisherman wearing a worn brimmed hat steadily rowing a small wooden boat across still misty lake water with a lantern and basket beside reeds, serene delicate linework, zero text"
     },
     "shadow_boxer": {
-      "label": "Sunlight Champion Editorial",
-      "layout_style": "vibrant_magazine",
-      "accent": "#F97316",
+      "label": "Kraft Paper Society Lightbulb Ink",
+      "layout_style": "saffron_editorial",
+      "accent": "#B91C1C",
       "svg_motif": "sunburst_peak",
-      "ai_prompt": "Epic cinematic 8k shot of a focused boxer standing beside towering sunlit gym windows drenched in radiant amber rays and floating dust motes, glowing warm horizon background, shallow depth of field, no text, no watermark"
+      "ai_prompt": "Surreal vintage pen-and-ink metaphor illustration on pure flat white paper background, upper 35 percent completely blank empty white space, lower half showing a giant hand unscrewing a dim human-shaped glass lightbulb from a ceiling socket directly above a pile of discarded cracked human lightbulbs, biting crosshatch editorial art, zero text"
     },
     "obsidian_statue": {
-      "label": "Cinematic Marble Peak Summit",
-      "layout_style": "vibrant_magazine",
-      "accent": "#FACC15",
+      "label": "Sketchbook Heron & Frog Fight",
+      "layout_style": "paper_sketch",
+      "accent": "#DC2626",
       "svg_motif": "sunburst_peak",
-      "ai_prompt": "Epic 8k cinematic film still of stone mountain stairs illuminated by blazing golden-hour sunbeams reaching toward a glowing crown shrine above misty valleys, ultra-detailed realism, no text, no watermark"
+      "ai_prompt": "Detailed vintage black pencil and ink drawing on pure flat white paper background, upper 35 percent completely blank empty white space, lower half showing a determined frog hanging mid-air tightly gripping a giant long-beaked heron throat above rippling water drops in a mossy pond, dramatic animal resilience fable art, zero text"
     },
     "dark_panther": {
-      "label": "Electric Cobalt Emerald Pop",
+      "label": "Electric Yellow Ascent Ink",
       "layout_style": "vibrant_magazine",
-      "accent": "#0284C7",
+      "accent": "#991B1B",
       "svg_motif": "sunburst_peak",
-      "ai_prompt": "Vibrant colorful 8k cinematic digital art of a sleek powerful panther striding through bright turquoise-and-gold tropical sunlight mist, luminous azure sky above, dramatic rim light, crisp full-screen atmosphere, no text, no watermark"
+      "ai_prompt": "Clean bold black ink etching on pure flat white background, upper 35 percent completely blank empty white space, lower half showing a tired traveler with a walking stick climbing steep sunlit mountain stone steps leaving a heavy broken signpost behind toward glowing morning rays, sharp editorial linework, zero text"
     },
     "night_city_silhouette": {
-      "label": "Cinematic Golden City Horizon",
-      "layout_style": "pastel_viral",
-      "accent": "#2563EB",
+      "label": "Sepia Rubble Horizon Sketch",
+      "layout_style": "sunrise_metaphor",
+      "accent": "#991B1B",
       "svg_motif": "city",
-      "ai_prompt": "Breathtaking cinematic 8k aerial vista overlooking gleaming golden-hour glass skyscrapers pierced by warm amber sunbeams and pastel clouds, electric cyberpunk-meets-daylight glow, full-screen composition, no text, no watermark"
+      "ai_prompt": "Warm sepia anime pen-and-ink illustration, uncluttered light cream paper sky across upper 35 percent, lower half showing a calm boy seated on rugged cliffstones above shattered chains overlooking mist, distant glowing skyscrapers, and rising birds toward the warm sunrise, crisp expressive manga ink lineart, zero text"
     },
     "masked_samurai": {
-      "label": "Cinematic Sunset Samurai Sanctuary",
-      "layout_style": "pastel_viral",
-      "accent": "#EF4444",
+      "label": "Parchment Backpacker Let Go",
+      "layout_style": "saffron_editorial",
+      "accent": "#991B1B",
       "svg_motif": "pastel_ladder",
-      "ai_prompt": "Breathtaking 8k cinema movie still of a calm poised samurai warrior standing amid glowing crimson maple leaves bathed in golden-amber volumetric sunset rays and drifting atmospheric embers, zero borders, no text, no watermark"
+      "ai_prompt": "Vintage fountain pen illustration on pure crisp white paper background, upper 35 percent completely blank empty white space, lower half showing a traveler carrying only a small knotted cloth bundle over his shoulder walking calmly away from scattered fallen stones toward rising sun rays over mountains, detailed crosshatch sketch, zero text"
     },
     "scarred_bear": {
-      "label": "Cinematic Wild Grizzly Dawn",
-      "layout_style": "cartoon_metaphor",
-      "accent": "#DC2626",
+      "label": "Kraft Sketch Tortoise & Hare Time",
+      "layout_style": "saffron_editorial",
+      "accent": "#18181B",
       "svg_motif": "watering_rock",
-      "ai_prompt": "National Geographic 35mm wildlife photograph of a powerful dark grizzly bear standing beside a misty alpine river at golden dawn backlit by warm amber sunbeams, rich shadows below, no text, no watermark"
+      "ai_prompt": "Classic storybook pencil sketch illustration on pure flat crisp white background, upper 35 percent completely blank empty white space, lower half showing a resting rabbit fast asleep peacefully leaning against an old oak tree trunk while a steady tortoise walks onward down a grassy countryside trail, detailed graphite shading, zero text"
     },
     "sunny_sky_growth": {
-      "label": "Cinematic Horizon Ridge Ascent",
-      "layout_style": "cartoon_metaphor",
-      "accent": "#0284C7",
+      "label": "Atmospheric Horizon Sky Solitude",
+      "layout_style": "pastel_viral",
+      "accent": "#1E293B",
       "svg_motif": "watering_rock",
-      "ai_prompt": "35mm cinema still of a solitary trail runner standing atop a misty mountain peak at sunrise overlooking dramatic sunlit clouds and azure valleys below, calm shadowed foreground, no text, no watermark"
+      "ai_prompt": "Serene authentic landscape photograph in vertical 9:16 portrait, expansive calm uncluttered twilight blue and soft amber sunset sky filling upper 55 percent of frame above distant lush green hills and a quiet silhouette traveler looking out from a grassy overlook, natural cinematic atmosphere, zero text"
     }
   },
   "single_quotes": [
     {
-      "quote": "YOU WILL NEVER BE FREE UNTIL YOU FREE YOURSELF FROM THE PRISON OF YOUR OWN FALSE THOUGHTS.",
-      "accent": "PRISON OF YOUR OWN FALSE THOUGHTS.",
-      "caption": "Most cages are built in your own mind long before anyone else locks the door.",
-      "tone": "life_lessons",
-      "preferred_theme": "dark_anime_moody"
-    },
-    {
-      "quote": "NEVER BE AN OPTION. BE THE PRIORITY OR BE ALONE.",
-      "accent": "PRIORITY",
-      "caption": "Choose solitude over settling for someone's backup plan.",
-      "tone": "self_respect",
-      "preferred_theme": "dark_eagle"
-    },
-    {
-      "quote": "SUCCESS IS THE BEST REVENGE FOR ANYTHING.",
-      "accent": "BEST REVENGE",
-      "caption": "Let your elevation speak louder than anger ever could.",
-      "tone": "comeback",
-      "preferred_theme": "obsidian_statue"
-    },
-    {
-      "quote": "BE SMART. NOTICE EVERYTHING, BUT ACT LIKE YOU KNOW NOTHING.",
-      "accent": "ACT LIKE YOU KNOW NOTHING.",
-      "caption": "Stay silent, observe patterns carefully, and let results speak.",
-      "tone": "silent_power",
-      "preferred_theme": "noir_suit"
-    },
-    {
-      "quote": "YOUR EFFORTS ARE NOT WASTED — YOU JUST GAVE THEM TO THE WRONG PERSON.",
-      "accent": "WRONG PERSON.",
-      "caption": "Stop pouring pure energy into baskets designed to leak.",
-      "tone": "loyalty",
-      "preferred_theme": "dark_anime_warm"
-    },
-    {
-      "quote": "PEOPLE NEVER SEE WHAT THEY DID TO YOU — THEY ONLY BLAME HOW YOU REACTED.",
-      "accent": "SAD BUT TRUE",
-      "caption": "Sometimes silence tells the whole story better than arguing ever will.",
-      "tone": "cold_truth",
-      "preferred_theme": "dark_anime_rain"
-    },
-    {
-      "quote": "WHEN THE DECISION IS MADE, NEVER LOOK BACK.",
-      "accent": "NEVER LOOK BACK.",
-      "caption": "You weren't brought this far just to return to what broke you.",
-      "tone": "savage_attitude",
-      "preferred_theme": "dark_lion"
-    },
-    {
-      "quote": "FOCUS ON YOUR OWN JOURNEY. COMPARE ONLY TO WHO YOU WERE YESTERDAY.",
-      "accent": "YOUR OWN JOURNEY.",
-      "caption": "Work hard, stay honest, keep building quietly.",
-      "tone": "discipline",
-      "preferred_theme": "shadow_boxer"
-    },
-    {
-      "quote": "THE EVIL DONE TO YOU IN SECRET WILL BE EXPOSED IN PUBLIC. STAY FOCUSED.",
-      "accent": "STAY FOCUSED.",
-      "caption": "Karma keeps perfect records — never pause your grind for drama.",
-      "tone": "antihero_noir",
-      "preferred_theme": "night_city_silhouette"
-    },
-    {
-      "quote": "STOP WATERING DEAD STONES EXPECTING FLOWERS. INVEST IN YOUR OWN GROWTH.",
-      "accent": "DEAD STONES",
-      "caption": "Put your discipline where it actually grows.",
-      "tone": "growth",
-      "preferred_theme": "scarred_bear"
-    },
-    {
-      "quote": "IF NOBODY HATES YOU, THEN YOU ARE PLAYING WAY TOO SMALL.",
-      "accent": "PLAYING WAY TOO SMALL.",
-      "caption": "Standing out always offends people comfortable with average.",
-      "tone": "antihero_noir",
-      "preferred_theme": "dark_panther"
-    },
-    {
-      "quote": "NEVER MISTAKE MY PATIENCE FOR WEAKNESS. I FORGIVE, BUT I NEVER FORGET.",
-      "accent": "NEVER FORGET.",
-      "caption": "Quiet observation always beats loud reaction.",
-      "tone": "savage_attitude",
-      "preferred_theme": "dark_lion"
-    },
-    {
-      "quote": "ALONE IS PEACEFUL ONCE YOU REALIZE MOST CROWDS ARE JUST NOISE.",
-      "accent": "JUST NOISE.",
-      "caption": "A small honest circle beats a loud fake crowd.",
+      "quote": "Sometimes you have to walk alone.",
+      "accent": "walk alone.",
+      "caption": "Not every season comes with company — keep walking anyway.",
       "tone": "solitude",
-      "preferred_theme": "lone_wolf"
+      "preferred_theme": "lone_wolf",
+      "image_prompt": "Vintage black fountain pen crosshatch sketch on pure flat crisp white paper background, upper 35 percent completely blank white space, lower two-thirds showing a solitary hooded boy with backpack walking down a quiet countryside dirt road past a wooden fence, bare autumn trees, old cottage and antique streetlamp, detailed pen hatching, zero text"
     },
     {
-      "quote": "DISAPPEAR FOR SIX MONTHS. NO ANNOUNCEMENTS. JUST PURE EXECUTION.",
-      "accent": "PURE EXECUTION.",
-      "caption": "Work in private until results introduce you.",
-      "tone": "comeback",
-      "preferred_theme": "night_city_silhouette"
+      "quote": "Kindness with conditions.",
+      "accent": "Conditions.",
+      "caption": "Watch both hands before you trust someone's kindness.",
+      "tone": "cold_truth",
+      "preferred_theme": "dark_lion",
+      "image_prompt": "Detailed black sepia fountain pen ink sketch on pure flat crisp white paper background, upper 35 percent completely blank white space, lower half showing a gentle smiling boy crouching to feed grain to free parrots on stones while secretly holding an empty wire birdcage behind his back, sharp ironic storybook art, zero text"
     },
     {
-      "quote": "PROTECT YOUR PEACE AT ALL COSTS. WALK AWAY WHEN RESPECT DISAPPEARS.",
-      "accent": "PROTECT YOUR PEACE",
-      "caption": "Self-respect starts the moment you refuse cheap treatment.",
-      "tone": "self_respect",
-      "preferred_theme": "dark_anime_rain"
+      "quote": "Everyone has a different clock. Wait for your time.",
+      "accent": "different clock.",
+      "caption": "Your season isn't late — it is simply on a different clock.",
+      "tone": "life_lessons",
+      "preferred_theme": "dark_anime_rain",
+      "image_prompt": "Clean graphite pencil sketchbook drawing on pure flat white background, upper 35 percent completely blank white space, lower half showing a young boy sitting calmly leaning against a giant sand hourglass watching a glowing crimson-orange sunrise and flying birds over distant hills, delicate crosshatch shading, zero text"
     },
     {
-      "quote": "CONTROL YOUR TEMPER. THE MOMENT SOMEONE TRIGGERS YOU, THEY OWN YOU.",
-      "accent": "THEY OWN YOU.",
-      "caption": "Calmness under pressure is real strength.",
-      "tone": "stoicism",
-      "preferred_theme": "masked_samurai"
+      "quote": "The problem is that you think you have too much time.",
+      "accent": "you think",
+      "caption": "Slow consistency beats resting confidence every single time.",
+      "tone": "discipline",
+      "preferred_theme": "scarred_bear",
+      "image_prompt": "Classic pencil storybook illustration on pure crisp white background, upper 35 percent completely blank white space, lower half showing a rabbit sleeping peacefully leaning under a shady tree trunk while a small determined tortoise steadily walks past along a grassy trail, detailed ink shading, zero text"
     },
     {
-      "quote": "TRUST ACTIONS, NOT SPEECHES. EVERYONE SOUNDS LOYAL UNTIL IT COSTS THEM.",
-      "accent": "TRUST ACTIONS,",
-      "caption": "Watch what people do when nothing is in it for them.",
+      "quote": "More action means more success.",
+      "accent": "more success.",
+      "caption": "Most people quit three feet before their biggest breakthrough.",
+      "tone": "ambition",
+      "preferred_theme": "vibrant_sunrise_pop",
+      "image_prompt": "Vintage black fountain pen crosshatch illustration on pure crisp white paper, upper 35 percent completely blank white space, lower half showing an earthen cliff cross-section where one digger celebrates a tiny crystal on top while another tired digger shovels deeper directly above a massive sparkling buried diamond, detailed etching, zero text"
+    },
+    {
+      "quote": "Never give up without a fight.",
+      "accent": "fight.",
+      "caption": "Even when the odds look impossible, hold on and fight back.",
+      "tone": "resilience",
+      "preferred_theme": "obsidian_statue",
+      "image_prompt": "Expressive black ink and pencil sketchbook illustration on pure crisp white paper, upper 35 percent completely blank white space, lower half showing a small frog hanging in mid-air bravely gripping a giant tall heron neck so it cannot swallow it above splashing water ripples in a pond, dramatic wildlife sketch, zero text"
+    },
+    {
+      "quote": "People come and go, but the right ones always stay.",
+      "accent": "right ones",
+      "caption": "Time quietly filters everyone who was never meant to stay.",
       "tone": "loyalty",
-      "preferred_theme": "noir_suit"
+      "preferred_theme": "bright_pastel_path",
+      "image_prompt": "Charcoal and black ink sketchbook drawing on pure flat white paper, upper 35 percent completely blank white space, lower half showing a lone young man walking peacefully barefoot along wet ocean shoreline sand past a vivid crimson-red setting sun reflecting red ripples across calm water and silhouetted gulls, zero text"
     },
     {
-      "quote": "STOP SETTING YOURSELF ON FIRE TO KEEP UNGRATEFUL PEOPLE WARM.",
-      "accent": "UNGRATEFUL PEOPLE WARM.",
-      "caption": "Choose yourself before life forces you to.",
+      "quote": "Society loves you when you are useful, and forgets when you aren't.",
+      "accent": "useful",
+      "caption": "Never trade your health to burn bright for ungrateful crowds.",
+      "tone": "cold_truth",
+      "preferred_theme": "shadow_boxer",
+      "image_prompt": "Editorial black fountain pen ink illustration on pure flat white background, upper 35 percent completely blank white space, lower half showing a giant hand unscrewing a dim tiny human silhouette shaped glass lightbulb from a ceiling socket above a heap of discarded cracked lightbulbs glowing faintly, gritty crosshatching, zero text"
+    },
+    {
+      "quote": "Patience is not waiting — it is how you behave while waiting.",
+      "accent": "while waiting.",
+      "caption": "Stay calm in the fog; steady oars always reach the shore.",
+      "tone": "stoicism",
+      "preferred_theme": "dark_anime_warm",
+      "image_prompt": "Delicate pencil and brown ink drawing on pure crisp white background, upper 40 percent completely blank white space, lower half showing an old patient fisherman in a hat quietly rowing a wooden rowboat with a small lantern across calm misty lake reeds, serene classic sketch, zero text"
+    },
+    {
+      "quote": "Carry only what you need.",
+      "accent": "you need.",
+      "caption": "Drop the dead weight before the climb gets steeper.",
+      "tone": "growth",
+      "preferred_theme": "masked_samurai",
+      "image_prompt": "Vintage sepia ink sketch on pure crisp white paper background, upper 35 percent completely blank white space, lower half showing a backpacker with a wooden walking stick hiking toward golden dawn mountains while leaving heavy tied stone bundles behind beside an old wooden signpost, crisp pen hatching, zero text"
+    },
+    {
+      "quote": "Beauty fades quickly, but real loyalty stays forever.",
+      "accent": "real loyalty",
+      "caption": "Anyone can admire the bloom; only real ones stay through winter.",
+      "tone": "loyalty",
+      "preferred_theme": "dark_knight",
+      "image_prompt": "Warm detailed pencil and ink drawing on pure crisp white sketchbook page, upper 35 percent completely blank white space, lower half split subtly showing a young man gently tying a girl ponytail above and the same elderly couple walking hand in hand smiling warmly with a small crimson sketched heart, zero text"
+    },
+    {
+      "quote": "May my critics live long enough to watch me win.",
+      "accent": "watch me win.",
+      "caption": "Let silent progress answer every person who doubted your name.",
+      "tone": "savage_attitude",
+      "preferred_theme": "dark_eagle",
+      "image_prompt": "Epic black ink crosshatch etching on pure flat white background, upper 35 percent completely blank white space, lower half showing a crowned cloaked hero standing fearless on a rocky cliff peak under a big full moon confronting a towering hooded shadow giant calmly, sharp fantasy ink art, zero text"
+    },
+    {
+      "quote": "Trust actions over sweet words every single time.",
+      "accent": "Trust actions",
+      "caption": "Loyal companions never need loud promises to prove themselves.",
+      "tone": "loyalty",
+      "preferred_theme": "noir_suit",
+      "image_prompt": "Detailed graphite pencil sketch on pure crisp white paper, upper 35 percent completely blank white space, lower half showing two formal handshakes above and a loyal shepherd dog wearing a bright red collar gently placing its paw inside an open human palm below with a tiny sketched crimson heart, zero text"
+    },
+    {
+      "quote": "Never be a prisoner of your past — it was just a lesson.",
+      "accent": "just a lesson.",
+      "caption": "Learn from what broke you, drop the chains, and face tomorrow.",
+      "tone": "comeback",
+      "preferred_theme": "dark_anime_moody",
+      "image_prompt": "Moody sepia-brown anime pen-and-ink illustration, clean pale warm parchment sky across upper 35 percent, lower half showing a thoughtful young anime man sitting calmly atop broken iron chains and shadowy torn stone ruins gazing out toward distant glowing sunrise buildings, detailed manga hatching, zero text"
+    },
+    {
+      "quote": "Life isn't fair to everyone — appreciate what you have.",
+      "accent": "appreciate",
+      "caption": "Someone is quietly wishing for what you already take for granted.",
+      "tone": "life_lessons",
+      "preferred_theme": "vibrant_sunrise_pop",
+      "image_prompt": "Emotional black pen-and-ink illustration on pure crisp white paper, upper 35 percent completely blank white space, lower half showing one barefoot boy sitting against a cracked crumbling brick wall looking hopefully at another boy wearing neat sneakers and a school backpack walking onward, poignant sketchbook art, zero text"
+    },
+    {
+      "quote": "Not everyone carries the same weight — stay gentle.",
+      "accent": "stay gentle.",
+      "caption": "You never know how heavy someone else's silent struggle is.",
+      "tone": "life_lessons",
+      "preferred_theme": "dark_anime_warm",
+      "image_prompt": "Heartfelt black fountain pen and pencil drawing on pure crisp white background, upper 35 percent completely blank white space, lower half showing a humble worker boy balancing heavy stacked bricks above his shoulders smiling kindly toward a tired old seated street beggar holding a wooden bowl, expressive crosshatching, zero text"
+    },
+    {
+      "quote": "Water your own roots before trying to fix everyone else.",
+      "accent": "own roots",
+      "caption": "An empty cup cannot pour strength into anyone else.",
       "tone": "self_respect",
-      "preferred_theme": "dark_eagle"
+      "preferred_theme": "bright_pastel_path",
+      "image_prompt": "Delicate black ink and watercolor pencil sketch on pure crisp white paper, upper 35 percent completely blank white space, lower half showing a lone gardener pouring water from a tin watering can onto a small vibrant green crimson-blossomed sapling beside dry cracked stones, serene botanical ink art, zero text"
+    },
+    {
+      "quote": "Silence hurts fake people way more than arguing ever could.",
+      "accent": "Silence",
+      "caption": "Save your breath — calm absence says everything needed.",
+      "tone": "silent_power",
+      "preferred_theme": "night_city_silhouette",
+      "image_prompt": "Moody sepia-brown ink illustration, open pale warm parchment sky across upper 35 percent, lower half showing a composed young man in a dark coat sitting quietly reading a book on a rooftop bench overlooking hazy city streetlights and distant noisy silhouettes below, anime ink style, zero text"
+    },
+    {
+      "quote": "Some people promise forever, yet their actions walk away.",
+      "accent": "actions walk away.",
+      "caption": "Believe patterns, not comforting sentences.",
+      "tone": "self_respect",
+      "preferred_theme": "sunny_sky_growth",
+      "image_prompt": "Authentic serene outdoor twilight photograph in vertical 9:16 portrait, wide tranquil blue and golden dusk sky across upper 55 percent of frame, lonely traveler in casual jacket standing on a quiet green hillside looking toward setting orange horizon clouds, natural film colors, zero text"
+    },
+    {
+      "quote": "Never let temporary comfort cost you your future crown.",
+      "accent": "future crown.",
+      "caption": "Small daily discipline builds rooms luck can never enter.",
+      "tone": "discipline",
+      "preferred_theme": "dark_panther",
+      "image_prompt": "Sharp black ink etching illustration on pure flat crisp white background, upper 35 percent completely blank white space, lower half showing a climber ascending steep rough stone stairs past a comfortable wooden rocking chair left behind at the bottom toward sunlit clouds, crisp lineart, zero text"
+    },
+    {
+      "quote": "Protect your quiet mind from crowds full of noise.",
+      "accent": "quiet mind",
+      "caption": "Solitude feels lonely only until you taste how peaceful it is.",
+      "tone": "solitude",
+      "preferred_theme": "lone_wolf",
+      "image_prompt": "Classic vintage fountain pen illustration on pure flat crisp white background, upper 35 percent completely blank white space, lower half showing a peaceful traveler sitting with a steaming mug inside a cozy cliffside wooden cabin doorway while heavy wind blows crowded noisy leaves far outside, ink crosshatching, zero text"
+    },
+    {
+      "quote": "Stop chasing closure from people comfortable hurting you.",
+      "accent": "chasing closure",
+      "caption": "Walking away cleanly is all the closure you ever need.",
+      "tone": "self_respect",
+      "preferred_theme": "obsidian_statue",
+      "image_prompt": "Detailed graphite and red-ink sketchbook art on pure crisp white paper, upper 35 percent completely blank white space, lower half showing a person walking calmly out through an open arched stone doorway leaving shattered cracked ceramic pieces on the floor behind under bright morning sunlight, zero text"
     }
   ],
   "carousel_series": [
     {
-      "series_title": "5 VISUAL TRUTHS THAT WILL CHANGE YOUR MINDSET",
-      "caption_lead": "Follow {brand} for mindset shifts and harsh truths worth saving.",
-      "visual_theme": "dark_knight",
+      "series_title": "4 visual truths everyone learns the hard way",
+      "caption_lead": "Save this series — 4 quiet truths worth remembering.",
+      "visual_theme": "vibrant_sunrise_pop",
       "slides": [
-        {"badge": "01 / 05", "quote": "THESE 5 TRUTHS WILL REWIRE YOUR MINDSET FOREVER.", "accent": "REWIRE YOUR MINDSET", "visual_theme": "dark_knight"},
-        {"badge": "02 / 05", "quote": "NEVER BE AN OPTION — BE THE PRIORITY OR WALK ALONE.", "accent": "PRIORITY", "visual_theme": "dark_eagle"},
-        {"badge": "03 / 05", "quote": "THE COLD WATER NEVER GETS WARMER IF YOU KEEP WAITING.", "accent": "NEVER GETS WARMER", "visual_theme": "dark_anime_rain"},
-        {"badge": "04 / 05", "quote": "STOP POURING GENUINE EFFORT INTO THE WRONG PERSON.", "accent": "WRONG PERSON.", "visual_theme": "dark_anime_warm"},
-        {"badge": "05 / 05", "quote": "DISAPPEAR IN SILENCE AND LET YOUR SUCCESS ANSWER EVERYTHING.", "accent": "SUCCESS ANSWER EVERYTHING.", "visual_theme": "obsidian_statue"}
+        {
+          "badge": "01 / 04",
+          "quote": "Sometimes you have to walk alone.",
+          "accent": "walk alone.",
+          "visual_theme": "lone_wolf",
+          "image_prompt": "Vintage black fountain pen crosshatch sketch on pure crisp white background, upper 35 percent blank white space, lower half showing a lone hooded traveler with backpack walking forward on a quiet countryside dirt lane past trees and antique lamp, zero text"
+        },
+        {
+          "badge": "02 / 04",
+          "quote": "Everyone has a different clock. Wait for yours.",
+          "accent": "different clock.",
+          "visual_theme": "dark_anime_rain",
+          "image_prompt": "Clean graphite pencil drawing on pure flat white background, upper 35 percent blank white space, lower half showing a calm boy sitting beside a large wooden sand hourglass watching a crimson-orange rising sun and distant birds, zero text"
+        },
+        {
+          "badge": "03 / 04",
+          "quote": "Carry only what you need for the climb ahead.",
+          "accent": "you need",
+          "visual_theme": "masked_samurai",
+          "image_prompt": "Vintage sepia ink sketch on pure crisp white paper, upper 35 percent blank white space, lower half showing a hiker with a small cloth bindle walking upward toward golden sunrise ridges past discarded heavy stones, zero text"
+        },
+        {
+          "badge": "04 / 04",
+          "quote": "More quiet action always brings greater rewards.",
+          "accent": "greater rewards.",
+          "visual_theme": "vibrant_sunrise_pop",
+          "image_prompt": "Vintage ink crosshatch illustration on pure crisp white background, upper 35 percent blank white space, lower half showing a digger excavating deep down in rocky soil right above a huge glowing buried diamond, zero text"
+        }
       ]
     },
     {
-      "series_title": "TIMELESS RULES EVERY STRONG MIND LIVES BY",
-      "caption_lead": "Follow {brand} for timeless rules every man should live by.",
-      "visual_theme": "dark_knight",
+      "series_title": "4 harsh truths about people and time",
+      "caption_lead": "Read these 4 reminders slowly today.",
+      "visual_theme": "dark_lion",
       "slides": [
-        {"badge": "RULE #01", "quote": "OBSERVE EVERYTHING QUIETLY — ACT LIKE YOU KNOW NOTHING.", "accent": "ACT LIKE YOU KNOW NOTHING.", "visual_theme": "noir_suit"},
-        {"badge": "RULE #02", "quote": "NEVER BEG FOR RESPECT. LOWER THEIR ACCESS IMMEDIATELY.", "accent": "LOWER THEIR ACCESS", "visual_theme": "dark_lion"},
-        {"badge": "RULE #03", "quote": "FREE YOURSELF FROM THE PRISON OF OVERTHINKING.", "accent": "PRISON OF OVERTHINKING.", "visual_theme": "dark_anime_moody"},
-        {"badge": "RULE #04", "quote": "CONTROL YOUR EMOTIONS OR PEOPLE WILL USE THEM AGAINST YOU.", "accent": "CONTROL YOUR EMOTIONS", "visual_theme": "masked_samurai"},
-        {"badge": "RULE #05", "quote": "BUILD YOUR LIFE SO LOUD THAT CRITICS GO SILENT.", "accent": "CRITICS GO SILENT.", "visual_theme": "night_city_silhouette"}
+        {
+          "badge": "01 / 04",
+          "quote": "Watch carefully — not every smile wishes you well.",
+          "accent": "not every smile",
+          "visual_theme": "dark_lion",
+          "image_prompt": "Sepia fountain pen ink sketch on pure crisp white background, upper 35 percent blank white space, lower half showing a young boy offering seeds to wild birds with one hand while quietly hiding a wire cage behind his back, zero text"
+        },
+        {
+          "badge": "02 / 04",
+          "quote": "The problem is thinking you still have endless time.",
+          "accent": "endless time.",
+          "visual_theme": "scarred_bear",
+          "image_prompt": "Storybook pencil illustration on pure flat white paper, upper 35 percent blank white space, lower half showing a sleeping rabbit under an oak tree while a steady tortoise walks ahead down the path, zero text"
+        },
+        {
+          "badge": "03 / 04",
+          "quote": "People remember your usefulness faster than your kindness.",
+          "accent": "usefulness",
+          "visual_theme": "shadow_boxer",
+          "image_prompt": "Editorial pen-and-ink metaphor on pure flat white background, upper 35 percent blank white space, lower half showing a giant hand unscrewing a dim human glass lightbulb above cracked discarded bulbs, zero text"
+        },
+        {
+          "badge": "04 / 04",
+          "quote": "Right ones stay through quiet seasons without asking.",
+          "accent": "Right ones",
+          "visual_theme": "bright_pastel_path",
+          "image_prompt": "Charcoal and crimson accent sketchbook art on pure crisp white paper, upper 35 percent blank white space, lower half showing a calm boy walking beach shoreline beside a bright red sun setting into quiet ocean ripples, zero text"
+        }
       ]
     },
     {
-      "series_title": "5 HARD TRUTHS ABOUT PEOPLE & LOYALTY",
-      "caption_lead": "Follow {brand} for lessons on self-respect, loyalty, and growth.",
-      "visual_theme": "dark_anime_moody",
+      "series_title": "4 sketchbook reminders for hard days",
+      "caption_lead": "Save this post for days when energy runs low.",
+      "visual_theme": "obsidian_statue",
       "slides": [
-        {"badge": "TRUTH #01", "quote": "NOBODY IS COMING TO SAVE YOU. BECOME YOUR OWN RESCUE PLAN.", "accent": "YOUR OWN RESCUE PLAN.", "visual_theme": "shadow_boxer"},
-        {"badge": "TRUTH #02", "quote": "PEOPLE BLAME YOUR REACTION TO IGNORE WHAT THEY DID FIRST.", "accent": "BLAME YOUR REACTION", "visual_theme": "dark_anime_rain"},
-        {"badge": "TRUTH #03", "quote": "YOU DON'T LOSE REAL ONES — YOU LOSE PEOPLE PRETENDING.", "accent": "PEOPLE PRETENDING.", "visual_theme": "lone_wolf"},
-        {"badge": "TRUTH #04", "quote": "STOP WATERING DEAD CONNECTIONS — INVEST IN YOURSELF.", "accent": "INVEST IN YOURSELF.", "visual_theme": "scarred_bear"},
-        {"badge": "TRUTH #05", "quote": "SUCCESS IS THE CLEANEST REVENGE FOR ANY DISRESPECT.", "accent": "CLEANEST REVENGE", "visual_theme": "obsidian_statue"}
+        {
+          "badge": "01 / 04",
+          "quote": "Never give up without putting up a fight.",
+          "accent": "a fight.",
+          "visual_theme": "obsidian_statue",
+          "image_prompt": "Black ink pencil illustration on pure flat white background, upper 35 percent blank white space, lower half showing a brave small frog clinging tightly to a tall heron beak above pond ripples, zero text"
+        },
+        {
+          "badge": "02 / 04",
+          "quote": "Your past was a lesson, never a life sentence.",
+          "accent": "just a lesson",
+          "visual_theme": "dark_anime_moody",
+          "image_prompt": "Sepia anime ink illustration with clean pale parchment upper sky, lower half showing a calm young man sitting on broken chains overlooking a bright warm city sunrise horizon, zero text"
+        },
+        {
+          "badge": "03 / 04",
+          "quote": "Stop comparing lives — appreciate how far you walked.",
+          "accent": "appreciate",
+          "visual_theme": "vibrant_sunrise_pop",
+          "image_prompt": "Poignant pen-and-ink sketch on pure crisp white background, upper 35 percent blank white space, lower half showing a barefoot boy beside a weathered brick wall watching another boy carrying a school backpack onward, zero text"
+        },
+        {
+          "badge": "04 / 04",
+          "quote": "Patience is calm strength while storms pass slowly.",
+          "accent": "calm strength",
+          "visual_theme": "dark_anime_warm",
+          "image_prompt": "Gentle vintage ink and pencil sketch on pure crisp white background, upper 35 percent blank white space, lower half showing an old fisherman steadily rowing a small wooden boat with lantern across misty tranquil lake water, zero text"
+        }
       ]
     }
   ],
   "combinatorial_parts": {
     "openers": [
-      "NEVER EXPLAIN YOUR STANDARDS TO PEOPLE WHO",
-      "SILENCE BECOMES POWERFUL THE DAY YOU REALIZE MOST PEOPLE",
-      "PROTECT YOUR ENERGY FROM ANYONE WHO",
-      "STAY PATIENT WHILE BUILDING IN PRIVATE; SOON THOSE WHO",
-      "DISCIPLINE MEANS CHOOSING YOUR FUTURE EVEN WHEN YOU",
-      "YOUR PEACE BECOMES UNTOUCHABLE ONCE YOU STOP CARING ABOUT PEOPLE WHO",
-      "A LONE WOLF NEVER LOSES SLEEP OVER CROWDS THAT",
-      "REAL RESPECT IS NEVER BEGGED FROM THOSE WHO",
-      "ONE YEAR OF PURE FOCUS WILL MAKE EVERYONE WHO",
-      "THE CLEANEST REVENGE IS OUTGROWING EVERYONE WHO"
+      "Sometimes the bravest thing is learning how to",
+      "Real peace arrives the exact morning you decide to",
+      "Most people quit just moments before they discover how to",
+      "Quiet discipline grows strong inside anyone willing to",
+      "Never mistake temporary applause for people ready to",
+      "Stop shrinking your honest heart around people afraid to",
+      "Everyone walks on a different clock — trust yourself to",
+      "Your past was only a hard lesson teaching you to",
+      "The right ones never force you to earn room or",
+      "Heavy chapters feel lighter the moment you choose to"
     ],
     "pivots": [
-      "ONLY CLAP WHEN IT BENEFITS THEM.",
-      "EXPECT LOYALTY WITHOUT OFFERING RESPECT.",
-      "DOUBTED WHAT YOU BUILT IN SILENCE.",
-      "MISTAKE YOUR CALMNESS FOR WEAKNESS.",
-      "ONLY VALUE YOU WHEN YOU ARE CONVENIENT.",
-      "TRADE LONG-TERM GREATNESS FOR CHEAP COMFORT.",
-      "WANT YOU SMALL SO THEY FEEL COMFORTABLE.",
-      "DISAPPEAR THE SECOND YOUR SEASON GETS HARD."
+      "walk forward quietly",
+      "let go of dead weight",
+      "protect your own peace",
+      "dig deeper beneath doubt",
+      "stay kind with clear eyes",
+      "trust actions over promises",
+      "keep rowing through the fog",
+      "stop begging for attention"
     ],
     "closers": [
-      "STAND FIRM AND MOVE ON.",
-      "BE THE PRIORITY OR WALK ALONE.",
-      "LET RESULTS DO THE TALKING.",
-      "CHOOSE YOURSELF EVERY TIME.",
-      "PROTECT YOUR PEACE AT ALL COSTS.",
-      "TURN EVERY DOUBT INTO FUEL.",
-      "NEVER LOOK BACK."
+      "when nobody claps yet.",
+      "and keep building silently.",
+      "while waiting for your season.",
+      "until results speak clearly.",
+      "without losing your warmth.",
+      "and appreciate your journey.",
+      "never trading worth for noise."
     ]
   },
   "cta_templates": {
     "savage_oneliner": [
-      "{caption}\n. . . . . .\n{hashtags}",
-      "{caption} ⚡\n. . . . . .\n{hashtags}"
+      "{caption} ✍️\n. . . . . .\n{hashtags}",
+      "{caption}\n\nSave this post if you needed it today.\n. . . . . .\n{hashtags}"
     ],
     "follow_cta": [
-      "Follow {brand} for {lead}\n. . . . . .\n{hashtags}",
-      "Save this post & follow {brand} for daily mindset art.\n. . . . . .\n{hashtags}"
+      "Follow {brand} — {lead}\n. . . . . .\n{hashtags}",
+      "Save & share this reminder.\nFollow {brand} for daily art quotes.\n. . . . . .\n{hashtags}"
     ],
     "motivational_punch": [
-      "{caption}\n\nFollow {brand} — join the 1% mindset.\n. . . . . .\n{hashtags}"
+      "{caption}\n\nWhich slide hit hardest? Comment below.\n. . . . . .\n{hashtags}"
     ],
     "reflection_cta": [
-      "{caption}\n\nSave this if you needed this reminder today.\n. . . . . .\n{hashtags}"
+      "{caption}\n\nRead that twice and save for later.\n. . . . . .\n{hashtags}"
     ],
     "yes_if_agree": [
-      "Type \"YES\" if you agree 💯\n\n{caption}\n. . . . . .\n{hashtags}"
+      "{caption}\n\nDrop a ❤️ if this speaks to you.\n. . . . . .\n{hashtags}"
     ]
   }
 }
