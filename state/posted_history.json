@@ -33,7 +33,10 @@
     "bd32b75ca919d8b9",
     "c946c2fff6779d7c",
     "19ca858b7abadfd1",
-    "1832079b15760c59"
+    "1832079b15760c59",
+    "19054aef87492902",
+    "1185057aaf140685",
+    "17e1a1b2a81586b5"
   ],
   "posts": [
     {
@@ -613,11 +616,63 @@
           "id": "4732116730446579"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-29T05:45:04.128979+00:00",
+      "slot": 1,
+      "archetype_id": 23,
+      "archetype_name": "The Price of Becoming Great",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "19054aef87492902",
+      "headline": "THE PRICE OF GREATNESS IS ISOLATION UNTIL YOUR VISION BECOMES REALITY",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "3359767454214673"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-29T05:45:39.320173+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "1185057aaf140685",
+      "headline": "STOP DIMMING YOUR LIGHT JUST TO MAKE OTHERS FEEL COMFORTABLE",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1814322576489132"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-29T05:46:14.408486+00:00",
+      "slot": 1,
+      "archetype_id": 5,
+      "archetype_name": "Eagle Vision — Fly Solo",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "17e1a1b2a81586b5",
+      "headline": "FLY SOLO BECAUSE TRUE AMBITION RARELY REQUIRES AN AUDIENCE TO WITNESS ITS RISE",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1078920221876361"
+        }
+      }
     }
   ],
   "slot_days": [
     "2026-11-28:s1",
     "2026-11-28:s2",
-    "2026-11-28:s3"
+    "2026-11-28:s3",
+    "2026-11-29:s1"
   ]
 }
