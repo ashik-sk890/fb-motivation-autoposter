@@ -623,6 +623,11 @@ class TestComposioPublisher(unittest.TestCase):
         self.assertIn(">AKS<", html_sky)
         self.assertIn(">@animekidstory<", html_sky)
 
+        with mock.patch.dict("os.environ", {"BRAND_HANDLE": "", "BRAND_NAME": ""}, clear=False):
+            env_cfg = AppConfig.from_env()
+            html_env = build_card_html(env_cfg, slide, "data:image/png;base64,AA", layout_style="saffron_editorial", page_brand="Mallick Yt", is_ai_art=True)
+            self.assertIn(">@mallickyt<", html_env)
+
     def test_publish_manifest_jobs_paces_pages_with_delay(self) -> None:
         from unittest import mock
 

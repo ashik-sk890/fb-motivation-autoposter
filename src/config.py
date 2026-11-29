@@ -58,9 +58,9 @@ class AppConfig:
         )
 
         return cls(
-            brand_name=os.getenv("BRAND_NAME", "Attitude | Motivation | Mindset").strip(),
+            brand_name=os.getenv("BRAND_NAME", "").strip() or "Attitude | Motivation | Mindset",
             brand_monogram=os.getenv("BRAND_MONOGRAM", "AP").strip()[:4] or "AP",
-            brand_handle=os.getenv("BRAND_HANDLE", "@attitude__mindset").strip(),
+            brand_handle=os.getenv("BRAND_HANDLE", "").strip() or "@attitude__mindset",
             composio_api_key=os.getenv("COMPOSIO_API_KEY", "").strip(),
             composio_user_id=os.getenv("COMPOSIO_USER_ID", "default").strip() or "default",
             composio_mcp_url=os.getenv("COMPOSIO_MCP_URL", "https://connect.composio.dev/mcp").strip(),

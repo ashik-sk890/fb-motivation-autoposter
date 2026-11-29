@@ -76,8 +76,8 @@ def _derive_page_branding(config: AppConfig, page_brand: str | None) -> tuple[st
         derived_mono = "".join(w[0].upper() for w in words)[:4] or config.brand_monogram
         slug = "".join(ch.lower() for ch in effective_name if ch.isalnum())
         derived_handle = f"@{slug}" if slug else config.brand_handle
-        mono = derived_mono if config.brand_monogram == "AP" else config.brand_monogram
-        handle = derived_handle if config.brand_handle in ("@attitude__mindset", "@attitude__test") else config.brand_handle
+        mono = derived_mono if config.brand_monogram in ("", "AP") else config.brand_monogram
+        handle = derived_handle if config.brand_handle in ("", "@attitude__mindset", "@attitude__test") else config.brand_handle
         return effective_name, mono, handle
     return effective_name, config.brand_monogram, config.brand_handle
 
@@ -98,26 +98,27 @@ def _render_paper_sketch_template(
     accent_underline_css: str,
     underline_svg: str,
     show_twig: bool = False,
+    font_sizes: tuple[int, int, int] = (78, 64, 52),
 ) -> str:
     """Render shared paper-cardstock layout cleanly across sketchbook, parchment, and yellow themes."""
     quote_txt = slide.quote.strip()
     q_html = _highlight_html(quote_txt, slide.accent, "key-accent")
-    font_px = _scale_font(quote_txt, large=72, medium=58, compact=48)
+    font_px = _scale_font(quote_txt, large=font_sizes[0], medium=font_sizes[1], compact=font_sizes[2])
     badge_html = f'<div class="slide-num">{badge}</div>' if badge else ""
     twig_html = _TWIG_CORNER_SVG if show_twig else ""
 
     if is_ai_art:
         art_css = (
-            f'.art-layer {{ position: absolute; left: 0; right: 0; top: 320px; bottom: 0; '
+            f'.art-layer {{ position: absolute; left: 0; right: 0; top: 370px; bottom: 85px; '
             f'background: url("{art_uri}") center bottom / cover no-repeat; '
             f'mix-blend-mode: multiply; filter: contrast(1.26) brightness(1.09); '
-            f'-webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 14%, black 28%, black 92%, transparent 100%); '
-            f'mask-image: linear-gradient(to bottom, transparent 0%, transparent 14%, black 28%, black 92%, transparent 100%); }}'
+            f'-webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 10%, black 22%, black 100%); '
+            f'mask-image: linear-gradient(to bottom, transparent 0%, transparent 10%, black 22%, black 100%); }}'
         )
         art_div = '<div class="art-layer"></div>'
     else:
         art_css = (
-            f'.art-layer {{ position: absolute; left: 0; right: 0; top: 340px; bottom: 0; '
+            f'.art-layer {{ position: absolute; left: 0; right: 0; top: 380px; bottom: 85px; '
             f'background: url("{art_uri}") center bottom / cover no-repeat; '
             f'mix-blend-mode: multiply; opacity: 0.92; }}'
         )
@@ -134,11 +135,11 @@ def _render_paper_sketch_template(
   .grain {{ position: absolute; inset: 0; background-image: url("{_PAPER_NOISE_URI}"); opacity: 0.55; pointer-events: none; }}
   .vignette {{ position: absolute; inset: 0; pointer-events: none; {vignette_css} }}
   {art_css}
-  .top-text {{ position: absolute; top: 145px; left: 82px; right: 82px; text-align: center; z-index: 3; }}
-  .slide-num {{ display: inline-block; margin-bottom: 14px; font-family: 'Lora', Georgia, serif; font-size: 23px; font-weight: 700; letter-spacing: 3px; color: {accent_color}; opacity: 0.9; }}
-  .quote {{ font-family: {quote_font}; font-size: {font_px}px; line-height: 1.24; font-weight: 700; color: {text_color}; letter-spacing: 0.2px; }}
+  .top-text {{ position: absolute; top: 195px; left: 76px; right: 76px; text-align: center; z-index: 3; }}
+  .slide-num {{ display: inline-block; margin-bottom: 14px; font-family: 'Lora', Georgia, serif; font-size: 24px; font-weight: 700; letter-spacing: 3px; color: {accent_color}; opacity: 0.9; }}
+  .quote {{ font-family: {quote_font}; font-size: {font_px}px; line-height: 1.22; font-weight: 700; color: {text_color}; letter-spacing: 0.2px; }}
   .key-accent {{ color: {accent_color}; {accent_underline_css} }}
-  .sig {{ position: absolute; left: 68px; bottom: 235px; z-index: 3; font-family: 'Caveat', 'Lora', cursive, serif; font-size: 30px; font-weight: 700; color: {text_color}; opacity: 0.62; }}
+  .sig {{ position: absolute; left: 68px; bottom: 255px; z-index: 4; font-family: 'Caveat', 'Lora', cursive, serif; font-size: 32px; font-weight: 700; color: {text_color}; opacity: 0.72; }}
 </style></head><body>
   <div class="card">
     <div class="grain"></div>
@@ -200,6 +201,7 @@ def _tpl_paper_sketch(slide: SlideContent, art_uri: str, handle: str, badge: str
         accent_underline_css="text-decoration: underline; text-decoration-color: rgba(220,38,38,0.8); text-underline-offset: 8px; text-decoration-thickness: 4px;",
         underline_svg=_RED_SWOOSH_SVG,
         show_twig=True,
+        font_sizes=(86, 72, 60),
     )
 
 
