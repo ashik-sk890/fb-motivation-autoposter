@@ -109,7 +109,7 @@ def _render_paper_sketch_template(
 
     if is_ai_art:
         art_css = (
-            f'.art-layer {{ position: absolute; left: 0; right: 0; top: 370px; bottom: 85px; '
+            f'.art-layer {{ position: absolute; left: 0; right: 0; top: 370px; bottom: 0; '
             f'background: url("{art_uri}") center bottom / cover no-repeat; '
             f'mix-blend-mode: multiply; filter: contrast(1.26) brightness(1.09); '
             f'-webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 10%, black 22%, black 100%); '
@@ -118,7 +118,7 @@ def _render_paper_sketch_template(
         art_div = '<div class="art-layer"></div>'
     else:
         art_css = (
-            f'.art-layer {{ position: absolute; left: 0; right: 0; top: 380px; bottom: 85px; '
+            f'.art-layer {{ position: absolute; left: 0; right: 0; top: 380px; bottom: 0; '
             f'background: url("{art_uri}") center bottom / cover no-repeat; '
             f'mix-blend-mode: multiply; opacity: 0.92; }}'
         )
@@ -270,7 +270,7 @@ def _tpl_sepia_story_noir(slide: SlideContent, art_uri: str, handle: str, badge:
   .slide-num {{ margin-bottom: 12px; font-family: 'Lora', serif; font-size: 22px; font-weight: 700; letter-spacing: 3px; color: #991b1b; }}
   .quote {{ font-family: 'Playfair Display', 'Lora', Georgia, serif; font-style: italic; font-size: {font_px}px; line-height: 1.24; font-weight: 800; color: #1a120b; text-shadow: 0 2px 14px rgba(238,224,198,0.85); }}
   .crimson {{ color: #991b1b; }}
-  .sig {{ position: absolute; left: 68px; bottom: 235px; font-family: 'Caveat', cursive; font-size: 29px; font-weight: 700; color: rgba(255,255,255,0.78); text-shadow: 0 2px 10px rgba(0,0,0,0.85); }}
+  .sig {{ position: absolute; left: 68px; bottom: 255px; font-family: 'Caveat', cursive; font-size: 32px; font-weight: 700; color: rgba(25,18,12,0.72); text-shadow: 0 1px 8px rgba(255,255,255,0.85); }}
 </style></head><body>
   <div class="card">
     <div class="sky-wash"></div>
