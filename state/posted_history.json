@@ -42,7 +42,10 @@
     "406c92fd1df58085",
     "2e4948e8a7175237",
     "16c29b3b016ff9a4",
-    "bb9b1ddb8eda7b0a"
+    "bb9b1ddb8eda7b0a",
+    "4c7297baa9fe86c3",
+    "85911b74938a0ffb",
+    "2b437371698a979f"
   ],
   "posts": [
     {
@@ -775,6 +778,57 @@
           "id": "2987521908270205"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-29T16:01:38.862404+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "4c7297baa9fe86c3",
+      "headline": "Starting over is just growing with better experience.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1147300711242226"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-29T16:02:13.485751+00:00",
+      "slot": 4,
+      "archetype_id": 32,
+      "archetype_name": "Actions Expose Everything Words Hide",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "85911b74938a0ffb",
+      "headline": "Actions expose everything words hide.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1470907788563517"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-29T16:02:48.047290+00:00",
+      "slot": 4,
+      "archetype_id": 27,
+      "archetype_name": "Never Explain Yourself to Small Minds",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "2b437371698a979f",
+      "headline": "Never explain yourself to small minds.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1955225338587790"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -783,6 +837,7 @@
     "2026-11-28:s3",
     "2026-11-29:s1",
     "2026-11-29:s2",
-    "2026-11-29:s3"
+    "2026-11-29:s3",
+    "2026-11-29:s4"
   ]
 }
