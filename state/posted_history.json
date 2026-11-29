@@ -36,7 +36,10 @@
     "1832079b15760c59",
     "19054aef87492902",
     "1185057aaf140685",
-    "17e1a1b2a81586b5"
+    "17e1a1b2a81586b5",
+    "7b22b7f332907a46",
+    "b32af377203ab432",
+    "406c92fd1df58085"
   ],
   "posts": [
     {
@@ -667,12 +670,64 @@
           "id": "1078920221876361"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-29T09:43:31.296685+00:00",
+      "slot": 2,
+      "archetype_id": 45,
+      "archetype_name": "Rules for Dealing With Disrespect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "7b22b7f332907a46",
+      "headline": "WHEN SOMEONE DISRESPECTS YOU IN PUBLIC, YOUR SILENCE STRIPS THEM OF THEIR POWER",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1180396701310945"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-29T09:44:05.059151+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "b32af377203ab432",
+      "headline": "STOP GIVING YOUR PEACE AWAY TO PEOPLE WHO PROFIT FROM YOUR CHAOS",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1832541141349421"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-29T09:44:39.486020+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "406c92fd1df58085",
+      "headline": "THE MAN WHO CONQUERS HIS ANGER HOLDS THE PEN THAT WRITES HIS DESTINY",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "953433237701535"
+        }
+      }
     }
   ],
   "slot_days": [
     "2026-11-28:s1",
     "2026-11-28:s2",
     "2026-11-28:s3",
-    "2026-11-29:s1"
+    "2026-11-29:s1",
+    "2026-11-29:s2"
   ]
 }
