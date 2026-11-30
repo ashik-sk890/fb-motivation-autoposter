@@ -45,7 +45,10 @@
     "bb9b1ddb8eda7b0a",
     "4c7297baa9fe86c3",
     "85911b74938a0ffb",
-    "2b437371698a979f"
+    "2b437371698a979f",
+    "90482165fe39c392",
+    "1d17667ef7a513de",
+    "3ab848d14ad0bc62"
   ],
   "posts": [
     {
@@ -829,6 +832,57 @@
           "id": "1955225338587790"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-30T04:31:58.457138+00:00",
+      "slot": 1,
+      "archetype_id": 17,
+      "archetype_name": "Don't Compete, Dominate",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "90482165fe39c392",
+      "headline": "While they argue over scraps, build your empire.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1849126789500105"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-30T04:32:32.684604+00:00",
+      "slot": 1,
+      "archetype_id": 47,
+      "archetype_name": "One Year of Pure Focus Changes Everything",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "1d17667ef7a513de",
+      "headline": "One year of pure focus changes everything.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2342223039899698"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-30T04:33:07.490989+00:00",
+      "slot": 1,
+      "archetype_id": 47,
+      "archetype_name": "One Year of Pure Focus Changes Everything",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "3ab848d14ad0bc62",
+      "headline": "A year of silence builds a lifetime of noise.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1100223929685783"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -838,6 +892,7 @@
     "2026-11-29:s1",
     "2026-11-29:s2",
     "2026-11-29:s3",
-    "2026-11-29:s4"
+    "2026-11-29:s4",
+    "2026-11-30:s1"
   ]
 }
