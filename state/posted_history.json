@@ -51,7 +51,11 @@
     "3ab848d14ad0bc62",
     "9ebefc55f97c394e",
     "5229dd04db1cbff8",
-    "f23872a87a81ca21"
+    "f23872a87a81ca21",
+    "827013471fdf37da",
+    "d4f01dc8d9b06043",
+    "b8de1c218a162cf0",
+    "4e28b25ba9c146af"
   ],
   "posts": [
     {
@@ -937,6 +941,74 @@
           "id": "1894350301561201"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-30T12:32:22.352300+00:00",
+      "slot": 3,
+      "archetype_id": 36,
+      "archetype_name": "Respect Is Earned in Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "827013471fdf37da",
+      "headline": "Real influence speaks softly and builds quietly.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1079318508500580"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-30T12:32:57.902355+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "d4f01dc8d9b06043",
+      "headline": "No hate, no revenge, just silent peace.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1763135982098872"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-30T12:33:31.829839+00:00",
+      "slot": 3,
+      "archetype_id": 41,
+      "archetype_name": "Cold Mornings Build Warm Futures",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b8de1c218a162cf0",
+      "headline": "Cold mornings build warm futures.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "923818187392278"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-30T12:34:09.276667+00:00",
+      "slot": 3,
+      "archetype_id": 33,
+      "archetype_name": "Stay Dangerous, Stay Disciplined",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "4e28b25ba9c146af",
+      "headline": "Comfort is a quiet trap.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1776074573478316"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -948,6 +1020,7 @@
     "2026-11-29:s3",
     "2026-11-29:s4",
     "2026-11-30:s1",
-    "2026-11-30:s2"
+    "2026-11-30:s2",
+    "2026-11-30:s3"
   ]
 }
