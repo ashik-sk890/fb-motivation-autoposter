@@ -48,7 +48,10 @@
     "2b437371698a979f",
     "90482165fe39c392",
     "1d17667ef7a513de",
-    "3ab848d14ad0bc62"
+    "3ab848d14ad0bc62",
+    "9ebefc55f97c394e",
+    "5229dd04db1cbff8",
+    "f23872a87a81ca21"
   ],
   "posts": [
     {
@@ -883,6 +886,57 @@
           "id": "1100223929685783"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-30T08:33:52.903986+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "9ebefc55f97c394e",
+      "headline": "Every time you react in anger, you hand them the steering wheel.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1825026888726773"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-30T08:34:26.846574+00:00",
+      "slot": 2,
+      "archetype_id": 39,
+      "archetype_name": "Detach From Outcomes, Attach to Effort",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "5229dd04db1cbff8",
+      "headline": "Plant the seed today. The harvest belongs to time.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1673639707665971"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-30T08:35:02.119017+00:00",
+      "slot": 2,
+      "archetype_id": 28,
+      "archetype_name": "7 Daily Habits of the 1% Club",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "f23872a87a81ca21",
+      "headline": "Protect your morning silence before the world demands your attention.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1894350301561201"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -893,6 +947,7 @@
     "2026-11-29:s2",
     "2026-11-29:s3",
     "2026-11-29:s4",
-    "2026-11-30:s1"
+    "2026-11-30:s1",
+    "2026-11-30:s2"
   ]
 }
