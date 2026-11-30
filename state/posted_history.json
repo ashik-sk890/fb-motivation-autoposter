@@ -55,7 +55,10 @@
     "827013471fdf37da",
     "d4f01dc8d9b06043",
     "b8de1c218a162cf0",
-    "4e28b25ba9c146af"
+    "4e28b25ba9c146af",
+    "209c1e38aa392dca",
+    "883cd466f78ff130",
+    "def2056f48031b0e"
   ],
   "posts": [
     {
@@ -1009,6 +1012,57 @@
           "id": "1776074573478316"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-30T16:03:51.324248+00:00",
+      "slot": 4,
+      "archetype_id": 24,
+      "archetype_name": "If Nobody Hates You, You're Boring",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "209c1e38aa392dca",
+      "headline": "If nobody dislikes you, you stand for nothing.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1193733303246629"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-30T16:04:28.345920+00:00",
+      "slot": 4,
+      "archetype_id": 9,
+      "archetype_name": "No Begging, No Chasing",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "883cd466f78ff130",
+      "headline": "If they want to walk away, open the door.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1193965513008444"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-30T16:05:03.823989+00:00",
+      "slot": 4,
+      "archetype_id": 26,
+      "archetype_name": "King Who Fights Alone",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "def2056f48031b0e",
+      "headline": "Sometimes the king has to fight his own battles.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1493978966178937"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -1021,6 +1075,7 @@
     "2026-11-29:s4",
     "2026-11-30:s1",
     "2026-11-30:s2",
-    "2026-11-30:s3"
+    "2026-11-30:s3",
+    "2026-11-30:s4"
   ]
 }
