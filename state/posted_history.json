@@ -70,7 +70,11 @@
     "08106feaf22440f7",
     "cdedbcd6f895fd6f",
     "de9d6939509631d5",
-    "136b4473fea5aecd"
+    "136b4473fea5aecd",
+    "e38aa64d297e7ccf",
+    "934787e989c4e1c9",
+    "f2c4e17b8def062f",
+    "48adfb1a23defcba"
   ],
   "posts": [
     {
@@ -1279,6 +1283,74 @@
           "id": "2200614303858563"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-01T16:01:56.246368+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "e38aa64d297e7ccf",
+      "headline": "Starting over is just growing twice as wise.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2328577291316459"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-01T16:02:32.262427+00:00",
+      "slot": 4,
+      "archetype_id": 4,
+      "archetype_name": "Anti-Hero Noir Realism",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "934787e989c4e1c9",
+      "headline": "Not everyone deserves your silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2677998689314406"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-01T16:03:07.589805+00:00",
+      "slot": 4,
+      "archetype_id": 14,
+      "archetype_name": "Kindest Rude Person (Boundaries)",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f2c4e17b8def062f",
+      "headline": "I smile while slamming the door in your face.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1135062726007725"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-01T16:03:42.828671+00:00",
+      "slot": 4,
+      "archetype_id": 3,
+      "archetype_name": "Lone Wolf Solitude",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "48adfb1a23defcba",
+      "headline": "Sometimes choosing peace means standing entirely alone.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1459969158996192"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -1295,6 +1367,7 @@
     "2026-11-30:s4",
     "2026-12-01:s1",
     "2026-12-01:s2",
-    "2026-12-01:s3"
+    "2026-12-01:s3",
+    "2026-12-01:s4"
   ]
 }
