@@ -58,7 +58,11 @@
     "4e28b25ba9c146af",
     "209c1e38aa392dca",
     "883cd466f78ff130",
-    "def2056f48031b0e"
+    "def2056f48031b0e",
+    "d74d07b5ea8c68b3",
+    "60d6498605e78ef8",
+    "f57d3c4b46bdc1ea",
+    "14b60ade9eb08eca"
   ],
   "posts": [
     {
@@ -1063,6 +1067,74 @@
           "id": "1493978966178937"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-01T04:32:21.115921+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "d74d07b5ea8c68b3",
+      "headline": "Nobody is coming to save you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1918462942933648"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-01T04:32:55.636681+00:00",
+      "slot": 1,
+      "archetype_id": 8,
+      "archetype_name": "Sunk Cost Trap — Walk Away",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "60d6498605e78ef8",
+      "headline": "Walking away isn't losing. It's stopping the bleeding.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1775997526824447"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-01T04:33:31.254228+00:00",
+      "slot": 1,
+      "archetype_id": 37,
+      "archetype_name": "They Doubted You — Let Them Watch",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f57d3c4b46bdc1ea",
+      "headline": "Let them doubt, your results will speak.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1199396439087171"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-01T04:34:06.523314+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "14b60ade9eb08eca",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1522476723275028"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -1076,6 +1148,7 @@
     "2026-11-30:s1",
     "2026-11-30:s2",
     "2026-11-30:s3",
-    "2026-11-30:s4"
+    "2026-11-30:s4",
+    "2026-12-01:s1"
   ]
 }
