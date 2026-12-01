@@ -66,7 +66,11 @@
     "980892522a73998d",
     "0cba7088ddbfc2e1",
     "4f0b8d60c0dd505d",
-    "1c7210c8ff54657b"
+    "1c7210c8ff54657b",
+    "08106feaf22440f7",
+    "cdedbcd6f895fd6f",
+    "de9d6939509631d5",
+    "136b4473fea5aecd"
   ],
   "posts": [
     {
@@ -1207,6 +1211,74 @@
           "id": "1172769915218915"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-01T11:09:14.735556+00:00",
+      "slot": 3,
+      "archetype_id": 31,
+      "archetype_name": "Be So Private Nobody Can Target You",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "08106feaf22440f7",
+      "headline": "Be a ghost in a world that wants to know everything.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1453024097024095"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-01T11:09:49.041633+00:00",
+      "slot": 3,
+      "archetype_id": 20,
+      "archetype_name": "Watch How Quiet People Move",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "cdedbcd6f895fd6f",
+      "headline": "The quietest rivers run the deepest.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1154697690501497"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-01T11:10:23.713057+00:00",
+      "slot": 3,
+      "archetype_id": 33,
+      "archetype_name": "Stay Dangerous, Stay Disciplined",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "de9d6939509631d5",
+      "headline": "Discipline is choosing what you want most over what you want now.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2683194388806229"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-01T11:10:58.367709+00:00",
+      "slot": 3,
+      "archetype_id": 36,
+      "archetype_name": "Respect Is Earned in Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "136b4473fea5aecd",
+      "headline": "Real respect is earned in absolute silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2200614303858563"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -1222,6 +1294,7 @@
     "2026-11-30:s3",
     "2026-11-30:s4",
     "2026-12-01:s1",
-    "2026-12-01:s2"
+    "2026-12-01:s2",
+    "2026-12-01:s3"
   ]
 }
