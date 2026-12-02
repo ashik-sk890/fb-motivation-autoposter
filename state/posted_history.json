@@ -74,7 +74,11 @@
     "e38aa64d297e7ccf",
     "934787e989c4e1c9",
     "f2c4e17b8def062f",
-    "48adfb1a23defcba"
+    "48adfb1a23defcba",
+    "b8925d80df751360",
+    "0b8656ee099de27c",
+    "8b2c9dd50d79c70a",
+    "9810102f2e0626df"
   ],
   "posts": [
     {
@@ -1351,6 +1355,74 @@
           "id": "1459969158996192"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-02T04:32:11.268751+00:00",
+      "slot": 1,
+      "archetype_id": 18,
+      "archetype_name": "Protect Your Peace at All Costs",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b8925d80df751360",
+      "headline": "Sometimes silence is the best boundary.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "3258977974303227"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-02T04:32:45.296115+00:00",
+      "slot": 1,
+      "archetype_id": 17,
+      "archetype_name": "Don't Compete, Dominate",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "0b8656ee099de27c",
+      "headline": "Stop racing others when you own the whole track.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1473797421590386"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-02T04:33:19.901509+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "8b2c9dd50d79c70a",
+      "headline": "Everyone has a different clock. Wait for your time.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1632220448920430"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-02T04:33:54.820014+00:00",
+      "slot": 1,
+      "archetype_id": 22,
+      "archetype_name": "Never Go Back to What Broke You",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "9810102f2e0626df",
+      "headline": "Never go back to the cage that taught you how to fly.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1677804730495346"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -1368,6 +1440,7 @@
     "2026-12-01:s1",
     "2026-12-01:s2",
     "2026-12-01:s3",
-    "2026-12-01:s4"
+    "2026-12-01:s4",
+    "2026-12-02:s1"
   ]
 }
