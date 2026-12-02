@@ -82,7 +82,11 @@
     "968ee7673b78e3ea",
     "e0f9997fea42c6be",
     "84fb1c91683f75d0",
-    "32888612357ba72f"
+    "32888612357ba72f",
+    "3b9a11a606398265",
+    "59d945e35c06dda0",
+    "abf9cde3f2c0e1da",
+    "9d471b4b615cbd7f"
   ],
   "posts": [
     {
@@ -1495,6 +1499,74 @@
           "id": "1422608092980873"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-02T11:04:54.273351+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "3b9a11a606398265",
+      "headline": "Silence hurts fake people way more than arguing ever could.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1344127634470992"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-02T11:05:28.511138+00:00",
+      "slot": 3,
+      "archetype_id": 12,
+      "archetype_name": "Outgrowing Your Environment",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "59d945e35c06dda0",
+      "headline": "You can't bloom in a room that was meant to keep you small.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2239603123567846"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-02T11:06:02.758400+00:00",
+      "slot": 3,
+      "archetype_id": 19,
+      "archetype_name": "Nobody Cares, Work Harder",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "abf9cde3f2c0e1da",
+      "headline": "Nobody cares about your excuses. Work harder.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2272813873279171"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-02T11:06:36.442901+00:00",
+      "slot": 3,
+      "archetype_id": 42,
+      "archetype_name": "Trust Is Expensive — Spend It Wisely",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "9d471b4b615cbd7f",
+      "headline": "Trust is too expensive for cheap people.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1385245210214198"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -1514,6 +1586,7 @@
     "2026-12-01:s3",
     "2026-12-01:s4",
     "2026-12-02:s1",
-    "2026-12-02:s2"
+    "2026-12-02:s2",
+    "2026-12-02:s3"
   ]
 }
