@@ -78,7 +78,11 @@
     "b8925d80df751360",
     "0b8656ee099de27c",
     "8b2c9dd50d79c70a",
-    "9810102f2e0626df"
+    "9810102f2e0626df",
+    "968ee7673b78e3ea",
+    "e0f9997fea42c6be",
+    "84fb1c91683f75d0",
+    "32888612357ba72f"
   ],
   "posts": [
     {
@@ -1423,6 +1427,74 @@
           "id": "1677804730495346"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-02T08:34:13.310138+00:00",
+      "slot": 2,
+      "archetype_id": 39,
+      "archetype_name": "Detach From Outcomes, Attach to Effort",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "968ee7673b78e3ea",
+      "headline": "Plant the seed today, let go of when it blooms.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2397365507760271"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-02T08:34:47.802336+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "e0f9997fea42c6be",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1946830786699809"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-02T08:35:22.586502+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "84fb1c91683f75d0",
+      "headline": "Not every reaction requires your energy.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2239701073259824"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-02T08:35:57.967859+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "32888612357ba72f",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1422608092980873"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -1441,6 +1513,7 @@
     "2026-12-01:s2",
     "2026-12-01:s3",
     "2026-12-01:s4",
-    "2026-12-02:s1"
+    "2026-12-02:s1",
+    "2026-12-02:s2"
   ]
 }
