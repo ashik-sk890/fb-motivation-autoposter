@@ -86,7 +86,11 @@
     "3b9a11a606398265",
     "59d945e35c06dda0",
     "abf9cde3f2c0e1da",
-    "9d471b4b615cbd7f"
+    "9d471b4b615cbd7f",
+    "aa4bcea32bf7c509",
+    "2267a5df371167e7",
+    "dbdd1a537646f979",
+    "b5bf702ec939b2dc"
   ],
   "posts": [
     {
@@ -1567,6 +1571,74 @@
           "id": "1385245210214198"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-02T15:10:03.203952+00:00",
+      "slot": 4,
+      "archetype_id": 43,
+      "archetype_name": "Heartless Doesn't Mean Weak",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "aa4bcea32bf7c509",
+      "headline": "A soft heart learned to wear armor.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "29672169399134428"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-02T15:10:38.908208+00:00",
+      "slot": 4,
+      "archetype_id": 14,
+      "archetype_name": "Kindest Rude Person (Boundaries)",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "2267a5df371167e7",
+      "headline": "Polite boundaries keep the wrong people away.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2139182346726930"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-02T15:11:13.812656+00:00",
+      "slot": 4,
+      "archetype_id": 9,
+      "archetype_name": "No Begging, No Chasing",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "dbdd1a537646f979",
+      "headline": "May my critics live long enough to watch me win.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1471799857706944"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-02T15:11:48.074542+00:00",
+      "slot": 4,
+      "archetype_id": 4,
+      "archetype_name": "Anti-Hero Noir Realism",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b5bf702ec939b2dc",
+      "headline": "Sometimes staying silent is the loudest answer.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1871659054037365"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -1587,6 +1659,7 @@
     "2026-12-01:s4",
     "2026-12-02:s1",
     "2026-12-02:s2",
-    "2026-12-02:s3"
+    "2026-12-02:s3",
+    "2026-12-02:s4"
   ]
 }
