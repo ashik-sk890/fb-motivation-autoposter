@@ -106,7 +106,11 @@
     "6de128e052847731",
     "2d05fb93015822fc",
     "ea3ff36c7ec3346b",
-    "4bc9656f7514a6c0"
+    "4bc9656f7514a6c0",
+    "470707d26e5c395e",
+    "1e8632a54952a76e",
+    "25c94b3e8a96f49e",
+    "7e9e5c1a204e1f5e"
   ],
   "posts": [
     {
@@ -1927,6 +1931,74 @@
           "id": "2302757603623967"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-03T18:38:58.609997+00:00",
+      "slot": 4,
+      "archetype_id": 30,
+      "archetype_name": "From Rock Bottom to Untouchable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "470707d26e5c395e",
+      "headline": "They thought they buried you, but you were just seeds.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1859367118438882"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-03T18:39:32.741750+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "1e8632a54952a76e",
+      "headline": "Starting over is just planting the seed again.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1129495786556359"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-03T18:40:07.562968+00:00",
+      "slot": 4,
+      "archetype_id": 9,
+      "archetype_name": "No Begging, No Chasing",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "25c94b3e8a96f49e",
+      "headline": "Sometimes you have to walk alone.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1725200225877050"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-03T18:40:41.643585+00:00",
+      "slot": 4,
+      "archetype_id": 9,
+      "archetype_name": "No Begging, No Chasing",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "7e9e5c1a204e1f5e",
+      "headline": "If it requires begging, let it go.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2208227216784094"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -1952,6 +2024,7 @@
     "2026-12-03:s1",
     "2026-12-03:s2",
     "2026-12-03:s3",
-    "2026-12-03:s4"
+    "2026-12-03:s4",
+    "2026-12-04:s4"
   ]
 }
