@@ -94,7 +94,11 @@
     "9e8719d3ad677eb2",
     "4105a2a78bc9675c",
     "72d52668e5138d0b",
-    "4a2974e4956465c5"
+    "4a2974e4956465c5",
+    "b10056dab16d6285",
+    "988108857c93cd2b",
+    "d0f0eb6422721797",
+    "6abf90ddcacf69d5"
   ],
   "posts": [
     {
@@ -1711,6 +1715,74 @@
           "id": "3633224690180912"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-03T07:14:39.758619+00:00",
+      "slot": 2,
+      "archetype_id": 39,
+      "archetype_name": "Detach From Outcomes, Attach to Effort",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "b10056dab16d6285",
+      "headline": "Plant the seed, but do not demand the flower.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1196138646282609"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-03T07:15:13.426286+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "988108857c93cd2b",
+      "headline": "Protect your peace by saying no.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2668240306963526"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-03T07:15:47.868773+00:00",
+      "slot": 2,
+      "archetype_id": 45,
+      "archetype_name": "Rules for Dealing With Disrespect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "d0f0eb6422721797",
+      "headline": "Never wrestle with a pig, you both get dirty.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2273154919918504"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-03T07:16:22.335239+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "6abf90ddcacf69d5",
+      "headline": "When angry, you give others the steering wheel.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1473374301582511"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -1733,6 +1805,7 @@
     "2026-12-02:s2",
     "2026-12-02:s3",
     "2026-12-02:s4",
-    "2026-12-03:s1"
+    "2026-12-03:s1",
+    "2026-12-03:s2"
   ]
 }
