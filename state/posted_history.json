@@ -98,7 +98,11 @@
     "b10056dab16d6285",
     "988108857c93cd2b",
     "d0f0eb6422721797",
-    "6abf90ddcacf69d5"
+    "6abf90ddcacf69d5",
+    "ef3e050004513e67",
+    "a12564d551f44bcb",
+    "8a48f416f5ede3d6",
+    "c949665bf05c7edd"
   ],
   "posts": [
     {
@@ -1783,6 +1787,74 @@
           "id": "1473374301582511"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-03T11:13:17.179243+00:00",
+      "slot": 3,
+      "archetype_id": 7,
+      "archetype_name": "Silent Grind — Let Results Scream",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "ef3e050004513e67",
+      "headline": "Keep your goals secret and let your success make the noise.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1164292952917411"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-03T11:13:52.449300+00:00",
+      "slot": 3,
+      "archetype_id": 7,
+      "archetype_name": "Silent Grind — Let Results Scream",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "a12564d551f44bcb",
+      "headline": "Work in silence and let your success make the noise.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2369036587254192"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-03T11:14:27.047880+00:00",
+      "slot": 3,
+      "archetype_id": 33,
+      "archetype_name": "Stay Dangerous, Stay Disciplined",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "8a48f416f5ede3d6",
+      "headline": "Discipline is doing what needs to be done even when you don't want to.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1176224491396741"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-03T11:15:13.770868+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "c949665bf05c7edd",
+      "headline": "A warm couch builds a cold future.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1667040848451698"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -1806,6 +1878,7 @@
     "2026-12-02:s3",
     "2026-12-02:s4",
     "2026-12-03:s1",
-    "2026-12-03:s2"
+    "2026-12-03:s2",
+    "2026-12-03:s3"
   ]
 }
