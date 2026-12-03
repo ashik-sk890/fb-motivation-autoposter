@@ -90,7 +90,11 @@
     "aa4bcea32bf7c509",
     "2267a5df371167e7",
     "dbdd1a537646f979",
-    "b5bf702ec939b2dc"
+    "b5bf702ec939b2dc",
+    "9e8719d3ad677eb2",
+    "4105a2a78bc9675c",
+    "72d52668e5138d0b",
+    "4a2974e4956465c5"
   ],
   "posts": [
     {
@@ -1639,6 +1643,74 @@
           "id": "1871659054037365"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-03T04:32:05.892849+00:00",
+      "slot": 1,
+      "archetype_id": 8,
+      "archetype_name": "Sunk Cost Trap — Walk Away",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "9e8719d3ad677eb2",
+      "headline": "Walking away isn't losing. It's refusing to lose more.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1781504523647302"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-03T04:32:40.231060+00:00",
+      "slot": 1,
+      "archetype_id": 8,
+      "archetype_name": "Sunk Cost Trap — Walk Away",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "4105a2a78bc9675c",
+      "headline": "Sometimes the hardest strength is just walking away.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "999860106530942"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-03T04:33:13.975448+00:00",
+      "slot": 1,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "72d52668e5138d0b",
+      "headline": "Choosing yourself always feels selfish until you realize it is survival.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2203518256867819"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-03T04:33:48.608133+00:00",
+      "slot": 1,
+      "archetype_id": 5,
+      "archetype_name": "Eagle Vision — Fly Solo",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "4a2974e4956465c5",
+      "headline": "Eagles fly alone because greatness has no crowd.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "3633224690180912"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -1660,6 +1732,7 @@
     "2026-12-02:s1",
     "2026-12-02:s2",
     "2026-12-02:s3",
-    "2026-12-02:s4"
+    "2026-12-02:s4",
+    "2026-12-03:s1"
   ]
 }
