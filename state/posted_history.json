@@ -114,7 +114,11 @@
     "84fff453cfbc04d7",
     "12c7972f0eccf48e",
     "ec71069f4afa84c4",
-    "2fac9d0b807f3b13"
+    "2fac9d0b807f3b13",
+    "6068f9faa8f2a2f0",
+    "37917d704fef4906",
+    "c694b0be9cb4ccc6",
+    "19ce38ce0bd972b8"
   ],
   "posts": [
     {
@@ -2071,6 +2075,74 @@
           "id": "29639962068963385"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-04T08:33:53.389574+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "6068f9faa8f2a2f0",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1166613749062018"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-04T08:34:28.371476+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "37917d704fef4906",
+      "headline": "Let them bark, the mountain does not move.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1127732373468131"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-04T08:35:02.860153+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "c694b0be9cb4ccc6",
+      "headline": "Let them misunderstand. Your peace is worth more.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1149855757658768"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-04T08:35:38.873186+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "19ce38ce0bd972b8",
+      "headline": "What happens outside cannot touch what lives inside.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1631806141378375"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -2098,6 +2170,7 @@
     "2026-12-03:s3",
     "2026-12-03:s4",
     "2026-12-04:s4",
-    "2026-12-04:s1"
+    "2026-12-04:s1",
+    "2026-12-04:s2"
   ]
 }
