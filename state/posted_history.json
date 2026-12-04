@@ -118,7 +118,11 @@
     "6068f9faa8f2a2f0",
     "37917d704fef4906",
     "c694b0be9cb4ccc6",
-    "19ce38ce0bd972b8"
+    "19ce38ce0bd972b8",
+    "7e29da81f31dab2c",
+    "a78aca5a5fd7f3ce",
+    "55f5bd55ce42b4d8",
+    "ca148e6f373bb789"
   ],
   "posts": [
     {
@@ -2143,6 +2147,74 @@
           "id": "1631806141378375"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-04T12:33:06.729924+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "7e29da81f31dab2c",
+      "headline": "No hate, no revenge. Just absolute silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1194797476419995"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-04T12:33:40.261965+00:00",
+      "slot": 3,
+      "archetype_id": 7,
+      "archetype_name": "Silent Grind — Let Results Scream",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "a78aca5a5fd7f3ce",
+      "headline": "Let your silence do the talking.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2195207014419391"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-04T12:34:15.133559+00:00",
+      "slot": 3,
+      "archetype_id": 19,
+      "archetype_name": "Nobody Cares, Work Harder",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "55f5bd55ce42b4d8",
+      "headline": "Nobody cares about your excuses, work harder.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1523564576306172"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-04T12:34:49.746321+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "ca148e6f373bb789",
+      "headline": "Kindness with conditions.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1957521388987082"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -2171,6 +2243,7 @@
     "2026-12-03:s4",
     "2026-12-04:s4",
     "2026-12-04:s1",
-    "2026-12-04:s2"
+    "2026-12-04:s2",
+    "2026-12-04:s3"
   ]
 }
