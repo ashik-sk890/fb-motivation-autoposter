@@ -130,7 +130,11 @@
     "27c1477a583cdd4a",
     "8c3f4d3bf99fe682",
     "ad286ecc818d7c10",
-    "b52fefb76b2eb215"
+    "b52fefb76b2eb215",
+    "86c159a1e73db17a",
+    "06ab2eabd7c3c0d0",
+    "a38fd2d400aacc0c",
+    "8bb566b12184b0b4"
   ],
   "posts": [
     {
@@ -2359,6 +2363,74 @@
           "id": "1717173730073325"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-05T12:32:32.269381+00:00",
+      "slot": 3,
+      "archetype_id": 33,
+      "archetype_name": "Stay Dangerous, Stay Disciplined",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "86c159a1e73db17a",
+      "headline": "Comfort is a quiet thief waiting in the dark.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1154308793963011"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-05T12:33:07.689682+00:00",
+      "slot": 3,
+      "archetype_id": 29,
+      "archetype_name": "Cut Off Energy Vampires",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "06ab2eabd7c3c0d0",
+      "headline": "Protect your energy by walking away from takers.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2274266536847173"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-05T12:33:42.925974+00:00",
+      "slot": 3,
+      "archetype_id": 34,
+      "archetype_name": "Your Circle Reflects Your Future",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "a38fd2d400aacc0c",
+      "headline": "You become who you spend your time with.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1651188563421004"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-05T12:34:18.716299+00:00",
+      "slot": 3,
+      "archetype_id": 41,
+      "archetype_name": "Cold Mornings Build Warm Futures",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "8bb566b12184b0b4",
+      "headline": "Cold mornings build the warmth of your future.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1144972734997646"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -2390,6 +2462,7 @@
     "2026-12-04:s2",
     "2026-12-04:s3",
     "2026-12-05:s1",
-    "2026-12-05:s2"
+    "2026-12-05:s2",
+    "2026-12-05:s3"
   ]
 }
