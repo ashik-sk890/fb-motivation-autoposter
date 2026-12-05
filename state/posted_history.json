@@ -126,7 +126,11 @@
     "a396b5edd1fc4b44",
     "4c012398eb92b4c8",
     "487051ffdfbd3d9a",
-    "ea6f9449b0c28b17"
+    "ea6f9449b0c28b17",
+    "27c1477a583cdd4a",
+    "8c3f4d3bf99fe682",
+    "ad286ecc818d7c10",
+    "b52fefb76b2eb215"
   ],
   "posts": [
     {
@@ -2287,6 +2291,74 @@
           "id": "1178465604525586"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-05T08:33:52.446798+00:00",
+      "slot": 2,
+      "archetype_id": 38,
+      "archetype_name": "5 Signs You Are Leveling Up",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "27c1477a583cdd4a",
+      "headline": "You stop explaining yourself to people who are committed to misunderstanding you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1185748484040206"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-05T08:34:27.484898+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "8c3f4d3bf99fe682",
+      "headline": "When you react in anger, you hand them the steering wheel.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1892887398811326"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-05T08:35:01.536618+00:00",
+      "slot": 2,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "ad286ecc818d7c10",
+      "headline": "Not everyone deserves your loyalty.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1464304892547412"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-05T08:35:35.740664+00:00",
+      "slot": 2,
+      "archetype_id": 39,
+      "archetype_name": "Detach From Outcomes, Attach to Effort",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "b52fefb76b2eb215",
+      "headline": "Plant the seed today, let go of tomorrow.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1717173730073325"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -2317,6 +2389,7 @@
     "2026-12-04:s1",
     "2026-12-04:s2",
     "2026-12-04:s3",
-    "2026-12-05:s1"
+    "2026-12-05:s1",
+    "2026-12-05:s2"
   ]
 }
