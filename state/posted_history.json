@@ -134,7 +134,11 @@
     "86c159a1e73db17a",
     "06ab2eabd7c3c0d0",
     "a38fd2d400aacc0c",
-    "8bb566b12184b0b4"
+    "8bb566b12184b0b4",
+    "c639c059c28bad7f",
+    "d536541f4b6528ed",
+    "ff4528126b42831d",
+    "e3b0f1b0668b701b"
   ],
   "posts": [
     {
@@ -2431,6 +2435,74 @@
           "id": "1144972734997646"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-05T16:01:43.750307+00:00",
+      "slot": 4,
+      "archetype_id": 24,
+      "archetype_name": "If Nobody Hates You, You're Boring",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "c639c059c28bad7f",
+      "headline": "If nobody dislikes you, you are doing nothing remarkable.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "3473113242859565"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-05T16:02:17.281049+00:00",
+      "slot": 4,
+      "archetype_id": 27,
+      "archetype_name": "Never Explain Yourself to Small Minds",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "d536541f4b6528ed",
+      "headline": "The problem is that you think you have too much time.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1689216605996458"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-05T16:02:52.109232+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "ff4528126b42831d",
+      "headline": "An empty page holds all your best chapters.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1180700340960149"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-05T16:03:26.117312+00:00",
+      "slot": 4,
+      "archetype_id": 24,
+      "archetype_name": "If Nobody Hates You, You're Boring",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "e3b0f1b0668b701b",
+      "headline": "If nobody hates you, you are probably doing nothing memorable.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2185347272188665"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -2463,6 +2535,7 @@
     "2026-12-04:s3",
     "2026-12-05:s1",
     "2026-12-05:s2",
-    "2026-12-05:s3"
+    "2026-12-05:s3",
+    "2026-12-05:s4"
   ]
 }
