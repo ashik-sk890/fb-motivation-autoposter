@@ -150,7 +150,11 @@
     "3a0029164287dead",
     "883e8afb84e652da",
     "fbc9973dd030f758",
-    "0d9dd75a065da0ee"
+    "0d9dd75a065da0ee",
+    "718880da2b2cf4b4",
+    "5f5625e86c8f824c",
+    "bc53e038bf5976ae",
+    "3f18fa23028cfbd7"
   ],
   "posts": [
     {
@@ -2719,6 +2723,74 @@
           "id": "2305567653625191"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:02:25.697118+00:00",
+      "slot": 4,
+      "archetype_id": 32,
+      "archetype_name": "Actions Expose Everything Words Hide",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "718880da2b2cf4b4",
+      "headline": "Society loves you when you are useful, and forgets when you aren't.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "945108771902084"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:03:00.107483+00:00",
+      "slot": 4,
+      "archetype_id": 1,
+      "archetype_name": "Apex Patience & Revenge Warning",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "5f5625e86c8f824c",
+      "headline": "True patience means smiling while sharpening the blade in silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1609098561235391"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:03:34.488659+00:00",
+      "slot": 4,
+      "archetype_id": 9,
+      "archetype_name": "No Begging, No Chasing",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "bc53e038bf5976ae",
+      "headline": "Never chase what is meant to stay.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "4534246250172923"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:04:08.135829+00:00",
+      "slot": 4,
+      "archetype_id": 16,
+      "archetype_name": "Pain Builds Monsters",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "3f18fa23028cfbd7",
+      "headline": "Never give up without a fight.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1200135396019639"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -2755,6 +2827,7 @@
     "2026-12-05:s4",
     "2026-12-06:s1",
     "2026-12-06:s2",
-    "2026-12-06:s3"
+    "2026-12-06:s3",
+    "2026-12-06:s4"
   ]
 }
