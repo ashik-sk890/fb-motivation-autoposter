@@ -138,7 +138,11 @@
     "c639c059c28bad7f",
     "d536541f4b6528ed",
     "ff4528126b42831d",
-    "e3b0f1b0668b701b"
+    "e3b0f1b0668b701b",
+    "75845b8674f443c7",
+    "dc25a38c32f5838e",
+    "f57349e9b1151bf0",
+    "28b8b4fcf33f0759"
   ],
   "posts": [
     {
@@ -2503,6 +2507,74 @@
           "id": "2185347272188665"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-06T04:32:19.047926+00:00",
+      "slot": 1,
+      "archetype_id": 8,
+      "archetype_name": "Sunk Cost Trap — Walk Away",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "75845b8674f443c7",
+      "headline": "Sometimes walking away is your greatest victory.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1896730561460285"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T04:32:52.779853+00:00",
+      "slot": 1,
+      "archetype_id": 5,
+      "archetype_name": "Eagle Vision — Fly Solo",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "dc25a38c32f5838e",
+      "headline": "Eagles don't hunt in flocks.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1193029713275684"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T04:33:27.721245+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f57349e9b1151bf0",
+      "headline": "Not everyone deserves your presence just because they share your blood.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "4570716363144008"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T04:34:01.656914+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "28b8b4fcf33f0759",
+      "headline": "Life isn't fair to everyone — appreciate what you have.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2034140207262105"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -2536,6 +2608,7 @@
     "2026-12-05:s1",
     "2026-12-05:s2",
     "2026-12-05:s3",
-    "2026-12-05:s4"
+    "2026-12-05:s4",
+    "2026-12-06:s1"
   ]
 }
