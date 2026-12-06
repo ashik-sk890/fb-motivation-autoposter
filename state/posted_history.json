@@ -146,7 +146,11 @@
     "9b12a87b2878ee56",
     "7d5fee6fb112ec1a",
     "ace6bfba65920362",
-    "049e29d167c5b4a4"
+    "049e29d167c5b4a4",
+    "3a0029164287dead",
+    "883e8afb84e652da",
+    "fbc9973dd030f758",
+    "0d9dd75a065da0ee"
   ],
   "posts": [
     {
@@ -2647,6 +2651,74 @@
           "id": "1679766406926948"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-06T12:32:45.360041+00:00",
+      "slot": 3,
+      "archetype_id": 13,
+      "archetype_name": "Unbreakable Discipline at 3 AM",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "3a0029164287dead",
+      "headline": "While the world sleeps, your future is being built.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1143765551623602"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T12:33:19.649621+00:00",
+      "slot": 3,
+      "archetype_id": 31,
+      "archetype_name": "Be So Private Nobody Can Target You",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "883e8afb84e652da",
+      "headline": "Be so private that nobody can target you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "29391645120495510"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T12:33:54.048729+00:00",
+      "slot": 3,
+      "archetype_id": 13,
+      "archetype_name": "Unbreakable Discipline at 3 AM",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "fbc9973dd030f758",
+      "headline": "While the world sleeps, the architect builds.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2987942901591562"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T12:34:29.387312+00:00",
+      "slot": 3,
+      "archetype_id": 33,
+      "archetype_name": "Stay Dangerous, Stay Disciplined",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "0d9dd75a065da0ee",
+      "headline": "Comfort is a quiet trap. Stay sharp.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2305567653625191"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -2682,6 +2754,7 @@
     "2026-12-05:s3",
     "2026-12-05:s4",
     "2026-12-06:s1",
-    "2026-12-06:s2"
+    "2026-12-06:s2",
+    "2026-12-06:s3"
   ]
 }
