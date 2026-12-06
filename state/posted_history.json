@@ -142,7 +142,11 @@
     "75845b8674f443c7",
     "dc25a38c32f5838e",
     "f57349e9b1151bf0",
-    "28b8b4fcf33f0759"
+    "28b8b4fcf33f0759",
+    "9b12a87b2878ee56",
+    "7d5fee6fb112ec1a",
+    "ace6bfba65920362",
+    "049e29d167c5b4a4"
   ],
   "posts": [
     {
@@ -2575,6 +2579,74 @@
           "id": "2034140207262105"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-06T08:33:57.086433+00:00",
+      "slot": 2,
+      "archetype_id": 45,
+      "archetype_name": "Rules for Dealing With Disrespect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "9b12a87b2878ee56",
+      "headline": "Silence is the loudest reply to disrespect.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1861120728349521"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T08:34:31.892837+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "7d5fee6fb112ec1a",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2221635615227885"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T08:35:06.007301+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "ace6bfba65920362",
+      "headline": "Not every storm deserves your reaction.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1498281568943730"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T08:35:41.871775+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "049e29d167c5b4a4",
+      "headline": "Let what is outside stay outside.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1679766406926948"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -2609,6 +2681,7 @@
     "2026-12-05:s2",
     "2026-12-05:s3",
     "2026-12-05:s4",
-    "2026-12-06:s1"
+    "2026-12-06:s1",
+    "2026-12-06:s2"
   ]
 }
