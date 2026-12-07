@@ -163,7 +163,12 @@
     "b3df487ea221469f",
     "2a1934d0e25aeb8e",
     "3ce4d3042072d06c",
-    "72e97d98a7cdef77"
+    "72e97d98a7cdef77",
+    "fb0b3beae8f21ba7",
+    "a8e89d0044ac8083",
+    "9795a24adc2af498",
+    "550583e4a8bd6c28",
+    "7c60b3e7a42b98a5"
   ],
   "posts": [
     {
@@ -2953,6 +2958,91 @@
           "id": "1808584306864928"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-07T12:35:50.650059+00:00",
+      "slot": 3,
+      "archetype_id": 42,
+      "archetype_name": "Trust Is Expensive — Spend It Wisely",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "fb0b3beae8f21ba7",
+      "headline": "Trust is expensive, so spend it wisely.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "2315718502619133"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T12:36:26.148108+00:00",
+      "slot": 3,
+      "archetype_id": 33,
+      "archetype_name": "Stay Dangerous, Stay Disciplined",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "a8e89d0044ac8083",
+      "headline": "Discipline means doing it even when nobody is watching.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2198856087726229"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T12:37:00.974027+00:00",
+      "slot": 3,
+      "archetype_id": 41,
+      "archetype_name": "Cold Mornings Build Warm Futures",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "9795a24adc2af498",
+      "headline": "Never let temporary comfort cost you your future crown.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1519976357003768"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T12:37:35.607210+00:00",
+      "slot": 3,
+      "archetype_id": 11,
+      "archetype_name": "Fake Friends vs Real Loyalty",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "550583e4a8bd6c28",
+      "headline": "A fake friend stays in the light, a real friend stands in the storm.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1498110695604391"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T12:38:10.519397+00:00",
+      "slot": 3,
+      "archetype_id": 20,
+      "archetype_name": "Watch How Quiet People Move",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "7c60b3e7a42b98a5",
+      "headline": "The loudest voices fill the room, but quiet people move mountains.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1468935418658950"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -2992,6 +3082,7 @@
     "2026-12-06:s3",
     "2026-12-06:s4",
     "2026-12-07:s1",
-    "2026-12-07:s2"
+    "2026-12-07:s2",
+    "2026-12-07:s3"
   ]
 }
