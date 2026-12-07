@@ -158,7 +158,12 @@
     "f3b1b65f475b596e",
     "f78099f761afac1c",
     "971906d190761dcc",
-    "181a82869c5f2793"
+    "181a82869c5f2793",
+    "cee2af841214644a",
+    "b3df487ea221469f",
+    "2a1934d0e25aeb8e",
+    "3ce4d3042072d06c",
+    "72e97d98a7cdef77"
   ],
   "posts": [
     {
@@ -2863,6 +2868,91 @@
           "id": "1452348549890187"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-07T08:34:16.784185+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "cee2af841214644a",
+      "headline": "Let them speak while you stay silent.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "3215151698676945"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T08:34:52.662376+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "b3df487ea221469f",
+      "headline": "Sometimes you have to walk alone.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1152130264275852"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T08:35:27.546647+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "2a1934d0e25aeb8e",
+      "headline": "Not every storm requires your reaction.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1727221352376636"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T08:36:02.758385+00:00",
+      "slot": 2,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "3ce4d3042072d06c",
+      "headline": "Not everyone deserves a front row seat in your life.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2661230970987653"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T08:36:36.994012+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "72e97d98a7cdef77",
+      "headline": "When you react in anger, you hand them the steering wheel.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1808584306864928"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -2901,6 +2991,7 @@
     "2026-12-06:s2",
     "2026-12-06:s3",
     "2026-12-06:s4",
-    "2026-12-07:s1"
+    "2026-12-07:s1",
+    "2026-12-07:s2"
   ]
 }
