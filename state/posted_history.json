@@ -154,7 +154,11 @@
     "718880da2b2cf4b4",
     "5f5625e86c8f824c",
     "bc53e038bf5976ae",
-    "3f18fa23028cfbd7"
+    "3f18fa23028cfbd7",
+    "f3b1b65f475b596e",
+    "f78099f761afac1c",
+    "971906d190761dcc",
+    "181a82869c5f2793"
   ],
   "posts": [
     {
@@ -2791,6 +2795,74 @@
           "id": "1200135396019639"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-07T04:32:16.175282+00:00",
+      "slot": 1,
+      "archetype_id": 18,
+      "archetype_name": "Protect Your Peace at All Costs",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f3b1b65f475b596e",
+      "headline": "Silence is the best answer to nonsense.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2168526164053952"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T04:32:49.532269+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f78099f761afac1c",
+      "headline": "Never shrink yourself to fit someone else's comfort.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1698903521723327"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T04:33:24.416277+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "971906d190761dcc",
+      "headline": "Not everyone carries the same weight — stay gentle.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1469070768751029"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T04:33:58.581899+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "181a82869c5f2793",
+      "headline": "Water your own roots before trying to fix everyone else.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1452348549890187"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -2828,6 +2900,7 @@
     "2026-12-06:s1",
     "2026-12-06:s2",
     "2026-12-06:s3",
-    "2026-12-06:s4"
+    "2026-12-06:s4",
+    "2026-12-07:s1"
   ]
 }
