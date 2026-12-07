@@ -168,7 +168,12 @@
     "a8e89d0044ac8083",
     "9795a24adc2af498",
     "550583e4a8bd6c28",
-    "7c60b3e7a42b98a5"
+    "7c60b3e7a42b98a5",
+    "8c5b65222867bf45",
+    "538fcd645f7487cf",
+    "9c83f6f15cecc430",
+    "e60b0a34bdae8c9f",
+    "a238f0c7f3192489"
   ],
   "posts": [
     {
@@ -3043,6 +3048,91 @@
           "id": "1468935418658950"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-07T16:02:36.580539+00:00",
+      "slot": 4,
+      "archetype_id": 3,
+      "archetype_name": "Lone Wolf Solitude",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "8c5b65222867bf45",
+      "headline": "Protect your quiet mind from crowds full of noise.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1908035633517170"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T16:03:11.068810+00:00",
+      "slot": 4,
+      "archetype_id": 43,
+      "archetype_name": "Heartless Doesn't Mean Weak",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "538fcd645f7487cf",
+      "headline": "People come and go, but the right ones always stay.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "3545452418980421"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T16:03:46.280856+00:00",
+      "slot": 4,
+      "archetype_id": 26,
+      "archetype_name": "King Who Fights Alone",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "9c83f6f15cecc430",
+      "headline": "Patience is not waiting — it is how you behave while waiting.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1152858903994143"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T16:04:21.830403+00:00",
+      "slot": 4,
+      "archetype_id": 32,
+      "archetype_name": "Actions Expose Everything Words Hide",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "e60b0a34bdae8c9f",
+      "headline": "Carry only what you need.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1771224813983467"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-07T16:04:57.284802+00:00",
+      "slot": 4,
+      "archetype_id": 1,
+      "archetype_name": "Apex Patience & Revenge Warning",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "a238f0c7f3192489",
+      "headline": "Beauty fades quickly, but real loyalty stays forever.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1933356940959992"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -3083,6 +3173,7 @@
     "2026-12-06:s4",
     "2026-12-07:s1",
     "2026-12-07:s2",
-    "2026-12-07:s3"
+    "2026-12-07:s3",
+    "2026-12-07:s4"
   ]
 }
