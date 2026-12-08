@@ -178,7 +178,12 @@
     "716aacc4fd1cb75a",
     "669cc4c32a9c31c8",
     "387f304180cf3391",
-    "828e84acfcea54cf"
+    "828e84acfcea54cf",
+    "222c9d23c0155b58",
+    "b17182ce1ad1544d",
+    "296105dac8cd3ae7",
+    "190e270070f67e19",
+    "af58b15a17bab47f"
   ],
   "posts": [
     {
@@ -3223,6 +3228,91 @@
           "id": "2066202710747497"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-08T08:35:01.243571+00:00",
+      "slot": 2,
+      "archetype_id": 45,
+      "archetype_name": "Rules for Dealing With Disrespect",
+      "post_type": "carousel",
+      "source": "vault_carousel",
+      "content_hash": "222c9d23c0155b58",
+      "headline": "Watch carefully — not every smile wishes you well.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1817325116224046"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T08:35:35.138157+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "vault_carousel",
+      "content_hash": "b17182ce1ad1544d",
+      "headline": "Never give up without putting up a fight.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1164316616089452"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T08:36:10.014227+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "296105dac8cd3ae7",
+      "headline": "Sometimes you have to walk alone.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1873678496995505"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T08:36:45.080753+00:00",
+      "slot": 2,
+      "archetype_id": 15,
+      "archetype_name": "5 Brutal Laws of Respect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "190e270070f67e19",
+      "headline": "Availability breeds contempt, distance builds desire.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1418989846715358"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T08:37:20.186062+00:00",
+      "slot": 2,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "af58b15a17bab47f",
+      "headline": "Not everyone deserves your presence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1488887716560343"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -3265,6 +3355,7 @@
     "2026-12-07:s2",
     "2026-12-07:s3",
     "2026-12-07:s4",
-    "2026-12-08:s1"
+    "2026-12-08:s1",
+    "2026-12-08:s2"
   ]
 }
