@@ -183,7 +183,12 @@
     "b17182ce1ad1544d",
     "296105dac8cd3ae7",
     "190e270070f67e19",
-    "af58b15a17bab47f"
+    "af58b15a17bab47f",
+    "922bb0a11bf86413",
+    "1a2e0bdd73cb0dbd",
+    "881abf1e81ef9f1f",
+    "ae78787035d7651a",
+    "8f47f4c91f77cb61"
   ],
   "posts": [
     {
@@ -3313,6 +3318,91 @@
           "id": "1488887716560343"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-08T12:33:28.046977+00:00",
+      "slot": 3,
+      "archetype_id": 11,
+      "archetype_name": "Fake Friends vs Real Loyalty",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "922bb0a11bf86413",
+      "headline": "Never be a prisoner of your past — it was just a lesson.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "2278894502674167"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T12:34:02.097719+00:00",
+      "slot": 3,
+      "archetype_id": 19,
+      "archetype_name": "Nobody Cares, Work Harder",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "1a2e0bdd73cb0dbd",
+      "headline": "Stop chasing closure from people comfortable hurting you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1188754070159908"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T12:34:37.883522+00:00",
+      "slot": 3,
+      "archetype_id": 11,
+      "archetype_name": "Fake Friends vs Real Loyalty",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "881abf1e81ef9f1f",
+      "headline": "Real peace arrives the exact morning you decide to protect your own peace until results speak clearl",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2189874334938254"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T12:35:12.691137+00:00",
+      "slot": 3,
+      "archetype_id": 20,
+      "archetype_name": "Watch How Quiet People Move",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "ae78787035d7651a",
+      "headline": "Sometimes the bravest thing is learning how to keep rowing through the fog while waiting for your se",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1847904736139112"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T12:35:48.966313+00:00",
+      "slot": 3,
+      "archetype_id": 12,
+      "archetype_name": "Outgrowing Your Environment",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "8f47f4c91f77cb61",
+      "headline": "You cannot bloom in the pot that raised you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2726042904536180"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -3356,6 +3446,7 @@
     "2026-12-07:s3",
     "2026-12-07:s4",
     "2026-12-08:s1",
-    "2026-12-08:s2"
+    "2026-12-08:s2",
+    "2026-12-08:s3"
   ]
 }
