@@ -188,7 +188,12 @@
     "1a2e0bdd73cb0dbd",
     "881abf1e81ef9f1f",
     "ae78787035d7651a",
-    "8f47f4c91f77cb61"
+    "8f47f4c91f77cb61",
+    "74c05b373a8ccae3",
+    "4f4c4ddcbfaed77d",
+    "ba621c5f4cdd2490",
+    "65a2bbfd13e2f70d",
+    "af807f4c36a8cd87"
   ],
   "posts": [
     {
@@ -3403,6 +3408,91 @@
           "id": "2726042904536180"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-08T16:39:37.441231+00:00",
+      "slot": 4,
+      "archetype_id": 26,
+      "archetype_name": "King Who Fights Alone",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "74c05b373a8ccae3",
+      "headline": "Sometimes the king has to defend the throne entirely alone.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1638222747622781"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T16:40:13.148211+00:00",
+      "slot": 4,
+      "archetype_id": 4,
+      "archetype_name": "Anti-Hero Noir Realism",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "4f4c4ddcbfaed77d",
+      "headline": "Most people quit just moments before they discover how to trust actions over promises never trading ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1846477590816826"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T16:40:47.879472+00:00",
+      "slot": 4,
+      "archetype_id": 43,
+      "archetype_name": "Heartless Doesn't Mean Weak",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "ba621c5f4cdd2490",
+      "headline": "Heavy chapters feel lighter the moment you choose to let go of dead weight when nobody claps yet.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1522704646372941"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T16:41:22.798294+00:00",
+      "slot": 4,
+      "archetype_id": 32,
+      "archetype_name": "Actions Expose Everything Words Hide",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "65a2bbfd13e2f70d",
+      "headline": "Sometimes the bravest thing is learning how to dig deeper beneath doubt when nobody claps yet.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2604567920027567"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T16:41:59.450306+00:00",
+      "slot": 4,
+      "archetype_id": 27,
+      "archetype_name": "Never Explain Yourself to Small Minds",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "af807f4c36a8cd87",
+      "headline": "The right ones never force you to earn room or walk forward quietly and keep building silently.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2294166414493429"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -3447,6 +3537,7 @@
     "2026-12-07:s4",
     "2026-12-08:s1",
     "2026-12-08:s2",
-    "2026-12-08:s3"
+    "2026-12-08:s3",
+    "2026-12-08:s4"
   ]
 }
