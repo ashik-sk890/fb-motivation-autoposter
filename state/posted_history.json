@@ -173,7 +173,12 @@
     "538fcd645f7487cf",
     "9c83f6f15cecc430",
     "e60b0a34bdae8c9f",
-    "a238f0c7f3192489"
+    "a238f0c7f3192489",
+    "922af5bab80951d2",
+    "716aacc4fd1cb75a",
+    "669cc4c32a9c31c8",
+    "387f304180cf3391",
+    "828e84acfcea54cf"
   ],
   "posts": [
     {
@@ -3133,6 +3138,91 @@
           "id": "1933356940959992"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-08T04:32:38.879450+00:00",
+      "slot": 1,
+      "archetype_id": 49,
+      "archetype_name": "Be the Storm They Never Saw Coming",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "922af5bab80951d2",
+      "headline": "Be the storm they never saw coming.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1952139339283481"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T04:33:13.427283+00:00",
+      "slot": 1,
+      "archetype_id": 5,
+      "archetype_name": "Eagle Vision — Fly Solo",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "716aacc4fd1cb75a",
+      "headline": "Eagles fly alone while pigeons flock together.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2381746999242457"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T04:33:47.590436+00:00",
+      "slot": 1,
+      "archetype_id": 5,
+      "archetype_name": "Eagle Vision — Fly Solo",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "669cc4c32a9c31c8",
+      "headline": "Trust actions over sweet words every single time.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2708420422946745"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T04:34:24.036946+00:00",
+      "slot": 1,
+      "archetype_id": 23,
+      "archetype_name": "The Price of Becoming Great",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "387f304180cf3391",
+      "headline": "Becoming great requires losing people who only loved the old version of you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1388157749924873"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-08T04:34:59.090022+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "vault_single",
+      "content_hash": "828e84acfcea54cf",
+      "headline": "Some people promise forever, yet their actions walk away.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2066202710747497"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -3174,6 +3264,7 @@
     "2026-12-07:s1",
     "2026-12-07:s2",
     "2026-12-07:s3",
-    "2026-12-07:s4"
+    "2026-12-07:s4",
+    "2026-12-08:s1"
   ]
 }
