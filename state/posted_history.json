@@ -203,7 +203,12 @@
     "5e8d1c9117ce6e2a",
     "e3fc6f24f95277b3",
     "89ff78d496a4f1a9",
-    "514ee4eda5d50bb0"
+    "514ee4eda5d50bb0",
+    "602fd451e57d8341",
+    "581c85a759c783df",
+    "6153689107d29b8d",
+    "7c0ad024a14dc1ed",
+    "d172ffe141fdf369"
   ],
   "posts": [
     {
@@ -3673,6 +3678,91 @@
           "id": "3604539393062201"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-09T12:32:37.193876+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "602fd451e57d8341",
+      "headline": "Comfort builds the softest cage for your dreams.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1188386260753420"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-09T12:33:11.512494+00:00",
+      "slot": 3,
+      "archetype_id": 34,
+      "archetype_name": "Your Circle Reflects Your Future",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "581c85a759c783df",
+      "headline": "Your past was only a hard lesson teaching you to stop begging for attention never trading worth for ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1801493724415273"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-09T12:33:45.929884+00:00",
+      "slot": 3,
+      "archetype_id": 33,
+      "archetype_name": "Stay Dangerous, Stay Disciplined",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "6153689107d29b8d",
+      "headline": "Discipline is doing what needs to be done even when nobody is watching.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1829826988313190"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-09T12:34:22.090614+00:00",
+      "slot": 3,
+      "archetype_id": 20,
+      "archetype_name": "Watch How Quiet People Move",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "7c0ad024a14dc1ed",
+      "headline": "The quietest steps leave the deepest tracks.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1194025702987240"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-09T12:34:58.361931+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "d172ffe141fdf369",
+      "headline": "A warm bed feels safe, but nothing grows there.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1456734549875112"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -3720,6 +3810,7 @@
     "2026-12-08:s3",
     "2026-12-08:s4",
     "2026-12-09:s1",
-    "2026-12-09:s2"
+    "2026-12-09:s2",
+    "2026-12-09:s3"
   ]
 }
