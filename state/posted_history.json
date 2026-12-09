@@ -198,7 +198,12 @@
     "d5b4eafb4594e3cb",
     "7381a6c07dca1311",
     "6171760f9642f3c4",
-    "8e168989640307e5"
+    "8e168989640307e5",
+    "550a2c0476a6eab9",
+    "5e8d1c9117ce6e2a",
+    "e3fc6f24f95277b3",
+    "89ff78d496a4f1a9",
+    "514ee4eda5d50bb0"
   ],
   "posts": [
     {
@@ -3583,6 +3588,91 @@
           "id": "1154443027490539"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-09T08:34:18.550668+00:00",
+      "slot": 2,
+      "archetype_id": 15,
+      "archetype_name": "5 Brutal Laws of Respect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "550a2c0476a6eab9",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1713722783692944"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-09T08:34:53.384807+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "5e8d1c9117ce6e2a",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2362702314561993"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-09T08:35:28.777025+00:00",
+      "slot": 2,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "e3fc6f24f95277b3",
+      "headline": "Sometimes loyalty just means carrying everyone else's weight.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1033732562406760"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-09T08:36:04.261311+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "89ff78d496a4f1a9",
+      "headline": "Protect your peace by saying no.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1159044267015245"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-09T08:36:39.883506+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "514ee4eda5d50bb0",
+      "headline": "Protect your peace by learning to walk away quietly.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "3604539393062201"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -3629,6 +3719,7 @@
     "2026-12-08:s2",
     "2026-12-08:s3",
     "2026-12-08:s4",
-    "2026-12-09:s1"
+    "2026-12-09:s1",
+    "2026-12-09:s2"
   ]
 }
