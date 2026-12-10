@@ -223,7 +223,12 @@
     "de83bd78c971eb51",
     "223a1e372bd81048",
     "41e308f1e9ac977f",
-    "501147d83fb7b3da"
+    "501147d83fb7b3da",
+    "5836ce85d674f0f9",
+    "753c467bbb3faddb",
+    "74f131cfb08b84ee",
+    "0a6265a14ed4a51f",
+    "bf3ea23ec0c20240"
   ],
   "posts": [
     {
@@ -4033,6 +4038,91 @@
           "id": "1170964852394661"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-10T12:32:48.320756+00:00",
+      "slot": 3,
+      "archetype_id": 34,
+      "archetype_name": "Your Circle Reflects Your Future",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "5836ce85d674f0f9",
+      "headline": "Your circle reflects your future.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1113327508417029"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T12:33:23.380040+00:00",
+      "slot": 3,
+      "archetype_id": 12,
+      "archetype_name": "Outgrowing Your Environment",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "753c467bbb3faddb",
+      "headline": "You cannot bloom in the pot that was meant for your roots.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1766976421610724"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T12:33:58.190120+00:00",
+      "slot": 3,
+      "archetype_id": 13,
+      "archetype_name": "Unbreakable Discipline at 3 AM",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "74f131cfb08b84ee",
+      "headline": "Discipline is doing it when nobody is watching.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2417871865649085"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T12:34:31.913284+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "0a6265a14ed4a51f",
+      "headline": "The safest chair makes the longest prison.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2890111944705725"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T12:35:06.013498+00:00",
+      "slot": 3,
+      "archetype_id": 42,
+      "archetype_name": "Trust Is Expensive — Spend It Wisely",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "bf3ea23ec0c20240",
+      "headline": "Trust is too expensive to give to cheap people.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2069379997108139"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -4084,6 +4174,7 @@
     "2026-12-09:s3",
     "2026-12-09:s4",
     "2026-12-10:s1",
-    "2026-12-10:s2"
+    "2026-12-10:s2",
+    "2026-12-10:s3"
   ]
 }
