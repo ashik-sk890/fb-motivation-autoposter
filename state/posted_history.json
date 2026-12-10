@@ -213,7 +213,12 @@
     "a5dbb1a8cd9dc54b",
     "9510164bd5d2a6d1",
     "7f93e3f9bed3a68c",
-    "fcdd2df82b4a70a8"
+    "fcdd2df82b4a70a8",
+    "5064c84233f27f36",
+    "ba6b8178ee5a355f",
+    "052027236b0f83de",
+    "08a738ba31a777ef",
+    "4a1ec7649e7a3780"
   ],
   "posts": [
     {
@@ -3853,6 +3858,91 @@
           "id": "1586425656584419"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-10T04:32:18.412769+00:00",
+      "slot": 1,
+      "archetype_id": 23,
+      "archetype_name": "The Price of Becoming Great",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "5064c84233f27f36",
+      "headline": "Sometimes you have to walk alone to go far.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1499608998776472"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T04:32:53.061930+00:00",
+      "slot": 1,
+      "archetype_id": 49,
+      "archetype_name": "Be the Storm They Never Saw Coming",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "ba6b8178ee5a355f",
+      "headline": "Build in silence until the ground shakes.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2685917048516863"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T04:33:28.027502+00:00",
+      "slot": 1,
+      "archetype_id": 8,
+      "archetype_name": "Sunk Cost Trap — Walk Away",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "052027236b0f83de",
+      "headline": "Stop shrinking your honest heart around people afraid to let go of dead weight never trading worth f",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1584685070360906"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T04:34:02.891245+00:00",
+      "slot": 1,
+      "archetype_id": 47,
+      "archetype_name": "One Year of Pure Focus Changes Everything",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "08a738ba31a777ef",
+      "headline": "One year of silence and work changes everything.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2605091879977724"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T04:34:37.189871+00:00",
+      "slot": 1,
+      "archetype_id": 49,
+      "archetype_name": "Be the Storm They Never Saw Coming",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "4a1ec7649e7a3780",
+      "headline": "Quiet preparation makes the loudest impact.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1003970109002709"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -3902,6 +3992,7 @@
     "2026-12-09:s1",
     "2026-12-09:s2",
     "2026-12-09:s3",
-    "2026-12-09:s4"
+    "2026-12-09:s4",
+    "2026-12-10:s1"
   ]
 }
