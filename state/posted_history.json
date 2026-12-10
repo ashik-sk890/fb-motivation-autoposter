@@ -228,7 +228,12 @@
     "753c467bbb3faddb",
     "74f131cfb08b84ee",
     "0a6265a14ed4a51f",
-    "bf3ea23ec0c20240"
+    "bf3ea23ec0c20240",
+    "53321184f989812a",
+    "f06ad837f9a1e5ca",
+    "bb7ac1f736a640a4",
+    "23c64c066b2dd6cd",
+    "22669fa8cf3f3c99"
   ],
   "posts": [
     {
@@ -4123,6 +4128,91 @@
           "id": "2069379997108139"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-10T16:02:46.421194+00:00",
+      "slot": 4,
+      "archetype_id": 9,
+      "archetype_name": "No Begging, No Chasing",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "53321184f989812a",
+      "headline": "The right ones never force you to earn room or stop begging for attention and keep building silently",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "2852212428545297"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T16:03:20.750999+00:00",
+      "slot": 4,
+      "archetype_id": 14,
+      "archetype_name": "Kindest Rude Person (Boundaries)",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f06ad837f9a1e5ca",
+      "headline": "I smile and agree, then do whatever I want.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1421103739875688"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T16:03:55.075100+00:00",
+      "slot": 4,
+      "archetype_id": 1,
+      "archetype_name": "Apex Patience & Revenge Warning",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "bb7ac1f736a640a4",
+      "headline": "I'm not mad. I'm just waiting for karma to finish writing the script.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1178287624688607"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T16:04:28.893994+00:00",
+      "slot": 4,
+      "archetype_id": 3,
+      "archetype_name": "Lone Wolf Solitude",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "23c64c066b2dd6cd",
+      "headline": "The right ones never force you to earn room or protect your own peace while waiting for your season.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1207617705027320"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T16:05:03.793466+00:00",
+      "slot": 4,
+      "archetype_id": 24,
+      "archetype_name": "If Nobody Hates You, You're Boring",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "22669fa8cf3f3c99",
+      "headline": "If nobody hates you, you're boring.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1472057494383609"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -4175,6 +4265,7 @@
     "2026-12-09:s4",
     "2026-12-10:s1",
     "2026-12-10:s2",
-    "2026-12-10:s3"
+    "2026-12-10:s3",
+    "2026-12-10:s4"
   ]
 }
