@@ -218,7 +218,12 @@
     "ba6b8178ee5a355f",
     "052027236b0f83de",
     "08a738ba31a777ef",
-    "4a1ec7649e7a3780"
+    "4a1ec7649e7a3780",
+    "12b05521725bb100",
+    "de83bd78c971eb51",
+    "223a1e372bd81048",
+    "41e308f1e9ac977f",
+    "501147d83fb7b3da"
   ],
   "posts": [
     {
@@ -3943,6 +3948,91 @@
           "id": "1003970109002709"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-10T08:34:04.848248+00:00",
+      "slot": 2,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "12b05521725bb100",
+      "headline": "Loyalty without boundaries is just self-betrayal.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1165542196239048"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T08:34:39.839431+00:00",
+      "slot": 2,
+      "archetype_id": 45,
+      "archetype_name": "Rules for Dealing With Disrespect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "de83bd78c971eb51",
+      "headline": "Silence is the loudest reply to fools.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1727182692156924"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T08:35:13.920067+00:00",
+      "slot": 2,
+      "archetype_id": 38,
+      "archetype_name": "5 Signs You Are Leveling Up",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "223a1e372bd81048",
+      "headline": "You stop arguing with people who are committed to misunderstanding you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1831582428119741"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T08:35:48.424168+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "41e308f1e9ac977f",
+      "headline": "Not every reaction requires your energy.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2163330867600831"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-10T08:36:22.890475+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "501147d83fb7b3da",
+      "headline": "Protect your peace by saying no.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1170964852394661"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -3993,6 +4083,7 @@
     "2026-12-09:s2",
     "2026-12-09:s3",
     "2026-12-09:s4",
-    "2026-12-10:s1"
+    "2026-12-10:s1",
+    "2026-12-10:s2"
   ]
 }
