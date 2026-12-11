@@ -238,7 +238,12 @@
     "1a22357ab0c09d13",
     "60336be70f122eda",
     "cf3bb772cf8715d6",
-    "f72b68e5d23a7405"
+    "f72b68e5d23a7405",
+    "6a0c09cd76c00670",
+    "f2e0beb0780a9f3b",
+    "08a5bf10d00aee02",
+    "95e9c428be97e77f",
+    "ee68bc26d2fe3563"
   ],
   "posts": [
     {
@@ -4303,6 +4308,91 @@
           "id": "2104458746928883"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-11T08:35:06.405917+00:00",
+      "slot": 2,
+      "archetype_id": 39,
+      "archetype_name": "Detach From Outcomes, Attach to Effort",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "6a0c09cd76c00670",
+      "headline": "Plant the seed, but do not demand the flower.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "2669973153464031"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T08:35:42.225742+00:00",
+      "slot": 2,
+      "archetype_id": 15,
+      "archetype_name": "5 Brutal Laws of Respect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "f2e0beb0780a9f3b",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1476221161384007"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T08:36:17.118220+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "08a5bf10d00aee02",
+      "headline": "An angry man opens his mouth and shuts his eyes.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "4261696590627674"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T08:36:51.938099+00:00",
+      "slot": 2,
+      "archetype_id": 38,
+      "archetype_name": "5 Signs You Are Leveling Up",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "95e9c428be97e77f",
+      "headline": "You stop explaining yourself to people committed to misunderstanding you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1616203790309030"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T08:37:26.345182+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "ee68bc26d2fe3563",
+      "headline": "When anger rises, think of the consequences.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2211074026285533"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -4357,6 +4447,7 @@
     "2026-12-10:s2",
     "2026-12-10:s3",
     "2026-12-10:s4",
-    "2026-12-11:s1"
+    "2026-12-11:s1",
+    "2026-12-11:s2"
   ]
 }
