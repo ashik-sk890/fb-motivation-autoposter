@@ -233,7 +233,12 @@
     "f06ad837f9a1e5ca",
     "bb7ac1f736a640a4",
     "23c64c066b2dd6cd",
-    "22669fa8cf3f3c99"
+    "22669fa8cf3f3c99",
+    "81da2bf3dc4557b9",
+    "1a22357ab0c09d13",
+    "60336be70f122eda",
+    "cf3bb772cf8715d6",
+    "f72b68e5d23a7405"
   ],
   "posts": [
     {
@@ -4213,6 +4218,91 @@
           "id": "1472057494383609"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-11T04:33:39.852469+00:00",
+      "slot": 1,
+      "archetype_id": 37,
+      "archetype_name": "They Doubted You — Let Them Watch",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "81da2bf3dc4557b9",
+      "headline": "Let your success make the noise.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1825010515390526"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T04:34:13.988818+00:00",
+      "slot": 1,
+      "archetype_id": 18,
+      "archetype_name": "Protect Your Peace at All Costs",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "1a22357ab0c09d13",
+      "headline": "Sometimes silence is the only answer worth giving.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1807846437604157"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T04:34:48.789554+00:00",
+      "slot": 1,
+      "archetype_id": 49,
+      "archetype_name": "Be the Storm They Never Saw Coming",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "60336be70f122eda",
+      "headline": "Build your empire in silence until the ground shakes.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1729539442163111"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T04:35:22.718579+00:00",
+      "slot": 1,
+      "archetype_id": 47,
+      "archetype_name": "One Year of Pure Focus Changes Everything",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "cf3bb772cf8715d6",
+      "headline": "Never mistake temporary applause for people ready to dig deeper beneath doubt while waiting for your",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1169503019119875"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T04:35:57.305578+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f72b68e5d23a7405",
+      "headline": "Stop folding yourself into smaller shapes for people who refuse to grow.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2104458746928883"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -4266,6 +4356,7 @@
     "2026-12-10:s1",
     "2026-12-10:s2",
     "2026-12-10:s3",
-    "2026-12-10:s4"
+    "2026-12-10:s4",
+    "2026-12-11:s1"
   ]
 }
