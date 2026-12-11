@@ -248,7 +248,12 @@
     "50820e3267c84c83",
     "e06f3892d7e7470b",
     "a452afab77d999a6",
-    "3b9515439c0055db"
+    "3b9515439c0055db",
+    "986dd77c17fe6689",
+    "f12a2501fae085cc",
+    "53dc90f4156d4a91",
+    "7b3d902ec72c7931",
+    "1bcaa20fab915595"
   ],
   "posts": [
     {
@@ -4483,6 +4488,91 @@
           "id": "1207827358343598"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-11T16:02:18.885256+00:00",
+      "slot": 4,
+      "archetype_id": 32,
+      "archetype_name": "Actions Expose Everything Words Hide",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "986dd77c17fe6689",
+      "headline": "Sweet words mean nothing when actions reveal the truth.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "30011625601807352"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T16:02:54.933611+00:00",
+      "slot": 4,
+      "archetype_id": 24,
+      "archetype_name": "If Nobody Hates You, You're Boring",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f12a2501fae085cc",
+      "headline": "If nobody dislikes you, you are simply blending in.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1158598710101970"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T16:03:29.341159+00:00",
+      "slot": 4,
+      "archetype_id": 4,
+      "archetype_name": "Anti-Hero Noir Realism",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "53dc90f4156d4a91",
+      "headline": "They only call you cold when you stop letting them burn you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1508198344507504"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T16:04:03.993539+00:00",
+      "slot": 4,
+      "archetype_id": 14,
+      "archetype_name": "Kindest Rude Person (Boundaries)",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "7b3d902ec72c7931",
+      "headline": "I'm polite enough to listen, but ruthless enough to say no.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1851554889419387"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T16:04:38.791057+00:00",
+      "slot": 4,
+      "archetype_id": 30,
+      "archetype_name": "From Rock Bottom to Untouchable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "1bcaa20fab915595",
+      "headline": "They thought they buried you, but you were just planted.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1497784118982555"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -4539,6 +4629,7 @@
     "2026-12-10:s4",
     "2026-12-11:s1",
     "2026-12-11:s2",
-    "2026-12-11:s3"
+    "2026-12-11:s3",
+    "2026-12-11:s4"
   ]
 }
