@@ -243,7 +243,12 @@
     "f2e0beb0780a9f3b",
     "08a5bf10d00aee02",
     "95e9c428be97e77f",
-    "ee68bc26d2fe3563"
+    "ee68bc26d2fe3563",
+    "4836b23d2603ea31",
+    "50820e3267c84c83",
+    "e06f3892d7e7470b",
+    "a452afab77d999a6",
+    "3b9515439c0055db"
   ],
   "posts": [
     {
@@ -4393,6 +4398,91 @@
           "id": "2211074026285533"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-11T12:32:55.441002+00:00",
+      "slot": 3,
+      "archetype_id": 31,
+      "archetype_name": "Be So Private Nobody Can Target You",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "4836b23d2603ea31",
+      "headline": "Most people quit just moments before they discover how to trust actions over promises when nobody cl",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1147127138200699"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T12:33:28.911135+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "50820e3267c84c83",
+      "headline": "The softest bed keeps you asleep the longest.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2443698746373572"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T12:34:04.689591+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "e06f3892d7e7470b",
+      "headline": "Comfort is the silent killer of big dreams.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1889739362454143"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T12:34:39.232754+00:00",
+      "slot": 3,
+      "archetype_id": 11,
+      "archetype_name": "Fake Friends vs Real Loyalty",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "a452afab77d999a6",
+      "headline": "Fake friends leave when it rains, true loyalty shares the umbrella.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2388741238633153"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T12:35:13.035677+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "3b9515439c0055db",
+      "headline": "Sometimes the bravest thing is learning how to keep rowing through the fog until results speak clear",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1207827358343598"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -4448,6 +4538,7 @@
     "2026-12-10:s3",
     "2026-12-10:s4",
     "2026-12-11:s1",
-    "2026-12-11:s2"
+    "2026-12-11:s2",
+    "2026-12-11:s3"
   ]
 }
