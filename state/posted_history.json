@@ -253,7 +253,12 @@
     "f12a2501fae085cc",
     "53dc90f4156d4a91",
     "7b3d902ec72c7931",
-    "1bcaa20fab915595"
+    "1bcaa20fab915595",
+    "8ffaf76717aa8b6b",
+    "6284dffeedf06ac2",
+    "86b4f187e1834733",
+    "a4b2a07f7c2b21c0",
+    "29732cb99525f6ac"
   ],
   "posts": [
     {
@@ -4573,6 +4578,91 @@
           "id": "1497784118982555"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-12T04:32:44.946997+00:00",
+      "slot": 1,
+      "archetype_id": 18,
+      "archetype_name": "Protect Your Peace at All Costs",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "8ffaf76717aa8b6b",
+      "headline": "Sometimes closing the door is the loudest answer.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1211945414737144"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T04:33:19.885435+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "6284dffeedf06ac2",
+      "headline": "Heavy chapters feel lighter the moment you choose to stay kind with clear eyes and appreciate your j",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "4656968711204855"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T04:33:53.857372+00:00",
+      "slot": 1,
+      "archetype_id": 17,
+      "archetype_name": "Don't Compete, Dominate",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "86b4f187e1834733",
+      "headline": "While they race the track, you build the stadium.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "29122096264152837"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T04:34:29.022609+00:00",
+      "slot": 1,
+      "archetype_id": 49,
+      "archetype_name": "Be the Storm They Never Saw Coming",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "a4b2a07f7c2b21c0",
+      "headline": "Build your empire quietly while they assume you are sleeping.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1430465458871590"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T04:35:04.127133+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "29732cb99525f6ac",
+      "headline": "Stop folding yourself into smaller shapes.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1479856273527797"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -4630,6 +4720,7 @@
     "2026-12-11:s1",
     "2026-12-11:s2",
     "2026-12-11:s3",
-    "2026-12-11:s4"
+    "2026-12-11:s4",
+    "2026-12-12:s1"
   ]
 }
