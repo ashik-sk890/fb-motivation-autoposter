@@ -263,7 +263,12 @@
     "a1cbcb54cfd8d38b",
     "fe2b307cdaf37eb4",
     "dad7c75ecef037b7",
-    "3cb942e1c718596d"
+    "3cb942e1c718596d",
+    "e617bd812d61cb20",
+    "ff325b9b02c5a5c1",
+    "ec7bb4fc92f1e287",
+    "a2c0b480b1ce3b28",
+    "ba8c5942b777524a"
   ],
   "posts": [
     {
@@ -4753,6 +4758,91 @@
           "id": "1407024854683627"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-12T12:32:55.287133+00:00",
+      "slot": 3,
+      "archetype_id": 34,
+      "archetype_name": "Your Circle Reflects Your Future",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "e617bd812d61cb20",
+      "headline": "Sometimes the bravest thing is learning how to keep rowing through the fog when nobody claps yet.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1631705048197094"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T12:33:30.099057+00:00",
+      "slot": 3,
+      "archetype_id": 19,
+      "archetype_name": "Nobody Cares, Work Harder",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "ff325b9b02c5a5c1",
+      "headline": "Nobody is coming to save you. Work harder.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1743778647079385"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T12:34:04.247606+00:00",
+      "slot": 3,
+      "archetype_id": 29,
+      "archetype_name": "Cut Off Energy Vampires",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "ec7bb4fc92f1e287",
+      "headline": "Protecting your energy is the ultimate form of loyalty.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2197721337534008"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T12:34:38.928788+00:00",
+      "slot": 3,
+      "archetype_id": 41,
+      "archetype_name": "Cold Mornings Build Warm Futures",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "a2c0b480b1ce3b28",
+      "headline": "Stop shrinking your honest heart around people afraid to let go of dead weight and keep building sil",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1765924995056003"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T12:35:15.365286+00:00",
+      "slot": 3,
+      "archetype_id": 41,
+      "archetype_name": "Cold Mornings Build Warm Futures",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "ba8c5942b777524a",
+      "headline": "Sometimes the bravest thing is learning how to let go of dead weight without losing your warmth.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1856982305723439"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -4812,6 +4902,7 @@
     "2026-12-11:s3",
     "2026-12-11:s4",
     "2026-12-12:s1",
-    "2026-12-12:s2"
+    "2026-12-12:s2",
+    "2026-12-12:s3"
   ]
 }
