@@ -268,7 +268,12 @@
     "ff325b9b02c5a5c1",
     "ec7bb4fc92f1e287",
     "a2c0b480b1ce3b28",
-    "ba8c5942b777524a"
+    "ba8c5942b777524a",
+    "0d45c941847514a6",
+    "68a74690f19b7691",
+    "f0624a8c4e6401fc",
+    "a8fb295d96b12685",
+    "c8af328844445ff1"
   ],
   "posts": [
     {
@@ -4843,6 +4848,91 @@
           "id": "1856982305723439"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-12T16:02:27.114506+00:00",
+      "slot": 4,
+      "archetype_id": 27,
+      "archetype_name": "Never Explain Yourself to Small Minds",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "0d45c941847514a6",
+      "headline": "Sometimes the bravest thing is learning how to stop begging for attention while waiting for your sea",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "943705822161959"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T16:03:02.487204+00:00",
+      "slot": 4,
+      "archetype_id": 3,
+      "archetype_name": "Lone Wolf Solitude",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "68a74690f19b7691",
+      "headline": "Sometimes solitude is the only company that understands.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2517854075689495"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T16:03:37.507870+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f0624a8c4e6401fc",
+      "headline": "You are not starting over, you are starting from experience.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1139751108692331"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T16:04:11.885845+00:00",
+      "slot": 4,
+      "archetype_id": 27,
+      "archetype_name": "Never Explain Yourself to Small Minds",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "a8fb295d96b12685",
+      "headline": "Heavy chapters feel lighter the moment you choose to dig deeper beneath doubt until results speak cl",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1110022335399446"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T16:04:46.501440+00:00",
+      "slot": 4,
+      "archetype_id": 14,
+      "archetype_name": "Kindest Rude Person (Boundaries)",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "c8af328844445ff1",
+      "headline": "Polite enough to smile, rude enough to say no.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1653696502906057"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -4903,6 +4993,7 @@
     "2026-12-11:s4",
     "2026-12-12:s1",
     "2026-12-12:s2",
-    "2026-12-12:s3"
+    "2026-12-12:s3",
+    "2026-12-12:s4"
   ]
 }
