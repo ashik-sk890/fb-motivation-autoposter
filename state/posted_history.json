@@ -258,7 +258,12 @@
     "6284dffeedf06ac2",
     "86b4f187e1834733",
     "a4b2a07f7c2b21c0",
-    "29732cb99525f6ac"
+    "29732cb99525f6ac",
+    "3aa268486f18536b",
+    "a1cbcb54cfd8d38b",
+    "fe2b307cdaf37eb4",
+    "dad7c75ecef037b7",
+    "3cb942e1c718596d"
   ],
   "posts": [
     {
@@ -4663,6 +4668,91 @@
           "id": "1479856273527797"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-12T08:34:24.766699+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "3aa268486f18536b",
+      "headline": "Protect your energy by walking away in silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1159713470287096"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T08:35:00.416197+00:00",
+      "slot": 2,
+      "archetype_id": 39,
+      "archetype_name": "Detach From Outcomes, Attach to Effort",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "a1cbcb54cfd8d38b",
+      "headline": "Plant the seed today, let go of tomorrow.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "3119946498353035"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T08:35:35.171211+00:00",
+      "slot": 2,
+      "archetype_id": 38,
+      "archetype_name": "5 Signs You Are Leveling Up",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "fe2b307cdaf37eb4",
+      "headline": "You stop explaining yourself to people who are committed to misunderstanding you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1857327335488376"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T08:36:10.790533+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "dad7c75ecef037b7",
+      "headline": "Let the storm rage. Your house is built on rock.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1490965183220064"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T08:36:45.734137+00:00",
+      "slot": 2,
+      "archetype_id": 28,
+      "archetype_name": "7 Daily Habits of the 1% Club",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "3cb942e1c718596d",
+      "headline": "Protect your mornings like your life depends on it.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1407024854683627"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -4721,6 +4811,7 @@
     "2026-12-11:s2",
     "2026-12-11:s3",
     "2026-12-11:s4",
-    "2026-12-12:s1"
+    "2026-12-12:s1",
+    "2026-12-12:s2"
   ]
 }
