@@ -283,7 +283,12 @@
     "ac4a0e2159dea37d",
     "407802b8d1031327",
     "42ecadecd869df91",
-    "ffe05030eb628231"
+    "ffe05030eb628231",
+    "ce7f9dc6999eb3d0",
+    "cc59e9832197aefd",
+    "692cc75357c9099c",
+    "add58382704994bc",
+    "cf3db3ab87ab02bd"
   ],
   "posts": [
     {
@@ -5113,6 +5118,91 @@
           "id": "1154494604132778"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-13T12:32:27.639699+00:00",
+      "slot": 3,
+      "archetype_id": 41,
+      "archetype_name": "Cold Mornings Build Warm Futures",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "ce7f9dc6999eb3d0",
+      "headline": "Everyone walks on a different clock — trust yourself to let go of dead weight and keep building sile",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1114488644927105"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T12:33:01.384978+00:00",
+      "slot": 3,
+      "archetype_id": 11,
+      "archetype_name": "Fake Friends vs Real Loyalty",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "cc59e9832197aefd",
+      "headline": "A true friend holds the umbrella when the whole sky falls.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1726501979113175"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T12:33:35.176669+00:00",
+      "slot": 3,
+      "archetype_id": 29,
+      "archetype_name": "Cut Off Energy Vampires",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "692cc75357c9099c",
+      "headline": "Your past was only a hard lesson teaching you to stay kind with clear eyes and appreciate your journ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1484535263857285"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T12:34:08.951799+00:00",
+      "slot": 3,
+      "archetype_id": 13,
+      "archetype_name": "Unbreakable Discipline at 3 AM",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "add58382704994bc",
+      "headline": "While the world sleeps, the work speaks.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "4740717902879305"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T12:34:42.989273+00:00",
+      "slot": 3,
+      "archetype_id": 12,
+      "archetype_name": "Outgrowing Your Environment",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "cf3db3ab87ab02bd",
+      "headline": "You cannot bloom in the same soil that made you small.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1692948792844575"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -5176,6 +5266,7 @@
     "2026-12-12:s3",
     "2026-12-12:s4",
     "2026-12-13:s1",
-    "2026-12-13:s2"
+    "2026-12-13:s2",
+    "2026-12-13:s3"
   ]
 }
