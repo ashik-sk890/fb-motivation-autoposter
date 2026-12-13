@@ -288,7 +288,12 @@
     "cc59e9832197aefd",
     "692cc75357c9099c",
     "add58382704994bc",
-    "cf3db3ab87ab02bd"
+    "cf3db3ab87ab02bd",
+    "b1569b51005cc623",
+    "bfef112cc6c09a76",
+    "b57574c3e02cb304",
+    "c85674ebad611f1e",
+    "9d4c8bdbd64c1d93"
   ],
   "posts": [
     {
@@ -5203,6 +5208,91 @@
           "id": "1692948792844575"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-13T16:02:27.396784+00:00",
+      "slot": 4,
+      "archetype_id": 1,
+      "archetype_name": "Apex Patience & Revenge Warning",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b1569b51005cc623",
+      "headline": "The quietest patience builds the loudest revenge.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1350049237213774"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T16:03:01.992009+00:00",
+      "slot": 4,
+      "archetype_id": 24,
+      "archetype_name": "If Nobody Hates You, You're Boring",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "bfef112cc6c09a76",
+      "headline": "Everyone walks on a different clock — trust yourself to stop begging for attention and keep building",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2433637600812226"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T16:03:36.764573+00:00",
+      "slot": 4,
+      "archetype_id": 43,
+      "archetype_name": "Heartless Doesn't Mean Weak",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b57574c3e02cb304",
+      "headline": "They call you heartless because you stopped breaking.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1476390107328145"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T16:04:11.598312+00:00",
+      "slot": 4,
+      "archetype_id": 30,
+      "archetype_name": "From Rock Bottom to Untouchable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "c85674ebad611f1e",
+      "headline": "They watched you fall, but missed you building armor.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "3138795433135069"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T16:04:48.148034+00:00",
+      "slot": 4,
+      "archetype_id": 26,
+      "archetype_name": "King Who Fights Alone",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "9d4c8bdbd64c1d93",
+      "headline": "Sometimes you have to wear the crown alone.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1194570699779964"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -5267,6 +5357,7 @@
     "2026-12-12:s4",
     "2026-12-13:s1",
     "2026-12-13:s2",
-    "2026-12-13:s3"
+    "2026-12-13:s3",
+    "2026-12-13:s4"
   ]
 }
