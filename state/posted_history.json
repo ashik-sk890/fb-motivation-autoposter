@@ -278,7 +278,12 @@
     "3f2b596d30f09417",
     "6bbae19a712ddace",
     "f70a07d830dfc5ea",
-    "c905adcc72db4ea3"
+    "c905adcc72db4ea3",
+    "b22252f3c6633109",
+    "ac4a0e2159dea37d",
+    "407802b8d1031327",
+    "42ecadecd869df91",
+    "ffe05030eb628231"
   ],
   "posts": [
     {
@@ -5023,6 +5028,91 @@
           "id": "1571097724892511"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-13T08:34:15.474102+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "b22252f3c6633109",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1973394950292510"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T08:34:50.946241+00:00",
+      "slot": 2,
+      "archetype_id": 45,
+      "archetype_name": "Rules for Dealing With Disrespect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "ac4a0e2159dea37d",
+      "headline": "Silence is the loudest reply to fools.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1930378918124842"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T08:35:25.757730+00:00",
+      "slot": 2,
+      "archetype_id": 28,
+      "archetype_name": "7 Daily Habits of the 1% Club",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "407802b8d1031327",
+      "headline": "Protect your peace by learning to stay silent.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "28649113838094852"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T08:36:01.108376+00:00",
+      "slot": 2,
+      "archetype_id": 39,
+      "archetype_name": "Detach From Outcomes, Attach to Effort",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "42ecadecd869df91",
+      "headline": "Plant the seed today, let the rain decide tomorrow.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1860233945019272"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T08:36:35.257451+00:00",
+      "slot": 2,
+      "archetype_id": 28,
+      "archetype_name": "7 Daily Habits of the 1% Club",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "ffe05030eb628231",
+      "headline": "Protect your mornings like your life depends on it.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1154494604132778"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -5085,6 +5175,7 @@
     "2026-12-12:s2",
     "2026-12-12:s3",
     "2026-12-12:s4",
-    "2026-12-13:s1"
+    "2026-12-13:s1",
+    "2026-12-13:s2"
   ]
 }
