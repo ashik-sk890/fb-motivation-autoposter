@@ -273,7 +273,12 @@
     "68a74690f19b7691",
     "f0624a8c4e6401fc",
     "a8fb295d96b12685",
-    "c8af328844445ff1"
+    "c8af328844445ff1",
+    "9f9559ad2a03d254",
+    "3f2b596d30f09417",
+    "6bbae19a712ddace",
+    "f70a07d830dfc5ea",
+    "c905adcc72db4ea3"
   ],
   "posts": [
     {
@@ -4933,6 +4938,91 @@
           "id": "1653696502906057"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-13T04:32:44.726800+00:00",
+      "slot": 1,
+      "archetype_id": 22,
+      "archetype_name": "Never Go Back to What Broke You",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "9f9559ad2a03d254",
+      "headline": "Never go back to the place that nearly broke you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1877111456973014"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T04:33:20.452189+00:00",
+      "slot": 1,
+      "archetype_id": 8,
+      "archetype_name": "Sunk Cost Trap — Walk Away",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "3f2b596d30f09417",
+      "headline": "Walking away isn't losing when staying costs your peace.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1175488221893909"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T04:33:54.590439+00:00",
+      "slot": 1,
+      "archetype_id": 17,
+      "archetype_name": "Don't Compete, Dominate",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "6bbae19a712ddace",
+      "headline": "When you own the room, nobody asks for your permission.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1174813172051944"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T04:34:29.764706+00:00",
+      "slot": 1,
+      "archetype_id": 23,
+      "archetype_name": "The Price of Becoming Great",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "f70a07d830dfc5ea",
+      "headline": "Heavy chapters feel lighter the moment you choose to walk forward quietly until results speak clearl",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1699690715071121"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T04:35:06.012211+00:00",
+      "slot": 1,
+      "archetype_id": 18,
+      "archetype_name": "Protect Your Peace at All Costs",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "c905adcc72db4ea3",
+      "headline": "Your past was only a hard lesson teaching you to protect your own peace and appreciate your journey.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1571097724892511"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -4994,6 +5084,7 @@
     "2026-12-12:s1",
     "2026-12-12:s2",
     "2026-12-12:s3",
-    "2026-12-12:s4"
+    "2026-12-12:s4",
+    "2026-12-13:s1"
   ]
 }
