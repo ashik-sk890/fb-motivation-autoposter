@@ -298,7 +298,12 @@
     "cde9b10f09e28f7f",
     "94b26b439a71824c",
     "ef0f910c5b89724e",
-    "a8b8f3c69824180b"
+    "a8b8f3c69824180b",
+    "32e422cb309d9797",
+    "827f4b0fd6362a07",
+    "640d3684917a4201",
+    "dd9f440a8ef53b45",
+    "a916e500dcce462f"
   ],
   "posts": [
     {
@@ -5383,6 +5388,91 @@
           "id": "1886265095708260"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-14T08:34:44.707361+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "32e422cb309d9797",
+      "headline": "Not every reaction deserves your energy.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1801632627790134"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-14T08:35:20.492137+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "827f4b0fd6362a07",
+      "headline": "Real strength is walking away in silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1774001217576005"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-14T08:35:54.981551+00:00",
+      "slot": 2,
+      "archetype_id": 38,
+      "archetype_name": "5 Signs You Are Leveling Up",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "640d3684917a4201",
+      "headline": "You start enjoying your own company more than noisy crowds.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1853151948912658"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-14T08:36:29.210826+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "dd9f440a8ef53b45",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1698836155306509"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-14T08:37:03.509909+00:00",
+      "slot": 2,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "a916e500dcce462f",
+      "headline": "Loyalty is rare when it costs them something.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1848034369862276"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -5449,6 +5539,7 @@
     "2026-12-13:s2",
     "2026-12-13:s3",
     "2026-12-13:s4",
-    "2026-12-14:s1"
+    "2026-12-14:s1",
+    "2026-12-14:s2"
   ]
 }
