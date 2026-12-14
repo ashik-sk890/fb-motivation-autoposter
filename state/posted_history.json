@@ -303,7 +303,12 @@
     "827f4b0fd6362a07",
     "640d3684917a4201",
     "dd9f440a8ef53b45",
-    "a916e500dcce462f"
+    "a916e500dcce462f",
+    "798b082994dfa701",
+    "d2e3ce71127c4faf",
+    "d412ad3a7d6c315c",
+    "57eb62f75a7b1f56",
+    "4819b837f95248a6"
   ],
   "posts": [
     {
@@ -5473,6 +5478,91 @@
           "id": "1848034369862276"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-14T12:32:35.315511+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "798b082994dfa701",
+      "headline": "The softest bed often traps your biggest dreams.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1189635663744911"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-14T12:33:10.692810+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "d2e3ce71127c4faf",
+      "headline": "Comfort is the silent killer of dreams.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "3247818788747300"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-14T12:33:46.010353+00:00",
+      "slot": 3,
+      "archetype_id": 19,
+      "archetype_name": "Nobody Cares, Work Harder",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "d412ad3a7d6c315c",
+      "headline": "Nobody cares. Work harder.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2970308990014494"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-14T12:34:20.893779+00:00",
+      "slot": 3,
+      "archetype_id": 19,
+      "archetype_name": "Nobody Cares, Work Harder",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "57eb62f75a7b1f56",
+      "headline": "Everyone walks on a different clock — trust yourself to dig deeper beneath doubt while waiting for y",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1551039916872433"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-14T12:34:55.787093+00:00",
+      "slot": 3,
+      "archetype_id": 36,
+      "archetype_name": "Respect Is Earned in Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "4819b837f95248a6",
+      "headline": "Real power is built in complete silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1752611796390435"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -5540,6 +5630,7 @@
     "2026-12-13:s3",
     "2026-12-13:s4",
     "2026-12-14:s1",
-    "2026-12-14:s2"
+    "2026-12-14:s2",
+    "2026-12-14:s3"
   ]
 }
