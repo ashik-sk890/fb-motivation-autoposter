@@ -328,7 +328,12 @@
     "dab4c2ed4746f36d",
     "c657d79506855261",
     "9812afd04d105706",
-    "26bb477874434caf"
+    "26bb477874434caf",
+    "89b6ca610dc466a9",
+    "9e5e3c43cc062e3b",
+    "6e2a64b7e43b6744",
+    "b445d4a6dd62a392",
+    "b035ca808b5eb20c"
   ],
   "posts": [
     {
@@ -5923,6 +5928,91 @@
           "id": "2037158080309961"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-15T16:03:17.393885+00:00",
+      "slot": 4,
+      "archetype_id": 9,
+      "archetype_name": "No Begging, No Chasing",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "89b6ca610dc466a9",
+      "headline": "Real peace arrives the exact morning you decide to dig deeper beneath doubt never trading worth for ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "2387659468715843"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T16:03:52.437845+00:00",
+      "slot": 4,
+      "archetype_id": 32,
+      "archetype_name": "Actions Expose Everything Words Hide",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "9e5e3c43cc062e3b",
+      "headline": "Stop shrinking your honest heart around people afraid to protect your own peace when nobody claps ye",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "4229273000703774"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T16:04:26.607432+00:00",
+      "slot": 4,
+      "archetype_id": 30,
+      "archetype_name": "From Rock Bottom to Untouchable",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "6e2a64b7e43b6744",
+      "headline": "Everyone walks on a different clock — trust yourself to stop begging for attention until results spe",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1960947311557665"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T16:05:02.568929+00:00",
+      "slot": 4,
+      "archetype_id": 3,
+      "archetype_name": "Lone Wolf Solitude",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "b445d4a6dd62a392",
+      "headline": "Sometimes the bravest thing is learning how to trust actions over promises and keep building silentl",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1159695946927019"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T16:05:37.211908+00:00",
+      "slot": 4,
+      "archetype_id": 14,
+      "archetype_name": "Kindest Rude Person (Boundaries)",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b035ca808b5eb20c",
+      "headline": "Polite enough to smile, ruthless enough to say no.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2075889760458017"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -5995,6 +6085,7 @@
     "2026-12-14:s4",
     "2026-12-15:s1",
     "2026-12-15:s2",
-    "2026-12-15:s3"
+    "2026-12-15:s3",
+    "2026-12-15:s4"
   ]
 }
