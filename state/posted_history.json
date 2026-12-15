@@ -318,7 +318,12 @@
     "20181aef9a06900d",
     "2ae2667c5f61c54c",
     "17dc2449cbe5b98f",
-    "c9f58188b2bfcb9c"
+    "c9f58188b2bfcb9c",
+    "b9cf5a4e55786e40",
+    "22964619fed7d139",
+    "4d10809091f54373",
+    "0d9164c4978793cc",
+    "321599918340e42d"
   ],
   "posts": [
     {
@@ -5743,6 +5748,91 @@
           "id": "2291460918177055"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-15T08:33:16.754650+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "b9cf5a4e55786e40",
+      "headline": "When you react, you hand them the steering wheel.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1692738175857273"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T08:33:52.748055+00:00",
+      "slot": 2,
+      "archetype_id": 38,
+      "archetype_name": "5 Signs You Are Leveling Up",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "22964619fed7d139",
+      "headline": "You stop explaining yourself to people who are committed to misunderstanding you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1344327894473001"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T08:34:28.425524+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "4d10809091f54373",
+      "headline": "Protect your peace by saying no.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1547566177291440"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T08:35:04.063797+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "0d9164c4978793cc",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2773508216400637"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T08:35:39.788746+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "321599918340e42d",
+      "headline": "When you react, you hand them the steering wheel.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1146899371669917"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -5813,6 +5903,7 @@
     "2026-12-14:s2",
     "2026-12-14:s3",
     "2026-12-14:s4",
-    "2026-12-15:s1"
+    "2026-12-15:s1",
+    "2026-12-15:s2"
   ]
 }
