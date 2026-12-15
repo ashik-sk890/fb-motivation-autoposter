@@ -323,7 +323,12 @@
     "22964619fed7d139",
     "4d10809091f54373",
     "0d9164c4978793cc",
-    "321599918340e42d"
+    "321599918340e42d",
+    "6a4af3ac5b63b4cd",
+    "dab4c2ed4746f36d",
+    "c657d79506855261",
+    "9812afd04d105706",
+    "26bb477874434caf"
   ],
   "posts": [
     {
@@ -5833,6 +5838,91 @@
           "id": "1146899371669917"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-15T12:33:15.948284+00:00",
+      "slot": 3,
+      "archetype_id": 42,
+      "archetype_name": "Trust Is Expensive — Spend It Wisely",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "6a4af3ac5b63b4cd",
+      "headline": "Trust is expensive. Don't give discounts to the wrong people.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "2370371550376513"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T12:33:50.859850+00:00",
+      "slot": 3,
+      "archetype_id": 31,
+      "archetype_name": "Be So Private Nobody Can Target You",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "dab4c2ed4746f36d",
+      "headline": "Be so quiet nobody knows where to aim.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1506212868275643"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T12:34:27.500789+00:00",
+      "slot": 3,
+      "archetype_id": 29,
+      "archetype_name": "Cut Off Energy Vampires",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "c657d79506855261",
+      "headline": "Everyone walks on a different clock — trust yourself to protect your own peace and appreciate your j",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2411720599667651"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T12:35:04.004715+00:00",
+      "slot": 3,
+      "archetype_id": 20,
+      "archetype_name": "Watch How Quiet People Move",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "9812afd04d105706",
+      "headline": "The quietest ones build empires while everyone else is arguing.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1474902361520459"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T12:35:40.125606+00:00",
+      "slot": 3,
+      "archetype_id": 13,
+      "archetype_name": "Unbreakable Discipline at 3 AM",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "26bb477874434caf",
+      "headline": "The hardest battles are fought when no one is watching.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2037158080309961"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -5904,6 +5994,7 @@
     "2026-12-14:s3",
     "2026-12-14:s4",
     "2026-12-15:s1",
-    "2026-12-15:s2"
+    "2026-12-15:s2",
+    "2026-12-15:s3"
   ]
 }
