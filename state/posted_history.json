@@ -338,7 +338,12 @@
     "1c9e0cc04261f024",
     "935b2511d47e8b98",
     "d67bc7bc59a6ab35",
-    "e48bc0c11eaf0c26"
+    "e48bc0c11eaf0c26",
+    "92936ec4c582d852",
+    "b86d57a79133f88c",
+    "54feb37d43c7761c",
+    "7a2346c74742838a",
+    "33a3e2725797af83"
   ],
   "posts": [
     {
@@ -6103,6 +6108,91 @@
           "id": "1663649321320129"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-16T09:42:00.724273+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "92936ec4c582d852",
+      "headline": "When you react, you hand them the steering wheel.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1772358784459845"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-16T09:42:35.408684+00:00",
+      "slot": 2,
+      "archetype_id": 15,
+      "archetype_name": "5 Brutal Laws of Respect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "b86d57a79133f88c",
+      "headline": "Never beg for a seat at a table you built.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2093063131528048"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-16T09:43:10.257615+00:00",
+      "slot": 2,
+      "archetype_id": 15,
+      "archetype_name": "5 Brutal Laws of Respect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "54feb37d43c7761c",
+      "headline": "Availability breeds contempt when you never say no.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1001044706096190"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-16T09:43:44.863325+00:00",
+      "slot": 2,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "7a2346c74742838a",
+      "headline": "Never set yourself on fire to keep others warm.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1902533914533757"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-16T09:44:19.801340+00:00",
+      "slot": 2,
+      "archetype_id": 45,
+      "archetype_name": "Rules for Dealing With Disrespect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "33a3e2725797af83",
+      "headline": "Silence is the loudest reply to fools.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2633563217141986"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -6177,6 +6267,7 @@
     "2026-12-15:s2",
     "2026-12-15:s3",
     "2026-12-15:s4",
-    "2026-12-16:s1"
+    "2026-12-16:s1",
+    "2026-12-16:s2"
   ]
 }
