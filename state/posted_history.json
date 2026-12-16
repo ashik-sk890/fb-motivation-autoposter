@@ -343,7 +343,12 @@
     "b86d57a79133f88c",
     "54feb37d43c7761c",
     "7a2346c74742838a",
-    "33a3e2725797af83"
+    "33a3e2725797af83",
+    "599bfd6c58e1cfb1",
+    "b5a30192d49ff5fe",
+    "fade9a2f77fb6a3b",
+    "ef380e1f0224788c",
+    "3e316edd48f2fd25"
   ],
   "posts": [
     {
@@ -6193,6 +6198,91 @@
           "id": "2633563217141986"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-16T12:33:49.288998+00:00",
+      "slot": 3,
+      "archetype_id": 12,
+      "archetype_name": "Outgrowing Your Environment",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "599bfd6c58e1cfb1",
+      "headline": "You cannot bloom in the pot that was meant to hold your seed.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "4674562579444724"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-16T12:34:23.959036+00:00",
+      "slot": 3,
+      "archetype_id": 7,
+      "archetype_name": "Silent Grind — Let Results Scream",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "b5a30192d49ff5fe",
+      "headline": "Heavy chapters feel lighter the moment you choose to keep rowing through the fog when nobody claps y",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1168516442700296"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-16T12:34:59.048614+00:00",
+      "slot": 3,
+      "archetype_id": 13,
+      "archetype_name": "Unbreakable Discipline at 3 AM",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "fade9a2f77fb6a3b",
+      "headline": "The right ones never force you to earn room or keep rowing through the fog without losing your warmt",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1065173989934347"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-16T12:35:33.870683+00:00",
+      "slot": 3,
+      "archetype_id": 41,
+      "archetype_name": "Cold Mornings Build Warm Futures",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "ef380e1f0224788c",
+      "headline": "Sometimes the bravest thing is learning how to let go of dead weight and appreciate your journey.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1564298285508192"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-16T12:36:08.549974+00:00",
+      "slot": 3,
+      "archetype_id": 34,
+      "archetype_name": "Your Circle Reflects Your Future",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "3e316edd48f2fd25",
+      "headline": "Stop shrinking your honest heart around people afraid to keep rowing through the fog and keep buildi",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1180323257715287"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -6268,6 +6358,7 @@
     "2026-12-15:s3",
     "2026-12-15:s4",
     "2026-12-16:s1",
-    "2026-12-16:s2"
+    "2026-12-16:s2",
+    "2026-12-16:s3"
   ]
 }
