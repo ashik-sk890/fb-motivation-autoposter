@@ -353,7 +353,12 @@
     "74ff476dc7d2fc28",
     "fe479addd965a648",
     "facf13c6cae36b4d",
-    "d3338b6f448488c7"
+    "d3338b6f448488c7",
+    "ede1703f506a09a1",
+    "ef8dabaf67e5804b",
+    "f73205ae3d57a280",
+    "d992e4b94386f5fd",
+    "8fdb726778da3b9c"
   ],
   "posts": [
     {
@@ -6373,6 +6378,91 @@
           "id": "2257344371485759"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:32:19.165333+00:00",
+      "slot": 1,
+      "archetype_id": 8,
+      "archetype_name": "Sunk Cost Trap — Walk Away",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "ede1703f506a09a1",
+      "headline": "Sometimes the hardest part is walking away from what you built.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "2178687139682940"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:32:53.799354+00:00",
+      "slot": 1,
+      "archetype_id": 17,
+      "archetype_name": "Don't Compete, Dominate",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "ef8dabaf67e5804b",
+      "headline": "Don't race the crowd when you can own the road.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "994344126800156"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:33:28.281240+00:00",
+      "slot": 1,
+      "archetype_id": 18,
+      "archetype_name": "Protect Your Peace at All Costs",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f73205ae3d57a280",
+      "headline": "Sometimes walking away is the loudest victory.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1708815764029412"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:34:03.189532+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "d992e4b94386f5fd",
+      "headline": "Real peace arrives the exact morning you decide to dig deeper beneath doubt until results speak clea",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1205215745216774"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:34:38.473771+00:00",
+      "slot": 1,
+      "archetype_id": 8,
+      "archetype_name": "Sunk Cost Trap — Walk Away",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "8fdb726778da3b9c",
+      "headline": "Sometimes you have to walk away from what you built.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1949035939410010"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -6450,6 +6540,7 @@
     "2026-12-16:s1",
     "2026-12-16:s2",
     "2026-12-16:s3",
-    "2026-12-16:s4"
+    "2026-12-16:s4",
+    "2026-12-17:s1"
   ]
 }
