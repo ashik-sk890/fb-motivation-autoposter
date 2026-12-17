@@ -368,7 +368,12 @@
     "65787fed3fc5c702",
     "85bc803fde6ae5d3",
     "f35e3bc5a4fa2bc3",
-    "1bb06deeb8804f1f"
+    "1bb06deeb8804f1f",
+    "74934f5d4b7ed052",
+    "b1cc12f1163de1af",
+    "d21520d4b01be786",
+    "c11c8bfd5e52e47e",
+    "fa60b3c4246cc75e"
   ],
   "posts": [
     {
@@ -6643,6 +6648,91 @@
           "id": "1392337229570700"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-17T16:02:50.666735+00:00",
+      "slot": 4,
+      "archetype_id": 14,
+      "archetype_name": "Kindest Rude Person (Boundaries)",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "74934f5d4b7ed052",
+      "headline": "I am polite, but I will not let you use me.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1178257691282385"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-17T16:03:25.221420+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "b1cc12f1163de1af",
+      "headline": "Never mistake temporary applause for people ready to stay kind with clear eyes without losing your w",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1738568161161745"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-17T16:04:00.197198+00:00",
+      "slot": 4,
+      "archetype_id": 16,
+      "archetype_name": "Pain Builds Monsters",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "d21520d4b01be786",
+      "headline": "They broke the soft parts so a fortress had to grow.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1728170198647241"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-17T16:04:35.055250+00:00",
+      "slot": 4,
+      "archetype_id": 3,
+      "archetype_name": "Lone Wolf Solitude",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "c11c8bfd5e52e47e",
+      "headline": "Sometimes walking alone is the only way to find yourself.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1877190663319112"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-17T16:05:09.491432+00:00",
+      "slot": 4,
+      "archetype_id": 30,
+      "archetype_name": "From Rock Bottom to Untouchable",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "fa60b3c4246cc75e",
+      "headline": "Real peace arrives the exact morning you decide to stop begging for attention and appreciate your jo",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1184745760919508"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -6723,6 +6813,7 @@
     "2026-12-16:s4",
     "2026-12-17:s1",
     "2026-12-17:s2",
-    "2026-12-17:s3"
+    "2026-12-17:s3",
+    "2026-12-17:s4"
   ]
 }
