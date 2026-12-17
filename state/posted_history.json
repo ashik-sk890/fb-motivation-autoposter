@@ -363,7 +363,12 @@
     "89d65258231b9a6a",
     "c53cebace9d010f7",
     "76371baf676e0e12",
-    "018323d9c9a36442"
+    "018323d9c9a36442",
+    "51620306265df5a7",
+    "65787fed3fc5c702",
+    "85bc803fde6ae5d3",
+    "f35e3bc5a4fa2bc3",
+    "1bb06deeb8804f1f"
   ],
   "posts": [
     {
@@ -6553,6 +6558,91 @@
           "id": "1884973586017824"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-17T12:32:24.871663+00:00",
+      "slot": 3,
+      "archetype_id": 33,
+      "archetype_name": "Stay Dangerous, Stay Disciplined",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "51620306265df5a7",
+      "headline": "Comfort is a quiet thief of potential.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1057785516573882"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-17T12:32:59.212491+00:00",
+      "slot": 3,
+      "archetype_id": 19,
+      "archetype_name": "Nobody Cares, Work Harder",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "65787fed3fc5c702",
+      "headline": "Stop shrinking your honest heart around people afraid to stop begging for attention and keep buildin",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1816848389616748"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-17T12:33:33.644553+00:00",
+      "slot": 3,
+      "archetype_id": 33,
+      "archetype_name": "Stay Dangerous, Stay Disciplined",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "85bc803fde6ae5d3",
+      "headline": "Comfort is a warm bed where dreams quietly die.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1020395680630336"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-17T12:34:08.530737+00:00",
+      "slot": 3,
+      "archetype_id": 34,
+      "archetype_name": "Your Circle Reflects Your Future",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "f35e3bc5a4fa2bc3",
+      "headline": "Your past was only a hard lesson teaching you to keep rowing through the fog without losing your war",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1525069782855963"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-17T12:34:43.911566+00:00",
+      "slot": 3,
+      "archetype_id": 20,
+      "archetype_name": "Watch How Quiet People Move",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "1bb06deeb8804f1f",
+      "headline": "The loudest ones boast, while the quiet ones build empires.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1392337229570700"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -6632,6 +6722,7 @@
     "2026-12-16:s3",
     "2026-12-16:s4",
     "2026-12-17:s1",
-    "2026-12-17:s2"
+    "2026-12-17:s2",
+    "2026-12-17:s3"
   ]
 }
