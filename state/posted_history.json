@@ -373,7 +373,12 @@
     "b1cc12f1163de1af",
     "d21520d4b01be786",
     "c11c8bfd5e52e47e",
-    "fa60b3c4246cc75e"
+    "fa60b3c4246cc75e",
+    "fb42e69812934fd7",
+    "f6815b23dcae1efb",
+    "ad672af44423dd1f",
+    "590c8efd60361217",
+    "5120cd12564b8feb"
   ],
   "posts": [
     {
@@ -6733,6 +6738,91 @@
           "id": "1184745760919508"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-18T04:32:19.103361+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "fb42e69812934fd7",
+      "headline": "Never shrink yourself to keep others comfortable.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "2151435358811809"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T04:32:54.140606+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f6815b23dcae1efb",
+      "headline": "Nobody is coming to save you. Build your own boat.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2222483648626843"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T04:33:29.093601+00:00",
+      "slot": 1,
+      "archetype_id": 37,
+      "archetype_name": "They Doubted You — Let Them Watch",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "ad672af44423dd1f",
+      "headline": "Let them doubt you, then build your empire anyway.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1709742080597848"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T04:34:04.024970+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "590c8efd60361217",
+      "headline": "Stop shrinking yourself to fit where you were never meant to stay.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1845522953343325"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T04:34:38.543999+00:00",
+      "slot": 1,
+      "archetype_id": 47,
+      "archetype_name": "One Year of Pure Focus Changes Everything",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "5120cd12564b8feb",
+      "headline": "Heavy chapters feel lighter the moment you choose to protect your own peace while waiting for your s",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1031978379957296"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -6814,6 +6904,7 @@
     "2026-12-17:s1",
     "2026-12-17:s2",
     "2026-12-17:s3",
-    "2026-12-17:s4"
+    "2026-12-17:s4",
+    "2026-12-18:s1"
   ]
 }
