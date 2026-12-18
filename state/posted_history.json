@@ -388,7 +388,12 @@
     "4a727f5ca180d5a5",
     "5ad4ff841e74d642",
     "7cf2655f83fa168d",
-    "fba1bf9e1c87071e"
+    "fba1bf9e1c87071e",
+    "a3b0e41191aa12fd",
+    "8587f3d644f685dc",
+    "48625c2a1340a28b",
+    "7d759b52cb5afc8a",
+    "24427782b3bf0d59"
   ],
   "posts": [
     {
@@ -7003,6 +7008,91 @@
           "id": "1487527412709715"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-18T16:03:39.753134+00:00",
+      "slot": 4,
+      "archetype_id": 3,
+      "archetype_name": "Lone Wolf Solitude",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "a3b0e41191aa12fd",
+      "headline": "Heavy chapters feel lighter the moment you choose to walk forward quietly never trading worth for no",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "971125892600256"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T16:04:14.355666+00:00",
+      "slot": 4,
+      "archetype_id": 3,
+      "archetype_name": "Lone Wolf Solitude",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "8587f3d644f685dc",
+      "headline": "Quiet discipline grows strong inside anyone willing to stop begging for attention while waiting for ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1557158512901601"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T16:04:49.081936+00:00",
+      "slot": 4,
+      "archetype_id": 14,
+      "archetype_name": "Kindest Rude Person (Boundaries)",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "48625c2a1340a28b",
+      "headline": "Everyone walks on a different clock — trust yourself to trust actions over promises while waiting fo",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1567621158527673"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T16:05:24.098158+00:00",
+      "slot": 4,
+      "archetype_id": 1,
+      "archetype_name": "Apex Patience & Revenge Warning",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "7d759b52cb5afc8a",
+      "headline": "Sometimes the bravest thing is learning how to keep rowing through the fog and keep building silentl",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1116057934810183"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T16:05:58.891610+00:00",
+      "slot": 4,
+      "archetype_id": 3,
+      "archetype_name": "Lone Wolf Solitude",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "24427782b3bf0d59",
+      "headline": "The quietest rooms hold the strongest minds.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2595226104298109"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -7087,6 +7177,7 @@
     "2026-12-17:s4",
     "2026-12-18:s1",
     "2026-12-18:s2",
-    "2026-12-18:s3"
+    "2026-12-18:s3",
+    "2026-12-18:s4"
   ]
 }
