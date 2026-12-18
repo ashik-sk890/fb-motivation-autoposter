@@ -378,7 +378,12 @@
     "f6815b23dcae1efb",
     "ad672af44423dd1f",
     "590c8efd60361217",
-    "5120cd12564b8feb"
+    "5120cd12564b8feb",
+    "d52ae6aba281573c",
+    "4810afa67b48e01c",
+    "00722a28fccd1066",
+    "2f7f52ed05e086af",
+    "213bbd92ef01adce"
   ],
   "posts": [
     {
@@ -6823,6 +6828,91 @@
           "id": "1031978379957296"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:33:29.194623+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "d52ae6aba281573c",
+      "headline": "When you react in anger, you hand them the steering wheel.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1130723196461819"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:34:04.812044+00:00",
+      "slot": 2,
+      "archetype_id": 28,
+      "archetype_name": "7 Daily Habits of the 1% Club",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "4810afa67b48e01c",
+      "headline": "They protect their mornings like a fortress.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1869466910870554"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:34:40.265043+00:00",
+      "slot": 2,
+      "archetype_id": 38,
+      "archetype_name": "5 Signs You Are Leveling Up",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "00722a28fccd1066",
+      "headline": "You no longer attend every argument you are invited to.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1151878990782908"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:35:18.214708+00:00",
+      "slot": 2,
+      "archetype_id": 28,
+      "archetype_name": "7 Daily Habits of the 1% Club",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "2f7f52ed05e086af",
+      "headline": "Protect your energy by speaking less and doing more.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2253151381900364"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:35:53.017067+00:00",
+      "slot": 2,
+      "archetype_id": 45,
+      "archetype_name": "Rules for Dealing With Disrespect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "213bbd92ef01adce",
+      "headline": "Silence is the loudest reply to disrespect.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2228012924588501"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -6905,6 +6995,7 @@
     "2026-12-17:s2",
     "2026-12-17:s3",
     "2026-12-17:s4",
-    "2026-12-18:s1"
+    "2026-12-18:s1",
+    "2026-12-18:s2"
   ]
 }
