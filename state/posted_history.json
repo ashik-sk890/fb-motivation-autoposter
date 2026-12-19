@@ -403,7 +403,12 @@
     "3565585ff06bf544",
     "563da9fe5cb77578",
     "c6ceed813ceac6bc",
-    "113a41bb6a67a434"
+    "113a41bb6a67a434",
+    "40cddf04f79bd392",
+    "ab579fd9af5616c7",
+    "868f1139e610cb06",
+    "be00ceb9718f970c",
+    "78a1293eb44d7b9f"
   ],
   "posts": [
     {
@@ -7273,6 +7278,91 @@
           "id": "1770283181320032"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-19T12:32:22.765433+00:00",
+      "slot": 3,
+      "archetype_id": 42,
+      "archetype_name": "Trust Is Expensive — Spend It Wisely",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "40cddf04f79bd392",
+      "headline": "Heavy chapters feel lighter the moment you choose to dig deeper beneath doubt while waiting for your",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1215358507558153"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T12:32:57.774951+00:00",
+      "slot": 3,
+      "archetype_id": 20,
+      "archetype_name": "Watch How Quiet People Move",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "ab579fd9af5616c7",
+      "headline": "The loudest voice in the room usually has the least to say.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "28757880907219808"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T12:33:32.313387+00:00",
+      "slot": 3,
+      "archetype_id": 12,
+      "archetype_name": "Outgrowing Your Environment",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "868f1139e610cb06",
+      "headline": "Sometimes you outgrow the rooms that built you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1930638141703890"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T12:34:07.427277+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "be00ceb9718f970c",
+      "headline": "Your best reply to disrespect is absolute silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1730332298691881"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T12:34:42.688577+00:00",
+      "slot": 3,
+      "archetype_id": 29,
+      "archetype_name": "Cut Off Energy Vampires",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "78a1293eb44d7b9f",
+      "headline": "Protect your energy for those who add to it.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "29737967149148752"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -7360,6 +7450,7 @@
     "2026-12-18:s3",
     "2026-12-18:s4",
     "2026-12-19:s1",
-    "2026-12-19:s2"
+    "2026-12-19:s2",
+    "2026-12-19:s3"
   ]
 }
