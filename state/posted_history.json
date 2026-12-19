@@ -393,7 +393,12 @@
     "8587f3d644f685dc",
     "48625c2a1340a28b",
     "7d759b52cb5afc8a",
-    "24427782b3bf0d59"
+    "24427782b3bf0d59",
+    "96296e7519e31700",
+    "826e05ada78292b3",
+    "ac3b51babb916a67",
+    "67ba95be5f1dbe49",
+    "66f5e2fe232d3adc"
   ],
   "posts": [
     {
@@ -7093,6 +7098,91 @@
           "id": "2595226104298109"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-19T04:32:39.795357+00:00",
+      "slot": 1,
+      "archetype_id": 37,
+      "archetype_name": "They Doubted You — Let Them Watch",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "96296e7519e31700",
+      "headline": "Build in silence and let the results speak.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1232425019459462"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T04:33:14.266415+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "826e05ada78292b3",
+      "headline": "Stop shrinking your honest heart around people afraid to stop begging for attention never trading wo",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1139243995616474"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T04:33:48.574671+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "ac3b51babb916a67",
+      "headline": "Most people quit just moments before they discover how to stop begging for attention without losing ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1478234243961877"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T04:34:23.155954+00:00",
+      "slot": 1,
+      "archetype_id": 23,
+      "archetype_name": "The Price of Becoming Great",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "67ba95be5f1dbe49",
+      "headline": "Sometimes becoming great means outgrowing the room that raised you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1201051188934013"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T04:34:57.823812+00:00",
+      "slot": 1,
+      "archetype_id": 23,
+      "archetype_name": "The Price of Becoming Great",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "66f5e2fe232d3adc",
+      "headline": "To build something great, you must first learn to outgrow your own comfort.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2704132453340141"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -7178,6 +7268,7 @@
     "2026-12-18:s1",
     "2026-12-18:s2",
     "2026-12-18:s3",
-    "2026-12-18:s4"
+    "2026-12-18:s4",
+    "2026-12-19:s1"
   ]
 }
