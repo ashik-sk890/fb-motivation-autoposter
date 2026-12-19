@@ -398,7 +398,12 @@
     "826e05ada78292b3",
     "ac3b51babb916a67",
     "67ba95be5f1dbe49",
-    "66f5e2fe232d3adc"
+    "66f5e2fe232d3adc",
+    "8d5c1f254647dd88",
+    "3565585ff06bf544",
+    "563da9fe5cb77578",
+    "c6ceed813ceac6bc",
+    "113a41bb6a67a434"
   ],
   "posts": [
     {
@@ -7183,6 +7188,91 @@
           "id": "2704132453340141"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-19T08:33:14.621617+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "8d5c1f254647dd88",
+      "headline": "Let them misunderstand. Your peace is more important.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "2211016006178090"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T08:33:49.365638+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "3565585ff06bf544",
+      "headline": "Protect your peace by saying no.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1389333163168947"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T08:34:24.698163+00:00",
+      "slot": 2,
+      "archetype_id": 45,
+      "archetype_name": "Rules for Dealing With Disrespect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "563da9fe5cb77578",
+      "headline": "Silence is the loudest reply to fools.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2287266908874629"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T08:35:00.096735+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "c6ceed813ceac6bc",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1917991329238644"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T08:35:34.938480+00:00",
+      "slot": 2,
+      "archetype_id": 38,
+      "archetype_name": "5 Signs You Are Leveling Up",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "113a41bb6a67a434",
+      "headline": "You stop arguing with people who are committed to misunderstanding you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1770283181320032"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -7269,6 +7359,7 @@
     "2026-12-18:s2",
     "2026-12-18:s3",
     "2026-12-18:s4",
-    "2026-12-19:s1"
+    "2026-12-19:s1",
+    "2026-12-19:s2"
   ]
 }
