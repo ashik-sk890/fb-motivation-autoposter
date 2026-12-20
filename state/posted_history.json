@@ -413,7 +413,12 @@
     "e12a7e9d8007d25f",
     "51406c8ba49ebd7a",
     "7e4c7fff91f3b297",
-    "2408c9e9eb34543f"
+    "2408c9e9eb34543f",
+    "77188b96f41bd95d",
+    "dbb3ab78d50eaa08",
+    "65dbef4678b95545",
+    "767b6f2b2b6c6975",
+    "3f8753461fe4bd2f"
   ],
   "posts": [
     {
@@ -7453,6 +7458,91 @@
           "id": "1151313211131805"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-20T04:32:12.905527+00:00",
+      "slot": 1,
+      "archetype_id": 18,
+      "archetype_name": "Protect Your Peace at All Costs",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "77188b96f41bd95d",
+      "headline": "Sometimes the loudest reply is total silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1053549263823517"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T04:32:48.920915+00:00",
+      "slot": 1,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "dbb3ab78d50eaa08",
+      "headline": "Sometimes loyalty means walking away from what destroys you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1166426512797328"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T04:33:23.011146+00:00",
+      "slot": 1,
+      "archetype_id": 22,
+      "archetype_name": "Never Go Back to What Broke You",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "65dbef4678b95545",
+      "headline": "Don't visit the cage that kept you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1166219306316689"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T04:33:57.466103+00:00",
+      "slot": 1,
+      "archetype_id": 18,
+      "archetype_name": "Protect Your Peace at All Costs",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "767b6f2b2b6c6975",
+      "headline": "Not every door needs you to open it.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1703718201198731"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T04:34:32.423038+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "3f8753461fe4bd2f",
+      "headline": "Never mistake temporary applause for people ready to protect your own peace until results speak clea",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2363146504301553"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -7542,6 +7632,7 @@
     "2026-12-19:s1",
     "2026-12-19:s2",
     "2026-12-19:s3",
-    "2026-12-19:s4"
+    "2026-12-19:s4",
+    "2026-12-20:s1"
   ]
 }
