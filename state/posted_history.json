@@ -418,7 +418,12 @@
     "dbb3ab78d50eaa08",
     "65dbef4678b95545",
     "767b6f2b2b6c6975",
-    "3f8753461fe4bd2f"
+    "3f8753461fe4bd2f",
+    "fc79b85d722fd98a",
+    "73d865acd1d7a192",
+    "307bcf0d81bc5c1e",
+    "531e5caf0513e0ce",
+    "7e9a959e3c07ab55"
   ],
   "posts": [
     {
@@ -7543,6 +7548,91 @@
           "id": "2363146504301553"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-20T08:33:03.925803+00:00",
+      "slot": 2,
+      "archetype_id": 15,
+      "archetype_name": "5 Brutal Laws of Respect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "fc79b85d722fd98a",
+      "headline": "Availability breeds contempt, not closeness.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "3748668758621833"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T08:33:40.061027+00:00",
+      "slot": 2,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "73d865acd1d7a192",
+      "headline": "Not every seat at the table is meant for you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1174170345321388"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T08:34:14.626893+00:00",
+      "slot": 2,
+      "archetype_id": 15,
+      "archetype_name": "5 Brutal Laws of Respect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "307bcf0d81bc5c1e",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1653347009171004"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T08:34:50.426176+00:00",
+      "slot": 2,
+      "archetype_id": 28,
+      "archetype_name": "7 Daily Habits of the 1% Club",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "531e5caf0513e0ce",
+      "headline": "Protect your mornings like your life depends on it.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1070091669442169"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T08:35:25.630409+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "7e9a959e3c07ab55",
+      "headline": "Sometimes you have to walk alone to find your true strength.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1146929318143781"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -7633,6 +7723,7 @@
     "2026-12-19:s2",
     "2026-12-19:s3",
     "2026-12-19:s4",
-    "2026-12-20:s1"
+    "2026-12-20:s1",
+    "2026-12-20:s2"
   ]
 }
