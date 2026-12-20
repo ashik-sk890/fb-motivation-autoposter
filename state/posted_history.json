@@ -423,7 +423,12 @@
     "73d865acd1d7a192",
     "307bcf0d81bc5c1e",
     "531e5caf0513e0ce",
-    "7e9a959e3c07ab55"
+    "7e9a959e3c07ab55",
+    "b4ebf095070d8093",
+    "e48d2466cbb3acd0",
+    "82d17bf553023892",
+    "2dea4b0d5a616b52",
+    "c57955803c4df4c9"
   ],
   "posts": [
     {
@@ -7633,6 +7638,91 @@
           "id": "1146929318143781"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-20T12:32:36.208131+00:00",
+      "slot": 3,
+      "archetype_id": 19,
+      "archetype_name": "Nobody Cares, Work Harder",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b4ebf095070d8093",
+      "headline": "Nobody is coming to save you, work harder.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1520750683326641"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T12:33:11.331500+00:00",
+      "slot": 3,
+      "archetype_id": 36,
+      "archetype_name": "Respect Is Earned in Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "e48d2466cbb3acd0",
+      "headline": "The loudest one in the room is usually the weakest.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2419572052137076"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T12:33:45.769374+00:00",
+      "slot": 3,
+      "archetype_id": 29,
+      "archetype_name": "Cut Off Energy Vampires",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "82d17bf553023892",
+      "headline": "Protect your peace from those who drain it.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1189360300292808"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T12:34:21.128116+00:00",
+      "slot": 3,
+      "archetype_id": 19,
+      "archetype_name": "Nobody Cares, Work Harder",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "2dea4b0d5a616b52",
+      "headline": "Real peace arrives the exact morning you decide to protect your own peace and keep building silently",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1508963708037517"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T12:34:55.781919+00:00",
+      "slot": 3,
+      "archetype_id": 20,
+      "archetype_name": "Watch How Quiet People Move",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "c57955803c4df4c9",
+      "headline": "The quiet ones build empires while the noisy ones clap.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1137495692426516"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -7724,6 +7814,7 @@
     "2026-12-19:s3",
     "2026-12-19:s4",
     "2026-12-20:s1",
-    "2026-12-20:s2"
+    "2026-12-20:s2",
+    "2026-12-20:s3"
   ]
 }
