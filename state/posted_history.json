@@ -428,7 +428,12 @@
     "e48d2466cbb3acd0",
     "82d17bf553023892",
     "2dea4b0d5a616b52",
-    "c57955803c4df4c9"
+    "c57955803c4df4c9",
+    "c583a996b7ef5ba7",
+    "3f888f84e541fbb0",
+    "b909f5740ed13157",
+    "895635268567d4b2",
+    "0d399a30b3efef68"
   ],
   "posts": [
     {
@@ -7723,6 +7728,91 @@
           "id": "1137495692426516"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-20T16:01:57.394315+00:00",
+      "slot": 4,
+      "archetype_id": 43,
+      "archetype_name": "Heartless Doesn't Mean Weak",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "c583a996b7ef5ba7",
+      "headline": "They mistake your boundaries for coldness because they preferred you broken.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "2345592589618686"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T16:02:31.714461+00:00",
+      "slot": 4,
+      "archetype_id": 30,
+      "archetype_name": "From Rock Bottom to Untouchable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "3f888f84e541fbb0",
+      "headline": "They thought they buried you, but you were just a seed.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1512007960854438"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T16:03:07.138264+00:00",
+      "slot": 4,
+      "archetype_id": 43,
+      "archetype_name": "Heartless Doesn't Mean Weak",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b909f5740ed13157",
+      "headline": "They call you heartless when you stop letting them bleed you dry.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1482042623484609"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T16:03:42.991514+00:00",
+      "slot": 4,
+      "archetype_id": 27,
+      "archetype_name": "Never Explain Yourself to Small Minds",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "895635268567d4b2",
+      "headline": "Everyone walks on a different clock — trust yourself to trust actions over promises and keep buildin",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1862503181741836"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T16:04:17.908480+00:00",
+      "slot": 4,
+      "archetype_id": 24,
+      "archetype_name": "If Nobody Hates You, You're Boring",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "0d399a30b3efef68",
+      "headline": "If nobody hates you, you're probably boring.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1526905576203474"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -7815,6 +7905,7 @@
     "2026-12-19:s4",
     "2026-12-20:s1",
     "2026-12-20:s2",
-    "2026-12-20:s3"
+    "2026-12-20:s3",
+    "2026-12-20:s4"
   ]
 }
