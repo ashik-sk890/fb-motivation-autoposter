@@ -433,7 +433,12 @@
     "3f888f84e541fbb0",
     "b909f5740ed13157",
     "895635268567d4b2",
-    "0d399a30b3efef68"
+    "0d399a30b3efef68",
+    "9f7153ec59ce760b",
+    "b9b91df318d398c7",
+    "533d96ede6e44c17",
+    "7fa5c21870548553",
+    "90581d691606a0d7"
   ],
   "posts": [
     {
@@ -7813,6 +7818,91 @@
           "id": "1526905576203474"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-21T04:32:13.618178+00:00",
+      "slot": 1,
+      "archetype_id": 49,
+      "archetype_name": "Be the Storm They Never Saw Coming",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "9f7153ec59ce760b",
+      "headline": "Build in silence until your success makes all the noise.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1768026474666341"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T04:32:49.477269+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b9b91df318d398c7",
+      "headline": "Stop folding yourself to fit into rooms you outgrew.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1493133166285261"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T04:33:25.087234+00:00",
+      "slot": 1,
+      "archetype_id": 5,
+      "archetype_name": "Eagle Vision — Fly Solo",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "533d96ede6e44c17",
+      "headline": "The right ones never force you to earn room or stay kind with clear eyes without losing your warmth.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1100620993025410"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T04:33:59.972750+00:00",
+      "slot": 1,
+      "archetype_id": 49,
+      "archetype_name": "Be the Storm They Never Saw Coming",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "7fa5c21870548553",
+      "headline": "Build your strength in silence, then arrive like thunder.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1713100260603502"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T04:34:35.007831+00:00",
+      "slot": 1,
+      "archetype_id": 49,
+      "archetype_name": "Be the Storm They Never Saw Coming",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "90581d691606a0d7",
+      "headline": "Most people quit just moments before they discover how to let go of dead weight without losing your ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2104122377215660"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -7906,6 +7996,7 @@
     "2026-12-20:s1",
     "2026-12-20:s2",
     "2026-12-20:s3",
-    "2026-12-20:s4"
+    "2026-12-20:s4",
+    "2026-12-21:s1"
   ]
 }
