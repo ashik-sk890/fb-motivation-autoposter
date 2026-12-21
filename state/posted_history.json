@@ -438,7 +438,12 @@
     "b9b91df318d398c7",
     "533d96ede6e44c17",
     "7fa5c21870548553",
-    "90581d691606a0d7"
+    "90581d691606a0d7",
+    "f2afb5b19c88d825",
+    "0b4e47a888fcd0f3",
+    "9d2b69ed9ca25daf",
+    "ee6ac1db63234e3e",
+    "aa35b689008fedfd"
   ],
   "posts": [
     {
@@ -7903,6 +7908,91 @@
           "id": "2104122377215660"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-21T08:33:17.348143+00:00",
+      "slot": 2,
+      "archetype_id": 38,
+      "archetype_name": "5 Signs You Are Leveling Up",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "f2afb5b19c88d825",
+      "headline": "You stop explaining yourself to people who are committed to misunderstanding you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1953013919412599"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T08:33:54.449194+00:00",
+      "slot": 2,
+      "archetype_id": 28,
+      "archetype_name": "7 Daily Habits of the 1% Club",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "0b4e47a888fcd0f3",
+      "headline": "They build systems while others chase motivation.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2601524327018766"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T08:34:28.981565+00:00",
+      "slot": 2,
+      "archetype_id": 28,
+      "archetype_name": "7 Daily Habits of the 1% Club",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "9d2b69ed9ca25daf",
+      "headline": "Protect your mornings like your life depends on it.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2352276832222453"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T08:35:03.578397+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "ee6ac1db63234e3e",
+      "headline": "Do not let outside noise disturb your inner peace.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2487765988632473"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T08:35:37.890782+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "combinatorial_carousel",
+      "content_hash": "aa35b689008fedfd",
+      "headline": "Everyone walks on a different clock — trust yourself to walk forward quietly while waiting for your ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "3369076446635717"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -7997,6 +8087,7 @@
     "2026-12-20:s2",
     "2026-12-20:s3",
     "2026-12-20:s4",
-    "2026-12-21:s1"
+    "2026-12-21:s1",
+    "2026-12-21:s2"
   ]
 }
