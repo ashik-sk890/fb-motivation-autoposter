@@ -443,7 +443,12 @@
     "0b4e47a888fcd0f3",
     "9d2b69ed9ca25daf",
     "ee6ac1db63234e3e",
-    "aa35b689008fedfd"
+    "aa35b689008fedfd",
+    "30df7cabfbed3b4f",
+    "0141f8f49c0e0867",
+    "5f49836fa38fe864",
+    "102d0b64074acc83",
+    "f22f8693f06392e9"
   ],
   "posts": [
     {
@@ -7993,6 +7998,91 @@
           "id": "3369076446635717"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-21T12:47:55.801389+00:00",
+      "slot": 3,
+      "archetype_id": 13,
+      "archetype_name": "Unbreakable Discipline at 3 AM",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "30df7cabfbed3b4f",
+      "headline": "The hardest battles are fought when everyone else is asleep.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "2032736780728182"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T12:48:31.803568+00:00",
+      "slot": 3,
+      "archetype_id": 7,
+      "archetype_name": "Silent Grind — Let Results Scream",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "0141f8f49c0e0867",
+      "headline": "Your past was only a hard lesson teaching you to stop begging for attention and keep building silent",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1617721060111900"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T12:49:07.298182+00:00",
+      "slot": 3,
+      "archetype_id": 31,
+      "archetype_name": "Be So Private Nobody Can Target You",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "5f49836fa38fe864",
+      "headline": "Be so quiet about your plans that even shadows cannot find them.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1180118427731785"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T12:49:42.021932+00:00",
+      "slot": 3,
+      "archetype_id": 20,
+      "archetype_name": "Watch How Quiet People Move",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "102d0b64074acc83",
+      "headline": "The quietest people often carry the loudest storms.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1510619967699028"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T12:50:16.870637+00:00",
+      "slot": 3,
+      "archetype_id": 7,
+      "archetype_name": "Silent Grind — Let Results Scream",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f22f8693f06392e9",
+      "headline": "Let your results do all the talking.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2402098717256789"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -8088,6 +8178,7 @@
     "2026-12-20:s3",
     "2026-12-20:s4",
     "2026-12-21:s1",
-    "2026-12-21:s2"
+    "2026-12-21:s2",
+    "2026-12-21:s3"
   ]
 }
