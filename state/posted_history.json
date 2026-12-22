@@ -458,7 +458,12 @@
     "4f381e9dc79155fc",
     "67860b9fa30b0c4a",
     "9c9019940243b56b",
-    "a2c19a106d2f9225"
+    "a2c19a106d2f9225",
+    "840342cbbf194e67",
+    "3462d356ac0aa20b",
+    "e0f86c1391346738",
+    "bc3a0be7ee316b2b",
+    "e27b29d9f55ffba4"
   ],
   "posts": [
     {
@@ -8263,6 +8268,91 @@
           "id": "1754978172959042"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-22T08:34:28.815538+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "combinatorial_carousel",
+      "content_hash": "840342cbbf194e67",
+      "headline": "Stop shrinking your honest heart around people afraid to stop begging for attention and keep buildin",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1701795094866709"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T08:35:03.894986+00:00",
+      "slot": 2,
+      "archetype_id": 39,
+      "archetype_name": "Detach From Outcomes, Attach to Effort",
+      "post_type": "carousel",
+      "source": "combinatorial_carousel",
+      "content_hash": "3462d356ac0aa20b",
+      "headline": "Heavy chapters feel lighter the moment you choose to let go of dead weight while waiting for your se",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2286516382269992"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T08:35:37.869766+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "e0f86c1391346738",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1605973221339851"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T08:36:12.549030+00:00",
+      "slot": 2,
+      "archetype_id": 39,
+      "archetype_name": "Detach From Outcomes, Attach to Effort",
+      "post_type": "carousel",
+      "source": "combinatorial_carousel",
+      "content_hash": "bc3a0be7ee316b2b",
+      "headline": "Heavy chapters feel lighter the moment you choose to walk forward quietly until results speak clearl",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1735780291622608"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T08:36:46.820115+00:00",
+      "slot": 2,
+      "archetype_id": 15,
+      "archetype_name": "5 Brutal Laws of Respect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "e27b29d9f55ffba4",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1805266190559643"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -8361,6 +8451,7 @@
     "2026-12-21:s2",
     "2026-12-21:s3",
     "2026-12-21:s4",
-    "2026-12-22:s1"
+    "2026-12-22:s1",
+    "2026-12-22:s2"
   ]
 }
