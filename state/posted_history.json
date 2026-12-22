@@ -463,7 +463,12 @@
     "3462d356ac0aa20b",
     "e0f86c1391346738",
     "bc3a0be7ee316b2b",
-    "e27b29d9f55ffba4"
+    "e27b29d9f55ffba4",
+    "00040a62c2a3f83c",
+    "600255c76c2cd1ce",
+    "5d45b5d3b4b80022",
+    "6a93cf6f74439944",
+    "0b4876909bf15cbe"
   ],
   "posts": [
     {
@@ -8353,6 +8358,91 @@
           "id": "1805266190559643"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-22T12:32:32.895718+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "00040a62c2a3f83c",
+      "headline": "Let your silence be the loudest reply.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "3486826984861046"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T12:33:07.314206+00:00",
+      "slot": 3,
+      "archetype_id": 42,
+      "archetype_name": "Trust Is Expensive — Spend It Wisely",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "600255c76c2cd1ce",
+      "headline": "Most people quit just moments before they discover how to keep rowing through the fog while waiting ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "3120537754953730"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T12:33:41.689448+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "5d45b5d3b4b80022",
+      "headline": "Heavy chapters feel lighter the moment you choose to trust actions over promises until results speak",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1717905149884215"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T12:34:16.100241+00:00",
+      "slot": 3,
+      "archetype_id": 34,
+      "archetype_name": "Your Circle Reflects Your Future",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "6a93cf6f74439944",
+      "headline": "Real peace arrives the exact morning you decide to let go of dead weight and appreciate your journey",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1148946074706706"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T12:34:51.173330+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "0b4876909bf15cbe",
+      "headline": "No hate, no revenge. Just silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1529126979061870"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -8452,6 +8542,7 @@
     "2026-12-21:s3",
     "2026-12-21:s4",
     "2026-12-22:s1",
-    "2026-12-22:s2"
+    "2026-12-22:s2",
+    "2026-12-22:s3"
   ]
 }
