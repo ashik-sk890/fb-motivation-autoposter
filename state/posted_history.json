@@ -483,7 +483,12 @@
     "bed68eb4971064df",
     "fd2776a38de70669",
     "c1fefcd21f9566be",
-    "ae2f5fb309c8b2a3"
+    "ae2f5fb309c8b2a3",
+    "8c171f74426c2064",
+    "f73c68a98869ef18",
+    "b3ff8a147925597c",
+    "5ac30cccefc88d1f",
+    "a36c970a5b4a4b6c"
   ],
   "posts": [
     {
@@ -8713,6 +8718,91 @@
           "id": "1505970655019112"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-23T12:32:19.685593+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "8c171f74426c2064",
+      "headline": "Comfort is a warm grave for quiet dreams.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1537171874993993"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T12:32:55.630923+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "f73c68a98869ef18",
+      "headline": "Sometimes the bravest thing is learning how to protect your own peace without losing your warmth.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1847289243173493"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T12:33:29.804616+00:00",
+      "slot": 3,
+      "archetype_id": 36,
+      "archetype_name": "Respect Is Earned in Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b3ff8a147925597c",
+      "headline": "Real power is built quietly.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1723099642853969"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T12:34:04.628971+00:00",
+      "slot": 3,
+      "archetype_id": 31,
+      "archetype_name": "Be So Private Nobody Can Target You",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "5ac30cccefc88d1f",
+      "headline": "Be so quiet about your life that nobody knows what to attack.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2248903415832998"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T12:34:39.727964+00:00",
+      "slot": 3,
+      "archetype_id": 29,
+      "archetype_name": "Cut Off Energy Vampires",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "a36c970a5b4a4b6c",
+      "headline": "Protect your energy from those who only take.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1175423751936515"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -8816,6 +8906,7 @@
     "2026-12-22:s3",
     "2026-12-22:s4",
     "2026-12-23:s1",
-    "2026-12-23:s2"
+    "2026-12-23:s2",
+    "2026-12-23:s3"
   ]
 }
