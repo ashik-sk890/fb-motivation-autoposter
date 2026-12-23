@@ -473,7 +473,12 @@
     "fc3936fda7d69a71",
     "ea88cee6e2a7db1c",
     "bc30e4cae262021a",
-    "4dbdd2e6bbcd8094"
+    "4dbdd2e6bbcd8094",
+    "9bba173a562d4f53",
+    "a576bac688888d57",
+    "372a5cb22cef860e",
+    "77e6d5b921753d7f",
+    "5e52df4ad4d51876"
   ],
   "posts": [
     {
@@ -8533,6 +8538,91 @@
           "id": "1194552766559934"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-23T04:32:51.116808+00:00",
+      "slot": 1,
+      "archetype_id": 17,
+      "archetype_name": "Don't Compete, Dominate",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "9bba173a562d4f53",
+      "headline": "Lions don't look back when dogs bark.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "965236673224655"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T04:33:26.041309+00:00",
+      "slot": 1,
+      "archetype_id": 18,
+      "archetype_name": "Protect Your Peace at All Costs",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "a576bac688888d57",
+      "headline": "Protect your peace at all costs.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1037500472740164"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T04:33:59.866654+00:00",
+      "slot": 1,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "372a5cb22cef860e",
+      "headline": "Sometimes the bravest thing is learning how to trust actions over promises when nobody claps yet.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1219829350624410"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T04:34:35.335357+00:00",
+      "slot": 1,
+      "archetype_id": 17,
+      "archetype_name": "Don't Compete, Dominate",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "77e6d5b921753d7f",
+      "headline": "Don't compete when you were built to dominate.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "30068373932768749"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T04:35:10.622356+00:00",
+      "slot": 1,
+      "archetype_id": 8,
+      "archetype_name": "Sunk Cost Trap — Walk Away",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "5e52df4ad4d51876",
+      "headline": "Sometimes walking away is winning.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1050164794142764"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -8634,6 +8724,7 @@
     "2026-12-22:s1",
     "2026-12-22:s2",
     "2026-12-22:s3",
-    "2026-12-22:s4"
+    "2026-12-22:s4",
+    "2026-12-23:s1"
   ]
 }
