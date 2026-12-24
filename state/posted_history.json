@@ -508,7 +508,12 @@
     "b3b0c0e0304e5df0",
     "b985afd4cb920214",
     "f5f2e4b539128bac",
-    "30b124700202e9d8"
+    "30b124700202e9d8",
+    "63f5488d46c27778",
+    "082e62f74b8c71f5",
+    "3d430139ebe06bf1",
+    "755786450517fa79",
+    "71fb8722ae339e30"
   ],
   "posts": [
     {
@@ -9163,6 +9168,91 @@
           "id": "1193051353747515"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-24T16:01:46.410894+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "63f5488d46c27778",
+      "headline": "Starting over is just growing wiser.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1191189180503042"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T16:02:20.918828+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "082e62f74b8c71f5",
+      "headline": "Starting over is just rewriting your story.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1169170292651666"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T16:02:56.310450+00:00",
+      "slot": 4,
+      "archetype_id": 1,
+      "archetype_name": "Apex Patience & Revenge Warning",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "3d430139ebe06bf1",
+      "headline": "I stayed silent so long because my revenge is taking notes.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1738540104282751"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T16:03:30.649659+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "755786450517fa79",
+      "headline": "You are starting over with experience, not from zero.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1168448712733486"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T16:04:07.034600+00:00",
+      "slot": 4,
+      "archetype_id": 24,
+      "archetype_name": "If Nobody Hates You, You're Boring",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "71fb8722ae339e30",
+      "headline": "Your past was only a hard lesson teaching you to keep rowing through the fog when nobody claps yet.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2271528810464271"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -9271,6 +9361,7 @@
     "2026-12-23:s4",
     "2026-12-24:s1",
     "2026-12-24:s2",
-    "2026-12-24:s3"
+    "2026-12-24:s3",
+    "2026-12-24:s4"
   ]
 }
