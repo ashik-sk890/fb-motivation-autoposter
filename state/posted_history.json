@@ -493,7 +493,12 @@
     "f611ee6d5f0f1fbc",
     "de26461be442efc1",
     "b3d4457329506452",
-    "2925551b5c9a3e49"
+    "2925551b5c9a3e49",
+    "e21724c78bd6fdd5",
+    "8ad063c8f16dd46d",
+    "eaed19265ed748f0",
+    "6c321878711ade22",
+    "4a05469bf3e2e077"
   ],
   "posts": [
     {
@@ -8893,6 +8898,91 @@
           "id": "1071506705975573"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-24T04:33:31.105937+00:00",
+      "slot": 1,
+      "archetype_id": 49,
+      "archetype_name": "Be the Storm They Never Saw Coming",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "e21724c78bd6fdd5",
+      "headline": "Heavy chapters feel lighter the moment you choose to protect your own peace until results speak clea",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1208422075386052"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T04:34:05.519136+00:00",
+      "slot": 1,
+      "archetype_id": 37,
+      "archetype_name": "They Doubted You — Let Them Watch",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "8ad063c8f16dd46d",
+      "headline": "Build in silence and let them watch.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1221849053847391"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T04:34:39.791863+00:00",
+      "slot": 1,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "eaed19265ed748f0",
+      "headline": "Stop shrinking your honest heart around people afraid to trust actions over promises until results s",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2320410401846208"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T04:35:14.632852+00:00",
+      "slot": 1,
+      "archetype_id": 47,
+      "archetype_name": "One Year of Pure Focus Changes Everything",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "6c321878711ade22",
+      "headline": "Sometimes the bravest thing is learning how to protect your own peace until results speak clearly.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1541075747835818"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T04:35:48.632827+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "4a05469bf3e2e077",
+      "headline": "Stop shrinking your honest heart around people afraid to walk forward quietly while waiting for your",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1544640640893948"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -8998,6 +9088,7 @@
     "2026-12-23:s1",
     "2026-12-23:s2",
     "2026-12-23:s3",
-    "2026-12-23:s4"
+    "2026-12-23:s4",
+    "2026-12-24:s1"
   ]
 }
