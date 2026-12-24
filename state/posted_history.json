@@ -503,7 +503,12 @@
     "e2e38220dadffcbe",
     "2d6edf850f1ba131",
     "ea48c99ca919d098",
-    "0042496ba266d21e"
+    "0042496ba266d21e",
+    "337c1807afa81fcd",
+    "b3b0c0e0304e5df0",
+    "b985afd4cb920214",
+    "f5f2e4b539128bac",
+    "30b124700202e9d8"
   ],
   "posts": [
     {
@@ -9073,6 +9078,91 @@
           "id": "1872350224090597"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-24T12:33:43.696201+00:00",
+      "slot": 3,
+      "archetype_id": 33,
+      "archetype_name": "Stay Dangerous, Stay Disciplined",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "337c1807afa81fcd",
+      "headline": "Heavy chapters feel lighter the moment you choose to keep rowing through the fog never trading worth",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1048506164348225"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T12:34:18.095200+00:00",
+      "slot": 3,
+      "archetype_id": 12,
+      "archetype_name": "Outgrowing Your Environment",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "b3b0c0e0304e5df0",
+      "headline": "The right ones never force you to earn room or stop begging for attention never trading worth for no",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1851176739686270"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T12:34:52.972830+00:00",
+      "slot": 3,
+      "archetype_id": 29,
+      "archetype_name": "Cut Off Energy Vampires",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b985afd4cb920214",
+      "headline": "Protect your energy from people who only visit when they are empty.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1711698490647567"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T12:35:28.033740+00:00",
+      "slot": 3,
+      "archetype_id": 20,
+      "archetype_name": "Watch How Quiet People Move",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "f5f2e4b539128bac",
+      "headline": "Stop shrinking your honest heart around people afraid to let go of dead weight while waiting for you",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1154164524108548"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T12:36:02.913227+00:00",
+      "slot": 3,
+      "archetype_id": 34,
+      "archetype_name": "Your Circle Reflects Your Future",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "30b124700202e9d8",
+      "headline": "You become the average of the five people around you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1193051353747515"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -9180,6 +9270,7 @@
     "2026-12-23:s3",
     "2026-12-23:s4",
     "2026-12-24:s1",
-    "2026-12-24:s2"
+    "2026-12-24:s2",
+    "2026-12-24:s3"
   ]
 }
