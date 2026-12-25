@@ -518,7 +518,12 @@
     "abef649f836a67df",
     "15abc06ab2e7c99f",
     "9931abe3d6f874bd",
-    "f53b1f7eb2476f02"
+    "f53b1f7eb2476f02",
+    "f38500cbf118fb67",
+    "7573d6ad9c2e1171",
+    "fac5bebb8a3fb5d9",
+    "970006a8aba5f81b",
+    "22dd3fcabf04e648"
   ],
   "posts": [
     {
@@ -9343,6 +9348,91 @@
           "id": "1708531540865143"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-25T08:33:49.773754+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "f38500cbf118fb67",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1165280382777316"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-25T08:34:23.585169+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "7573d6ad9c2e1171",
+      "headline": "When you react in anger, you hand over the steering wheel.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1183368861290372"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-25T08:34:58.177261+00:00",
+      "slot": 2,
+      "archetype_id": 39,
+      "archetype_name": "Detach From Outcomes, Attach to Effort",
+      "post_type": "carousel",
+      "source": "combinatorial_carousel",
+      "content_hash": "fac5bebb8a3fb5d9",
+      "headline": "Real peace arrives the exact morning you decide to walk forward quietly while waiting for your seaso",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1187168530336199"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-25T08:35:33.262094+00:00",
+      "slot": 2,
+      "archetype_id": 38,
+      "archetype_name": "5 Signs You Are Leveling Up",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "970006a8aba5f81b",
+      "headline": "Peace becomes more valuable than winning an argument.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1158163833516399"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-25T08:36:07.815461+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "22dd3fcabf04e648",
+      "headline": "Not every reaction requires your energy.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1195041776343469"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -9453,6 +9543,7 @@
     "2026-12-24:s2",
     "2026-12-24:s3",
     "2026-12-24:s4",
-    "2026-12-25:s1"
+    "2026-12-25:s1",
+    "2026-12-25:s2"
   ]
 }
