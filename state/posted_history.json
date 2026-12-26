@@ -548,7 +548,12 @@
     "cb148e9deefd21f8",
     "bdb83daa9cb93b6f",
     "7573f469a3a307b2",
-    "ac6cbff7dba67c9f"
+    "ac6cbff7dba67c9f",
+    "6d6256111849f967",
+    "4cd2344a4a912242",
+    "ffdcccdb65130bba",
+    "f944583ee27d8361",
+    "ca287513d8c5a6d5"
   ],
   "posts": [
     {
@@ -9883,6 +9888,91 @@
           "id": "1517247586997053"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-26T16:03:48.132010+00:00",
+      "slot": 4,
+      "archetype_id": 26,
+      "archetype_name": "King Who Fights Alone",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "6d6256111849f967",
+      "headline": "Sometimes you have to wear your crown completely alone.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1185454604077466"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T16:04:22.957226+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "4cd2344a4a912242",
+      "headline": "The right ones never force you to earn room or trust actions over promises when nobody claps yet.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1067759886347923"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T16:04:57.198560+00:00",
+      "slot": 4,
+      "archetype_id": 27,
+      "archetype_name": "Never Explain Yourself to Small Minds",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "ffdcccdb65130bba",
+      "headline": "Real peace arrives the exact morning you decide to let go of dead weight without losing your warmth.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1725422596040706"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T16:05:30.799058+00:00",
+      "slot": 4,
+      "archetype_id": 14,
+      "archetype_name": "Kindest Rude Person (Boundaries)",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "f944583ee27d8361",
+      "headline": "Your past was only a hard lesson teaching you to trust actions over promises until results speak cle",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1214444014348568"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T16:06:05.676436+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "ca287513d8c5a6d5",
+      "headline": "Quiet discipline grows strong inside anyone willing to trust actions over promises and appreciate yo",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2345997172861829"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -9999,6 +10089,7 @@
     "2026-12-25:s4",
     "2026-12-26:s1",
     "2026-12-26:s2",
-    "2026-12-26:s3"
+    "2026-12-26:s3",
+    "2026-12-26:s4"
   ]
 }
