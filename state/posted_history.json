@@ -538,7 +538,12 @@
     "a2436c293ae45764",
     "f008865214d3c89a",
     "bc7dd4b800539d4d",
-    "c102b1821773946d"
+    "c102b1821773946d",
+    "b51f106b6219b2a3",
+    "7f0d640413f7015e",
+    "b5def1068025c24e",
+    "16d7584c53abeb4d",
+    "194ddbf6b603b9cb"
   ],
   "posts": [
     {
@@ -9703,6 +9708,91 @@
           "id": "1716588296532943"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-26T08:33:57.361815+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "b51f106b6219b2a3",
+      "headline": "When anger speaks, reason quietly leaves the room.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1515922623970111"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T08:34:32.462989+00:00",
+      "slot": 2,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "7f0d640413f7015e",
+      "headline": "Not everyone deserves your loyalty.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1202193992467132"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T08:35:08.713194+00:00",
+      "slot": 2,
+      "archetype_id": 38,
+      "archetype_name": "5 Signs You Are Leveling Up",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "b5def1068025c24e",
+      "headline": "You stop explaining your side of the story.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1892306928885094"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T08:35:42.957478+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "combinatorial_carousel",
+      "content_hash": "16d7584c53abeb4d",
+      "headline": "Never mistake temporary applause for people ready to trust actions over promises and keep building s",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1725876622385756"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T08:36:17.232540+00:00",
+      "slot": 2,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "194ddbf6b603b9cb",
+      "headline": "Not everyone deserves a front row seat in your life.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1127076243691374"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -9817,6 +9907,7 @@
     "2026-12-25:s2",
     "2026-12-25:s3",
     "2026-12-25:s4",
-    "2026-12-26:s1"
+    "2026-12-26:s1",
+    "2026-12-26:s2"
   ]
 }
