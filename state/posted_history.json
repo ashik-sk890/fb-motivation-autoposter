@@ -543,7 +543,12 @@
     "7f0d640413f7015e",
     "b5def1068025c24e",
     "16d7584c53abeb4d",
-    "194ddbf6b603b9cb"
+    "194ddbf6b603b9cb",
+    "45ed7d83e734f937",
+    "cb148e9deefd21f8",
+    "bdb83daa9cb93b6f",
+    "7573f469a3a307b2",
+    "ac6cbff7dba67c9f"
   ],
   "posts": [
     {
@@ -9793,6 +9798,91 @@
           "id": "1127076243691374"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-26T12:32:16.537368+00:00",
+      "slot": 3,
+      "archetype_id": 7,
+      "archetype_name": "Silent Grind — Let Results Scream",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "45ed7d83e734f937",
+      "headline": "Let your results do the talking.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1917494019407489"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T12:32:52.602329+00:00",
+      "slot": 3,
+      "archetype_id": 13,
+      "archetype_name": "Unbreakable Discipline at 3 AM",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "cb148e9deefd21f8",
+      "headline": "While the world sleeps, you build your future.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1196109632920381"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T12:33:29.637781+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "bdb83daa9cb93b6f",
+      "headline": "The loudest reply to drama is complete silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1964995914485724"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T12:34:06.033621+00:00",
+      "slot": 3,
+      "archetype_id": 12,
+      "archetype_name": "Outgrowing Your Environment",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "7573f469a3a307b2",
+      "headline": "You can't bloom in a pot that's too small.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1931464584878962"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T12:34:42.608511+00:00",
+      "slot": 3,
+      "archetype_id": 29,
+      "archetype_name": "Cut Off Energy Vampires",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "ac6cbff7dba67c9f",
+      "headline": "Protect your peace by walking away from constant drains.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1517247586997053"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -9908,6 +9998,7 @@
     "2026-12-25:s3",
     "2026-12-25:s4",
     "2026-12-26:s1",
-    "2026-12-26:s2"
+    "2026-12-26:s2",
+    "2026-12-26:s3"
   ]
 }
