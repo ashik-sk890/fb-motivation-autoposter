@@ -563,7 +563,13 @@
     "6497983b97a10c45",
     "d7a69141b1019ab8",
     "9d947a4c986c80ca",
-    "75e6986eff116814"
+    "75e6986eff116814",
+    "4c0d27f27c62cc45",
+    "a5f115702e4e1390",
+    "af80ca6df57116b2",
+    "65d9307b4758bdab",
+    "4efc98681ae120cb",
+    "5c57efaa064a4811"
   ],
   "posts": [
     {
@@ -10153,6 +10159,108 @@
           "id": "1174109638697520"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-27T12:32:53.183536+00:00",
+      "slot": 3,
+      "archetype_id": 19,
+      "archetype_name": "Nobody Cares, Work Harder",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "4c0d27f27c62cc45",
+      "headline": "Stop shrinking your honest heart around people afraid to walk forward quietly and keep building sile",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1727331962362628"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-27T12:33:28.531040+00:00",
+      "slot": 3,
+      "archetype_id": 13,
+      "archetype_name": "Unbreakable Discipline at 3 AM",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "a5f115702e4e1390",
+      "headline": "Your past was only a hard lesson teaching you to walk forward quietly when nobody claps yet.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1695770212243634"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-27T12:34:02.306171+00:00",
+      "slot": 3,
+      "archetype_id": 31,
+      "archetype_name": "Be So Private Nobody Can Target You",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "af80ca6df57116b2",
+      "headline": "When they know nothing about you, they can ruin nothing.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1738564891015941"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-27T12:34:36.956232+00:00",
+      "slot": 3,
+      "archetype_id": 42,
+      "archetype_name": "Trust Is Expensive — Spend It Wisely",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "65d9307b4758bdab",
+      "headline": "The right ones never force you to earn room or dig deeper beneath doubt never trading worth for nois",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1194670142942991"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-27T12:35:11.156853+00:00",
+      "slot": 3,
+      "archetype_id": 7,
+      "archetype_name": "Silent Grind — Let Results Scream",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "4efc98681ae120cb",
+      "headline": "Never mistake temporary applause for people ready to stop begging for attention without losing your ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1126812167063873"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-27T12:35:45.172967+00:00",
+      "slot": 3,
+      "archetype_id": 42,
+      "archetype_name": "Trust Is Expensive — Spend It Wisely",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "5c57efaa064a4811",
+      "headline": "Trust is expensive. Spend it wisely on those who stay.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2245555763003399"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -10272,6 +10380,7 @@
     "2026-12-26:s3",
     "2026-12-26:s4",
     "2026-12-27:s1",
-    "2026-12-27:s2"
+    "2026-12-27:s2",
+    "2026-12-27:s3"
   ]
 }
