@@ -553,7 +553,12 @@
     "4cd2344a4a912242",
     "ffdcccdb65130bba",
     "f944583ee27d8361",
-    "ca287513d8c5a6d5"
+    "ca287513d8c5a6d5",
+    "3c293ea4cf23e779",
+    "aa0f3ef4b4e7c2b0",
+    "bfbdceb2cf8ad37c",
+    "f1933d73f1826c14",
+    "71469fd0b97e80d1"
   ],
   "posts": [
     {
@@ -9973,6 +9978,91 @@
           "id": "2345997172861829"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:32:19.055794+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "3c293ea4cf23e779",
+      "headline": "Never shrink yourself to make others comfortable.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1809353150149867"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:32:53.554001+00:00",
+      "slot": 1,
+      "archetype_id": 37,
+      "archetype_name": "They Doubted You — Let Them Watch",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "aa0f3ef4b4e7c2b0",
+      "headline": "Let them doubt. Just keep building.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1699033328632140"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:33:28.120044+00:00",
+      "slot": 1,
+      "archetype_id": 18,
+      "archetype_name": "Protect Your Peace at All Costs",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "bfbdceb2cf8ad37c",
+      "headline": "Quiet discipline grows strong inside anyone willing to keep rowing through the fog never trading wor",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1171954688968915"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:34:03.079353+00:00",
+      "slot": 1,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f1933d73f1826c14",
+      "headline": "Sometimes staying means losing yourself.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1714090313728957"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:34:37.178474+00:00",
+      "slot": 1,
+      "archetype_id": 17,
+      "archetype_name": "Don't Compete, Dominate",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "71469fd0b97e80d1",
+      "headline": "Stop racing them. Own the whole board.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1660258755856698"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -10090,6 +10180,7 @@
     "2026-12-26:s1",
     "2026-12-26:s2",
     "2026-12-26:s3",
-    "2026-12-26:s4"
+    "2026-12-26:s4",
+    "2026-12-27:s1"
   ]
 }
