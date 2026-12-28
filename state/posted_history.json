@@ -599,7 +599,13 @@
     "abea28f5ea64c848",
     "e65c342a3ad1d328",
     "e526affd9ab91300",
-    "7212d188fb79d7dc"
+    "7212d188fb79d7dc",
+    "5779c322f5291d9b",
+    "f4e944dac3017bb8",
+    "3ce9c050d9e89e74",
+    "fa65d256a141aa3c",
+    "b2a77987f14479c9",
+    "64255ae78d4bd974"
   ],
   "posts": [
     {
@@ -10801,6 +10807,108 @@
           "id": "1753592136810782"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-28T19:31:15.369632+00:00",
+      "slot": 4,
+      "archetype_id": 24,
+      "archetype_name": "If Nobody Hates You, You're Boring",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "5779c322f5291d9b",
+      "headline": "If nobody hates you, you're just very boring.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1174330935524729"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T19:31:50.710691+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "f4e944dac3017bb8",
+      "headline": "Your past was only a hard lesson teaching you to dig deeper beneath doubt while waiting for your sea",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1490574306582742"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T19:32:26.026705+00:00",
+      "slot": 4,
+      "archetype_id": 14,
+      "archetype_name": "Kindest Rude Person (Boundaries)",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "3ce9c050d9e89e74",
+      "headline": "Never mistake temporary applause for people ready to trust actions over promises until results speak",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1079350198511513"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T19:33:02.331468+00:00",
+      "slot": 4,
+      "archetype_id": 16,
+      "archetype_name": "Pain Builds Monsters",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "fa65d256a141aa3c",
+      "headline": "The gentle ones are just monsters who learned to keep quiet.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1800851294323879"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T19:33:38.034367+00:00",
+      "slot": 4,
+      "archetype_id": 3,
+      "archetype_name": "Lone Wolf Solitude",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "b2a77987f14479c9",
+      "headline": "Heavy chapters feel lighter the moment you choose to keep rowing through the fog until results speak",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1712309080607805"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T19:34:13.425394+00:00",
+      "slot": 4,
+      "archetype_id": 32,
+      "archetype_name": "Actions Expose Everything Words Hide",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "64255ae78d4bd974",
+      "headline": "Their words said stay, but their actions packed the bags.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "3384507638412870"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -10926,6 +11034,7 @@
     "2026-12-28:s1",
     "2026-12-28:s2",
     "2026-12-28:s3",
-    "2026-12-28:s4"
+    "2026-12-28:s4",
+    "2026-12-29:s4"
   ]
 }
