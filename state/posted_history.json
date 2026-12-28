@@ -593,7 +593,13 @@
     "8bbce4f3ab688e59",
     "361a695b46e9ea38",
     "75651249243bd05d",
-    "95c743eaba743d41"
+    "95c743eaba743d41",
+    "c799ee76d8b443e1",
+    "5ae03417fdc91526",
+    "abea28f5ea64c848",
+    "e65c342a3ad1d328",
+    "e526affd9ab91300",
+    "7212d188fb79d7dc"
   ],
   "posts": [
     {
@@ -10693,6 +10699,108 @@
           "id": "1594930197030844"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-28T16:16:25.388788+00:00",
+      "slot": 4,
+      "archetype_id": 30,
+      "archetype_name": "From Rock Bottom to Untouchable",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "c799ee76d8b443e1",
+      "headline": "Sometimes the bravest thing is learning how to stay kind with clear eyes and appreciate your journey",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1739127997789520"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T16:17:00.054182+00:00",
+      "slot": 4,
+      "archetype_id": 24,
+      "archetype_name": "If Nobody Hates You, You're Boring",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "5ae03417fdc91526",
+      "headline": "If everybody loves you, you are standing for nothing.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1203292172160625"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T16:17:35.701499+00:00",
+      "slot": 4,
+      "archetype_id": 27,
+      "archetype_name": "Never Explain Yourself to Small Minds",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "abea28f5ea64c848",
+      "headline": "Your past was only a hard lesson teaching you to walk forward quietly never trading worth for noise.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1810250674152003"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T16:18:10.862882+00:00",
+      "slot": 4,
+      "archetype_id": 14,
+      "archetype_name": "Kindest Rude Person (Boundaries)",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "e65c342a3ad1d328",
+      "headline": "Your past was only a hard lesson teaching you to walk forward quietly until results speak clearly.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1910994346582823"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T16:18:46.062480+00:00",
+      "slot": 4,
+      "archetype_id": 3,
+      "archetype_name": "Lone Wolf Solitude",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "e526affd9ab91300",
+      "headline": "Sometimes walking alone is the loudest victory.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "29587497564239177"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T16:19:21.679118+00:00",
+      "slot": 4,
+      "archetype_id": 4,
+      "archetype_name": "Anti-Hero Noir Realism",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "7212d188fb79d7dc",
+      "headline": "The right ones never force you to earn room or keep rowing through the fog when nobody claps yet.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1753592136810782"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -10817,6 +10925,7 @@
     "2026-12-27:s4",
     "2026-12-28:s1",
     "2026-12-28:s2",
-    "2026-12-28:s3"
+    "2026-12-28:s3",
+    "2026-12-28:s4"
   ]
 }
