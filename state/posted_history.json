@@ -581,7 +581,13 @@
     "eeac30e2786d5aba",
     "3b03c52a84c7135f",
     "61ffc9acbac413a9",
-    "f734b282c8e7f5ec"
+    "f734b282c8e7f5ec",
+    "68d68c0d69ec37b8",
+    "e8732efb58fd5edc",
+    "bf102d3977b77135",
+    "0780a0d10deb0996",
+    "0087422990e3e6ac",
+    "dff2f9df2f26314d"
   ],
   "posts": [
     {
@@ -10477,6 +10483,108 @@
           "id": "30169259079332424"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-28T08:33:55.940163+00:00",
+      "slot": 2,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "68d68c0d69ec37b8",
+      "headline": "Not everyone you keep is on your side.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1536936284952142"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T08:34:30.252571+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "e8732efb58fd5edc",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1200264359150276"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T08:35:04.790544+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "bf102d3977b77135",
+      "headline": "Let the storm rage outside. Keep your own fire warm.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2265366060684319"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T08:35:38.836401+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "0780a0d10deb0996",
+      "headline": "Society loves you when useful, and forgets when not.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1192876863712697"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T08:36:13.518899+00:00",
+      "slot": 2,
+      "archetype_id": 45,
+      "archetype_name": "Rules for Dealing With Disrespect",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "0087422990e3e6ac",
+      "headline": "Silence is the loudest reply to fools.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1696375118623402"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T08:36:48.185105+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "dff2f9df2f26314d",
+      "headline": "Protect your peace by saying no.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1181654677810316"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -10599,6 +10707,7 @@
     "2026-12-27:s2",
     "2026-12-27:s3",
     "2026-12-27:s4",
-    "2026-12-28:s1"
+    "2026-12-28:s1",
+    "2026-12-28:s2"
   ]
 }
