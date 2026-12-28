@@ -587,7 +587,13 @@
     "bf102d3977b77135",
     "0780a0d10deb0996",
     "0087422990e3e6ac",
-    "dff2f9df2f26314d"
+    "dff2f9df2f26314d",
+    "7262b5991cffe4ac",
+    "143002a6fa74053f",
+    "8bbce4f3ab688e59",
+    "361a695b46e9ea38",
+    "75651249243bd05d",
+    "95c743eaba743d41"
   ],
   "posts": [
     {
@@ -10585,6 +10591,108 @@
           "id": "1181654677810316"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-28T12:33:23.351462+00:00",
+      "slot": 3,
+      "archetype_id": 33,
+      "archetype_name": "Stay Dangerous, Stay Disciplined",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "7262b5991cffe4ac",
+      "headline": "Comfort is the quiet enemy of potential.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1522778886403663"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T12:33:58.087368+00:00",
+      "slot": 3,
+      "archetype_id": 41,
+      "archetype_name": "Cold Mornings Build Warm Futures",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "143002a6fa74053f",
+      "headline": "Most people quit just moments before they discover how to keep rowing through the fog and appreciate",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "4554894921507139"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T12:34:32.537329+00:00",
+      "slot": 3,
+      "archetype_id": 29,
+      "archetype_name": "Cut Off Energy Vampires",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "8bbce4f3ab688e59",
+      "headline": "Not everyone deserves your loyalty.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1892580685498208"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T12:35:06.992919+00:00",
+      "slot": 3,
+      "archetype_id": 41,
+      "archetype_name": "Cold Mornings Build Warm Futures",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "361a695b46e9ea38",
+      "headline": "Real peace arrives the exact morning you decide to stop begging for attention without losing your wa",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1947158680040020"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T12:35:41.425259+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "75651249243bd05d",
+      "headline": "The softest bed often traps you the longest.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1537732978271972"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T12:36:15.616618+00:00",
+      "slot": 3,
+      "archetype_id": 7,
+      "archetype_name": "Silent Grind — Let Results Scream",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "95c743eaba743d41",
+      "headline": "Work in silence and let your success speak.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1594930197030844"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -10708,6 +10816,7 @@
     "2026-12-27:s3",
     "2026-12-27:s4",
     "2026-12-28:s1",
-    "2026-12-28:s2"
+    "2026-12-28:s2",
+    "2026-12-28:s3"
   ]
 }
