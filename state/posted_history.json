@@ -575,7 +575,13 @@
     "71020d40e8dc7fbc",
     "42e6e18399a7c086",
     "f7fbe887f7d053cf",
-    "320ccc5704d3c3a9"
+    "320ccc5704d3c3a9",
+    "58d7d8c7ead49be6",
+    "60c1c906c434a3e5",
+    "eeac30e2786d5aba",
+    "3b03c52a84c7135f",
+    "61ffc9acbac413a9",
+    "f734b282c8e7f5ec"
   ],
   "posts": [
     {
@@ -10369,6 +10375,108 @@
           "id": "1625316906031752"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-28T04:32:24.888729+00:00",
+      "slot": 1,
+      "archetype_id": 5,
+      "archetype_name": "Eagle Vision — Fly Solo",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "58d7d8c7ead49be6",
+      "headline": "An eagle flies alone because crows fly in flocks.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1399296282173442"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T04:33:00.021370+00:00",
+      "slot": 1,
+      "archetype_id": 18,
+      "archetype_name": "Protect Your Peace at All Costs",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "60c1c906c434a3e5",
+      "headline": "Not every argument deserves your silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "3467286050326809"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T04:33:34.503105+00:00",
+      "slot": 1,
+      "archetype_id": 8,
+      "archetype_name": "Sunk Cost Trap — Walk Away",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "eeac30e2786d5aba",
+      "headline": "Walking away is not losing when staying costs your peace.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "30244843298454607"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T04:34:09.513251+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "3b03c52a84c7135f",
+      "headline": "The right ones never force you to earn room or let go of dead weight and appreciate your journey.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2772626053174018"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T04:34:43.567576+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "61ffc9acbac413a9",
+      "headline": "Most people quit just moments before they discover how to stop begging for attention and keep buildi",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1268771365719023"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T04:35:17.873762+00:00",
+      "slot": 1,
+      "archetype_id": 37,
+      "archetype_name": "They Doubted You — Let Them Watch",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f734b282c8e7f5ec",
+      "headline": "Let them doubt you, then let them watch.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "30169259079332424"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -10490,6 +10598,7 @@
     "2026-12-27:s1",
     "2026-12-27:s2",
     "2026-12-27:s3",
-    "2026-12-27:s4"
+    "2026-12-27:s4",
+    "2026-12-28:s1"
   ]
 }
