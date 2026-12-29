@@ -617,7 +617,13 @@
     "16e5eaa31503ec25",
     "af45aacecb38f655",
     "104cd1f44a686a26",
-    "81430c15a9253497"
+    "81430c15a9253497",
+    "7ccb9098903ad925",
+    "fe48ce5c59f5eca0",
+    "655e6f0d6a08aa7e",
+    "ba8172a183464517",
+    "18ec8d5cbca13e71",
+    "4ed974611834ab86"
   ],
   "posts": [
     {
@@ -11125,6 +11131,108 @@
           "id": "4210514329247309"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-29T12:32:27.778532+00:00",
+      "slot": 3,
+      "archetype_id": 29,
+      "archetype_name": "Cut Off Energy Vampires",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "7ccb9098903ad925",
+      "headline": "Protect your energy from those who drain you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1871080551499464"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T12:33:02.167962+00:00",
+      "slot": 3,
+      "archetype_id": 36,
+      "archetype_name": "Respect Is Earned in Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "fe48ce5c59f5eca0",
+      "headline": "Real respect is earned in silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "982877571427613"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T12:33:37.367160+00:00",
+      "slot": 3,
+      "archetype_id": 34,
+      "archetype_name": "Your Circle Reflects Your Future",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "655e6f0d6a08aa7e",
+      "headline": "You cannot build a future with people stuck in yesterday.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "3024832151206856"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T12:34:11.344691+00:00",
+      "slot": 3,
+      "archetype_id": 19,
+      "archetype_name": "Nobody Cares, Work Harder",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "ba8172a183464517",
+      "headline": "Nobody cares about your excuses. Work harder in silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1497074758531607"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T12:34:45.812721+00:00",
+      "slot": 3,
+      "archetype_id": 20,
+      "archetype_name": "Watch How Quiet People Move",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "18ec8d5cbca13e71",
+      "headline": "The quiet ones build empires while everyone else is still talking.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "4528198234159814"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T12:35:19.806970+00:00",
+      "slot": 3,
+      "archetype_id": 7,
+      "archetype_name": "Silent Grind — Let Results Scream",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "4ed974611834ab86",
+      "headline": "Let your silence work and your results make the noise.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1897422048348906"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -11253,6 +11361,7 @@
     "2026-12-28:s4",
     "2026-12-29:s4",
     "2026-12-29:s1",
-    "2026-12-29:s2"
+    "2026-12-29:s2",
+    "2026-12-29:s3"
   ]
 }
