@@ -605,7 +605,13 @@
     "3ce9c050d9e89e74",
     "fa65d256a141aa3c",
     "b2a77987f14479c9",
-    "64255ae78d4bd974"
+    "64255ae78d4bd974",
+    "01ce203ce4248bba",
+    "40b0e5345cdfed15",
+    "af28304b9985cfed",
+    "d27a2690be54085b",
+    "4d187d6d56790718",
+    "b333a17410a8f249"
   ],
   "posts": [
     {
@@ -10909,6 +10915,108 @@
           "id": "3384507638412870"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-29T00:43:25.491565+00:00",
+      "slot": 1,
+      "archetype_id": 49,
+      "archetype_name": "Be the Storm They Never Saw Coming",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "01ce203ce4248bba",
+      "headline": "The right ones never force you to earn room or protect your own peace until results speak clearly.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1851507802726418"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T00:44:00.279762+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "40b0e5345cdfed15",
+      "headline": "Your past was only a hard lesson teaching you to trust actions over promises while waiting for your ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1186758971004197"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T00:44:34.445354+00:00",
+      "slot": 1,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "af28304b9985cfed",
+      "headline": "Walking away is the loudest form of self respect.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2249828876409370"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T00:45:09.774938+00:00",
+      "slot": 1,
+      "archetype_id": 37,
+      "archetype_name": "They Doubted You — Let Them Watch",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "d27a2690be54085b",
+      "headline": "Your past was only a hard lesson teaching you to let go of dead weight and keep building silently.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2188711571851207"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T00:45:44.488493+00:00",
+      "slot": 1,
+      "archetype_id": 23,
+      "archetype_name": "The Price of Becoming Great",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "4d187d6d56790718",
+      "headline": "To build an empire, you must first learn to sit in the empty room.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1383312737160754"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T00:46:18.714991+00:00",
+      "slot": 1,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b333a17410a8f249",
+      "headline": "Choosing yourself is the hardest goodbye.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1739885490882919"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -11035,6 +11143,7 @@
     "2026-12-28:s2",
     "2026-12-28:s3",
     "2026-12-28:s4",
-    "2026-12-29:s4"
+    "2026-12-29:s4",
+    "2026-12-29:s1"
   ]
 }
