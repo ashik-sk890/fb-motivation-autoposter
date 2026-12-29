@@ -623,7 +623,13 @@
     "655e6f0d6a08aa7e",
     "ba8172a183464517",
     "18ec8d5cbca13e71",
-    "4ed974611834ab86"
+    "4ed974611834ab86",
+    "20b6396f91ed5647",
+    "5ac3728274c466d3",
+    "49b9dbe2ede165bd",
+    "ddacdfc47c3cacc4",
+    "e3b862867c173da7",
+    "1e6db854ed447078"
   ],
   "posts": [
     {
@@ -11233,6 +11239,108 @@
           "id": "1897422048348906"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-29T20:32:54.208658+00:00",
+      "slot": 4,
+      "archetype_id": 24,
+      "archetype_name": "If Nobody Hates You, You're Boring",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "20b6396f91ed5647",
+      "headline": "Sometimes the bravest thing is learning how to let go of dead weight when nobody claps yet.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1133214619747977"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T20:33:29.950264+00:00",
+      "slot": 4,
+      "archetype_id": 4,
+      "archetype_name": "Anti-Hero Noir Realism",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "5ac3728274c466d3",
+      "headline": "Most people quit just moments before they discover how to keep rowing through the fog never trading ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1917301636285781"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T20:34:04.319315+00:00",
+      "slot": 4,
+      "archetype_id": 16,
+      "archetype_name": "Pain Builds Monsters",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "49b9dbe2ede165bd",
+      "headline": "Most people quit just moments before they discover how to let go of dead weight when nobody claps ye",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1721941622621603"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T20:34:38.420301+00:00",
+      "slot": 4,
+      "archetype_id": 16,
+      "archetype_name": "Pain Builds Monsters",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "ddacdfc47c3cacc4",
+      "headline": "They broke you gently, so you learned to build armor.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1505654998435006"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T20:35:13.475768+00:00",
+      "slot": 4,
+      "archetype_id": 27,
+      "archetype_name": "Never Explain Yourself to Small Minds",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "e3b862867c173da7",
+      "headline": "Never mistake temporary applause for people ready to let go of dead weight until results speak clear",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1901140964212769"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T20:35:47.861456+00:00",
+      "slot": 4,
+      "archetype_id": 3,
+      "archetype_name": "Lone Wolf Solitude",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "1e6db854ed447078",
+      "headline": "Your past was only a hard lesson teaching you to stop begging for attention when nobody claps yet.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1076736638805703"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -11362,6 +11470,7 @@
     "2026-12-29:s4",
     "2026-12-29:s1",
     "2026-12-29:s2",
-    "2026-12-29:s3"
+    "2026-12-29:s3",
+    "2026-12-30:s4"
   ]
 }
