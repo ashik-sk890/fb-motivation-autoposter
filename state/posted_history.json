@@ -647,7 +647,13 @@
     "53aaa9fdaa6ae946",
     "d9d5a2f13105dfaa",
     "c0db74d778732083",
-    "663f3f74a52d8552"
+    "663f3f74a52d8552",
+    "2ed27fbbca41598a",
+    "ef8ca33745abc884",
+    "cd30f34c6dad4e3b",
+    "323fc085afc7f1d5",
+    "0d3d360135208c5c",
+    "08f3f5299c6ba946"
   ],
   "posts": [
     {
@@ -11665,6 +11671,108 @@
           "id": "996971303277152"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-30T19:59:29.111644+00:00",
+      "slot": 4,
+      "archetype_id": 16,
+      "archetype_name": "Pain Builds Monsters",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "2ed27fbbca41598a",
+      "headline": "They broke the person you were, so you became the person they fear.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1281906661312586"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T20:00:03.894086+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "ef8ca33745abc884",
+      "headline": "Most people quit just moments before they discover how to keep rowing through the fog without losing",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1693247048876044"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T20:00:39.805893+00:00",
+      "slot": 4,
+      "archetype_id": 24,
+      "archetype_name": "If Nobody Hates You, You're Boring",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "cd30f34c6dad4e3b",
+      "headline": "Never mistake temporary applause for people ready to dig deeper beneath doubt and keep building sile",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "29598842059726449"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T20:01:14.627086+00:00",
+      "slot": 4,
+      "archetype_id": 1,
+      "archetype_name": "Apex Patience & Revenge Warning",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "323fc085afc7f1d5",
+      "headline": "Never mistake temporary applause for people ready to dig deeper beneath doubt when nobody claps yet.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1869440917610147"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T20:01:48.941176+00:00",
+      "slot": 4,
+      "archetype_id": 9,
+      "archetype_name": "No Begging, No Chasing",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "0d3d360135208c5c",
+      "headline": "Never chase what was meant to walk beside you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1175039861784264"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T20:02:23.804765+00:00",
+      "slot": 4,
+      "archetype_id": 35,
+      "archetype_name": "Don't Fear Starting Over",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "08f3f5299c6ba946",
+      "headline": "Your past was only a hard lesson teaching you to trust actions over promises and keep building silen",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2646412019175645"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -11798,6 +11906,7 @@
     "2026-12-30:s4",
     "2026-12-30:s1",
     "2026-12-30:s2",
-    "2026-12-30:s3"
+    "2026-12-30:s3",
+    "2026-12-31:s4"
   ]
 }
