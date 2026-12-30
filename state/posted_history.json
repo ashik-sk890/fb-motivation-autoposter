@@ -641,7 +641,13 @@
     "a76871f154a1cec5",
     "0a5e8d5f739b5a81",
     "c5cf027b30b72a53",
-    "4e7d01a4eab67fc6"
+    "4e7d01a4eab67fc6",
+    "b31b14361cbbaf27",
+    "cb09a77f33acfdad",
+    "53aaa9fdaa6ae946",
+    "d9d5a2f13105dfaa",
+    "c0db74d778732083",
+    "663f3f74a52d8552"
   ],
   "posts": [
     {
@@ -11557,6 +11563,108 @@
           "id": "1058215533234265"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-30T12:22:55.943691+00:00",
+      "slot": 3,
+      "archetype_id": 12,
+      "archetype_name": "Outgrowing Your Environment",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b31b14361cbbaf27",
+      "headline": "You can't bloom in a room that kept you dark.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1654565119222836"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T12:23:30.822250+00:00",
+      "slot": 3,
+      "archetype_id": 33,
+      "archetype_name": "Stay Dangerous, Stay Disciplined",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "cb09a77f33acfdad",
+      "headline": "Small daily habits build the future.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1576295961146941"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T12:24:05.133536+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "53aaa9fdaa6ae946",
+      "headline": "No hate, no revenge. Just pure peace in silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1492176032379503"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T12:24:40.611480+00:00",
+      "slot": 3,
+      "archetype_id": 7,
+      "archetype_name": "Silent Grind — Let Results Scream",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "d9d5a2f13105dfaa",
+      "headline": "The right ones never force you to earn room or stay kind with clear eyes and appreciate your journey",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "3920249904779400"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T12:25:15.284205+00:00",
+      "slot": 3,
+      "archetype_id": 31,
+      "archetype_name": "Be So Private Nobody Can Target You",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "c0db74d778732083",
+      "headline": "Be so quiet that no one knows your next move.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1908741383500506"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T12:25:50.264415+00:00",
+      "slot": 3,
+      "archetype_id": 36,
+      "archetype_name": "Respect Is Earned in Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "663f3f74a52d8552",
+      "headline": "Real respect is built in absolute silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "996971303277152"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -11689,6 +11797,7 @@
     "2026-12-29:s3",
     "2026-12-30:s4",
     "2026-12-30:s1",
-    "2026-12-30:s2"
+    "2026-12-30:s2",
+    "2026-12-30:s3"
   ]
 }
