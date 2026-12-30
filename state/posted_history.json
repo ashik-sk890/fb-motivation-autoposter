@@ -629,7 +629,13 @@
     "49b9dbe2ede165bd",
     "ddacdfc47c3cacc4",
     "e3b862867c173da7",
-    "1e6db854ed447078"
+    "1e6db854ed447078",
+    "7fe88f1baaffd318",
+    "e2385a2067daf686",
+    "02fc2caa08c1ee57",
+    "6c52692c4a5a20e9",
+    "51b077a56b442836",
+    "50feed96a66d2852"
   ],
   "posts": [
     {
@@ -11341,6 +11347,108 @@
           "id": "1076736638805703"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-30T04:32:17.708726+00:00",
+      "slot": 1,
+      "archetype_id": 49,
+      "archetype_name": "Be the Storm They Never Saw Coming",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "7fe88f1baaffd318",
+      "headline": "Build your empire in complete silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "2095207797831399"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T04:32:52.293579+00:00",
+      "slot": 1,
+      "archetype_id": 22,
+      "archetype_name": "Never Go Back to What Broke You",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "e2385a2067daf686",
+      "headline": "Never mistake temporary applause for people ready to keep rowing through the fog when nobody claps y",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1865867644683437"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T04:33:26.832607+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "02fc2caa08c1ee57",
+      "headline": "The right ones never force you to earn room or dig deeper beneath doubt while waiting for your seaso",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1351606663768137"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T04:34:00.886606+00:00",
+      "slot": 1,
+      "archetype_id": 18,
+      "archetype_name": "Protect Your Peace at All Costs",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "6c52692c4a5a20e9",
+      "headline": "Sometimes silence is the only boundary.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1178174578525877"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T04:34:35.701488+00:00",
+      "slot": 1,
+      "archetype_id": 17,
+      "archetype_name": "Don't Compete, Dominate",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "51b077a56b442836",
+      "headline": "Don't compete with shadows when you can own the sun.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1164355526435859"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T04:35:10.505193+00:00",
+      "slot": 1,
+      "archetype_id": 37,
+      "archetype_name": "They Doubted You — Let Them Watch",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "50feed96a66d2852",
+      "headline": "Build your empire in silence and let them watch.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1728845042042730"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -11471,6 +11579,7 @@
     "2026-12-29:s1",
     "2026-12-29:s2",
     "2026-12-29:s3",
-    "2026-12-30:s4"
+    "2026-12-30:s4",
+    "2026-12-30:s1"
   ]
 }
