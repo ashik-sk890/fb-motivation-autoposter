@@ -671,7 +671,13 @@
     "2806431a93651eba",
     "4e6e09f7a3a1046a",
     "ab81f5671787b0cb",
-    "bfad71caf0f5e655"
+    "bfad71caf0f5e655",
+    "b76a35dfc9e125e6",
+    "6ba3f189cc35f431",
+    "3792baf86496daf5",
+    "50170919fca90725",
+    "e9908c5d2d406834",
+    "c7c813196c08e589"
   ],
   "posts": [
     {
@@ -12097,6 +12103,108 @@
           "id": "1696454491964975"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-31T20:17:46.715129+00:00",
+      "slot": 4,
+      "archetype_id": 24,
+      "archetype_name": "If Nobody Hates You, You're Boring",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "b76a35dfc9e125e6",
+      "headline": "Sometimes the bravest thing is learning how to stop begging for attention without losing your warmth",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1729417128524730"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T20:18:20.713633+00:00",
+      "slot": 4,
+      "archetype_id": 16,
+      "archetype_name": "Pain Builds Monsters",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "6ba3f189cc35f431",
+      "headline": "The gentle ones are often just surviving storms.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1112194165161507"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T20:18:55.391434+00:00",
+      "slot": 4,
+      "archetype_id": 9,
+      "archetype_name": "No Begging, No Chasing",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "3792baf86496daf5",
+      "headline": "If they wanted to stay, they wouldn't need a reminder.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "29730355226624445"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T20:19:29.768868+00:00",
+      "slot": 4,
+      "archetype_id": 30,
+      "archetype_name": "From Rock Bottom to Untouchable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "50170919fca90725",
+      "headline": "They watched you fall, but missed you building in the dark.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1173015278669083"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T20:20:03.991217+00:00",
+      "slot": 4,
+      "archetype_id": 3,
+      "archetype_name": "Lone Wolf Solitude",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "e9908c5d2d406834",
+      "headline": "Sometimes the bravest thing is learning how to stay kind with clear eyes and keep building silently.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1750210249994675"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T20:20:39.271607+00:00",
+      "slot": 4,
+      "archetype_id": 4,
+      "archetype_name": "Anti-Hero Noir Realism",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "c7c813196c08e589",
+      "headline": "Sometimes walking away is the only victory left.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1910049993472986"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -12234,6 +12342,7 @@
     "2026-12-31:s4",
     "2026-12-31:s1",
     "2026-12-31:s2",
-    "2026-12-31:s3"
+    "2026-12-31:s3",
+    "2027-01-01:s4"
   ]
 }
