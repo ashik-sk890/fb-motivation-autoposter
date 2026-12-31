@@ -653,7 +653,13 @@
     "cd30f34c6dad4e3b",
     "323fc085afc7f1d5",
     "0d3d360135208c5c",
-    "08f3f5299c6ba946"
+    "08f3f5299c6ba946",
+    "b3413df0a626ebbb",
+    "e9c88a78c74b4097",
+    "0bb3248bcfbc2cc0",
+    "3075609f3c027d40",
+    "6c299b6b2bc11ece",
+    "cd430ad5d9757072"
   ],
   "posts": [
     {
@@ -11773,6 +11779,108 @@
           "id": "2646412019175645"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-31T04:32:26.038945+00:00",
+      "slot": 1,
+      "archetype_id": 49,
+      "archetype_name": "Be the Storm They Never Saw Coming",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b3413df0a626ebbb",
+      "headline": "Build your empire in silence, then let the thunder speak.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1649362693163249"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T04:33:01.382616+00:00",
+      "slot": 1,
+      "archetype_id": 49,
+      "archetype_name": "Be the Storm They Never Saw Coming",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "e9c88a78c74b4097",
+      "headline": "Real peace arrives the exact morning you decide to trust actions over promises never trading worth f",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1521129380200729"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T04:33:35.653444+00:00",
+      "slot": 1,
+      "archetype_id": 17,
+      "archetype_name": "Don't Compete, Dominate",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "0bb3248bcfbc2cc0",
+      "headline": "Don't compete when you can dominate.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1559264022690582"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T04:34:09.896800+00:00",
+      "slot": 1,
+      "archetype_id": 5,
+      "archetype_name": "Eagle Vision — Fly Solo",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "3075609f3c027d40",
+      "headline": "Eagles fly alone above the clouds.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1188215983845911"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T04:34:45.067925+00:00",
+      "slot": 1,
+      "archetype_id": 18,
+      "archetype_name": "Protect Your Peace at All Costs",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "6c299b6b2bc11ece",
+      "headline": "Never mistake temporary applause for people ready to stop begging for attention when nobody claps ye",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1178658098412207"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T04:35:19.389693+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "cd430ad5d9757072",
+      "headline": "Real peace arrives the exact morning you decide to trust actions over promises until results speak c",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1726659002446949"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -11907,6 +12015,7 @@
     "2026-12-30:s1",
     "2026-12-30:s2",
     "2026-12-30:s3",
-    "2026-12-31:s4"
+    "2026-12-31:s4",
+    "2026-12-31:s1"
   ]
 }
