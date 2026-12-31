@@ -665,7 +665,13 @@
     "63b52751fd1b4e84",
     "703d071ed549dd0d",
     "4c3174e0555a601f",
-    "ca39452a26edd3c1"
+    "ca39452a26edd3c1",
+    "5f7cbdaae56f67b6",
+    "827e8fcc31a6b536",
+    "2806431a93651eba",
+    "4e6e09f7a3a1046a",
+    "ab81f5671787b0cb",
+    "bfad71caf0f5e655"
   ],
   "posts": [
     {
@@ -11989,6 +11995,108 @@
           "id": "1872841424345831"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-31T12:33:00.609466+00:00",
+      "slot": 3,
+      "archetype_id": 7,
+      "archetype_name": "Silent Grind — Let Results Scream",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "5f7cbdaae56f67b6",
+      "headline": "Let your results scream.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1748633206837359"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T12:33:35.965073+00:00",
+      "slot": 3,
+      "archetype_id": 36,
+      "archetype_name": "Respect Is Earned in Silence",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "827e8fcc31a6b536",
+      "headline": "Sometimes the bravest thing is learning how to protect your own peace while waiting for your season.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "2085802108748458"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T12:34:09.984781+00:00",
+      "slot": 3,
+      "archetype_id": 41,
+      "archetype_name": "Cold Mornings Build Warm Futures",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "2806431a93651eba",
+      "headline": "The coldest mornings build the warmest futures.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1751635406588263"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T12:34:44.423705+00:00",
+      "slot": 3,
+      "archetype_id": 13,
+      "archetype_name": "Unbreakable Discipline at 3 AM",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "4e6e09f7a3a1046a",
+      "headline": "While the world sleeps, the real work begins.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2778866152570813"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T12:35:20.636694+00:00",
+      "slot": 3,
+      "archetype_id": 29,
+      "archetype_name": "Cut Off Energy Vampires",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "ab81f5671787b0cb",
+      "headline": "Protect your energy from those who only drain it.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1205518261860805"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T12:35:54.952631+00:00",
+      "slot": 3,
+      "archetype_id": 42,
+      "archetype_name": "Trust Is Expensive — Spend It Wisely",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "bfad71caf0f5e655",
+      "headline": "Give your trust only to those who prove their loyalty.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1696454491964975"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -12125,6 +12233,7 @@
     "2026-12-30:s3",
     "2026-12-31:s4",
     "2026-12-31:s1",
-    "2026-12-31:s2"
+    "2026-12-31:s2",
+    "2026-12-31:s3"
   ]
 }
