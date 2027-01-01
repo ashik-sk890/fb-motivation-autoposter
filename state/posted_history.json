@@ -677,7 +677,13 @@
     "3792baf86496daf5",
     "50170919fca90725",
     "e9908c5d2d406834",
-    "c7c813196c08e589"
+    "c7c813196c08e589",
+    "b4e79cfb4916df39",
+    "02a129aba86b7d1d",
+    "f6ca3394a50cd62f",
+    "bb5fcb83f4f4349d",
+    "1dd07ec74a268674",
+    "fcf0badf0e9a902a"
   ],
   "posts": [
     {
@@ -12205,6 +12211,108 @@
           "id": "1910049993472986"
         }
       }
+    },
+    {
+      "timestamp_utc": "2027-01-01T04:37:34.944562+00:00",
+      "slot": 1,
+      "archetype_id": 5,
+      "archetype_name": "Eagle Vision — Fly Solo",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b4e79cfb4916df39",
+      "headline": "An eagle flies alone because the peak only fits one.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1775012160622341"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T04:38:10.325468+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "02a129aba86b7d1d",
+      "headline": "Stop folding yourself to fit into rooms built too small.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1819747336262888"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T04:38:44.821228+00:00",
+      "slot": 1,
+      "archetype_id": 23,
+      "archetype_name": "The Price of Becoming Great",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f6ca3394a50cd62f",
+      "headline": "To build an empire, you must first learn to sit alone.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1429227012570724"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T04:39:19.792987+00:00",
+      "slot": 1,
+      "archetype_id": 5,
+      "archetype_name": "Eagle Vision — Fly Solo",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "bb5fcb83f4f4349d",
+      "headline": "An eagle flies alone because the sky has no room for crowds.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1226407529714525"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T04:39:54.090199+00:00",
+      "slot": 1,
+      "archetype_id": 50,
+      "archetype_name": "Lessons on Love, Loyalty & Choosing Yourself",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "1dd07ec74a268674",
+      "headline": "Choosing yourself always feels like betrayal to people who used you.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "2299309667466681"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T04:40:28.946529+00:00",
+      "slot": 1,
+      "archetype_id": 37,
+      "archetype_name": "They Doubted You — Let Them Watch",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "fcf0badf0e9a902a",
+      "headline": "Let them doubt you, then watch you win.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1881920343129084"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -12343,6 +12451,7 @@
     "2026-12-31:s1",
     "2026-12-31:s2",
     "2026-12-31:s3",
-    "2027-01-01:s4"
+    "2027-01-01:s4",
+    "2027-01-01:s1"
   ]
 }
