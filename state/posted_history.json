@@ -683,7 +683,13 @@
     "f6ca3394a50cd62f",
     "bb5fcb83f4f4349d",
     "1dd07ec74a268674",
-    "fcf0badf0e9a902a"
+    "fcf0badf0e9a902a",
+    "3b4e656584838b06",
+    "2675811e18d95965",
+    "4c4c16a929c4d725",
+    "7b034cab4bb41a0c",
+    "ecd21c10b45e4c84",
+    "f208da6e9eed2bb5"
   ],
   "posts": [
     {
@@ -12313,6 +12319,108 @@
           "id": "1881920343129084"
         }
       }
+    },
+    {
+      "timestamp_utc": "2027-01-01T08:34:35.904651+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "3b4e656584838b06",
+      "headline": "When you react in anger, you hand them the steering wheel.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1182650001149161"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T08:35:10.463307+00:00",
+      "slot": 2,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "carousel",
+      "source": "combinatorial_carousel",
+      "content_hash": "2675811e18d95965",
+      "headline": "Quiet discipline grows strong inside anyone willing to protect your own peace without losing your wa",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "2462219457922332"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T08:35:45.014769+00:00",
+      "slot": 2,
+      "archetype_id": 39,
+      "archetype_name": "Detach From Outcomes, Attach to Effort",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "4c4c16a929c4d725",
+      "headline": "Plant the seed today. Leave the weather to the sky.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1729878858620256"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T08:36:19.197960+00:00",
+      "slot": 2,
+      "archetype_id": 15,
+      "archetype_name": "5 Brutal Laws of Respect",
+      "post_type": "carousel",
+      "source": "combinatorial_carousel",
+      "content_hash": "7b034cab4bb41a0c",
+      "headline": "Sometimes the bravest thing is learning how to keep rowing through the fog and appreciate your journ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1216577974386299"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T08:36:53.605424+00:00",
+      "slot": 2,
+      "archetype_id": 38,
+      "archetype_name": "5 Signs You Are Leveling Up",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "ecd21c10b45e4c84",
+      "headline": "Peace becomes more important than winning arguments.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1579689283997744"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T08:37:27.618149+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "f208da6e9eed2bb5",
+      "headline": "Anger is a brief madness that destroys your own fortress.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "2739670293153021"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -12452,6 +12560,7 @@
     "2026-12-31:s2",
     "2026-12-31:s3",
     "2027-01-01:s4",
-    "2027-01-01:s1"
+    "2027-01-01:s1",
+    "2027-01-01:s2"
   ]
 }
