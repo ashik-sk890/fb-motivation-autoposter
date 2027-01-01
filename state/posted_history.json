@@ -689,7 +689,13 @@
     "4c4c16a929c4d725",
     "7b034cab4bb41a0c",
     "ecd21c10b45e4c84",
-    "f208da6e9eed2bb5"
+    "f208da6e9eed2bb5",
+    "195b35d665fd2d0d",
+    "f1067ea5de6d9625",
+    "4588f496f2f7bae2",
+    "e10842234e870dfd",
+    "8f608c114c19df04",
+    "981ed586db4558e1"
   ],
   "posts": [
     {
@@ -12421,6 +12427,108 @@
           "id": "2739670293153021"
         }
       }
+    },
+    {
+      "timestamp_utc": "2027-01-01T12:32:43.436135+00:00",
+      "slot": 3,
+      "archetype_id": 7,
+      "archetype_name": "Silent Grind — Let Results Scream",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "195b35d665fd2d0d",
+      "headline": "The right ones never force you to earn room or stop begging for attention without losing your warmth",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "2285913198634512"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T12:33:19.119421+00:00",
+      "slot": 3,
+      "archetype_id": 12,
+      "archetype_name": "Outgrowing Your Environment",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "f1067ea5de6d9625",
+      "headline": "You can't bloom in the room that built your cage.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "4671816049737646"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T12:33:53.745576+00:00",
+      "slot": 3,
+      "archetype_id": 42,
+      "archetype_name": "Trust Is Expensive — Spend It Wisely",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "4588f496f2f7bae2",
+      "headline": "The right ones never force you to earn room or stop begging for attention until results speak clearl",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1181464991263964"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T12:34:28.005134+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "e10842234e870dfd",
+      "headline": "Sometimes the bravest thing is learning how to trust actions over promises until results speak clear",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "4110144075790550"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T12:35:02.701922+00:00",
+      "slot": 3,
+      "archetype_id": 42,
+      "archetype_name": "Trust Is Expensive — Spend It Wisely",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "8f608c114c19df04",
+      "headline": "Stop shrinking your honest heart around people afraid to stay kind with clear eyes never trading wor",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1517935883788310"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T12:35:36.266233+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "981ed586db4558e1",
+      "headline": "No hate, no revenge, just peace in silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1451063367106115"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -12561,6 +12669,7 @@
     "2026-12-31:s3",
     "2027-01-01:s4",
     "2027-01-01:s1",
-    "2027-01-01:s2"
+    "2027-01-01:s2",
+    "2027-01-01:s3"
   ]
 }
