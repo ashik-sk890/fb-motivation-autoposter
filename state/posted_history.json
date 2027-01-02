@@ -713,7 +713,13 @@
     "63d9fa2355b5e85e",
     "0a93243ab2ab54b5",
     "2c8686edfdb75be0",
-    "a087fad9f120235c"
+    "a087fad9f120235c",
+    "c1fb576625f6d3ae",
+    "539d99273c3000e4",
+    "676ebcee29a05692",
+    "65886ab74a9176af",
+    "c0272d9bd6653631",
+    "792f30bbc6660fd7"
   ],
   "posts": [
     {
@@ -12853,6 +12859,108 @@
           "id": "1728404612264659"
         }
       }
+    },
+    {
+      "timestamp_utc": "2027-01-02T11:49:49.409917+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "c1fb576625f6d3ae",
+      "headline": "Let your silence be your answer.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1870311850781840"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T11:50:23.239669+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "539d99273c3000e4",
+      "headline": "No hate, no revenge, just pure silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "3173458342858363"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T11:50:57.339722+00:00",
+      "slot": 3,
+      "archetype_id": 48,
+      "archetype_name": "No Hate, No Revenge — Just Silence",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "676ebcee29a05692",
+      "headline": "No hate, no revenge, just silence.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1878087206567642"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T11:51:31.827687+00:00",
+      "slot": 3,
+      "archetype_id": 34,
+      "archetype_name": "Your Circle Reflects Your Future",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "65886ab74a9176af",
+      "headline": "You become the average of the five people you spend time with.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2511850439342438"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T11:52:05.626001+00:00",
+      "slot": 3,
+      "archetype_id": 46,
+      "archetype_name": "Comfort Is the Silent Killer of Dreams",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "c0272d9bd6653631",
+      "headline": "A cozy chair slowly turns into a cage.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1603159735164631"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T11:52:39.545463+00:00",
+      "slot": 3,
+      "archetype_id": 11,
+      "archetype_name": "Fake Friends vs Real Loyalty",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "792f30bbc6660fd7",
+      "headline": "Fake friends clap loudest in the crowd, real ones sit beside you in the empty room.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1814550606271357"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -12997,6 +13105,7 @@
     "2027-01-01:s3",
     "2027-01-02:s4",
     "2027-01-02:s1",
-    "2027-01-02:s2"
+    "2027-01-02:s2",
+    "2027-01-02:s3"
   ]
 }
