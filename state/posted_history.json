@@ -707,7 +707,13 @@
     "c3dae0812572c96c",
     "1d504011b1102210",
     "fbfda8275a223c2c",
-    "b35c93828062299e"
+    "b35c93828062299e",
+    "21d370012758708b",
+    "437ce4600a9b33e0",
+    "63d9fa2355b5e85e",
+    "0a93243ab2ab54b5",
+    "2c8686edfdb75be0",
+    "a087fad9f120235c"
   ],
   "posts": [
     {
@@ -12745,6 +12751,108 @@
           "id": "1474699704746594"
         }
       }
+    },
+    {
+      "timestamp_utc": "2027-01-02T08:33:30.544935+00:00",
+      "slot": 2,
+      "archetype_id": 2,
+      "archetype_name": "Warrior Mindset Rules",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "21d370012758708b",
+      "headline": "Protect your peace by saying no.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "3073011999736112"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T08:34:04.661673+00:00",
+      "slot": 2,
+      "archetype_id": 38,
+      "archetype_name": "5 Signs You Are Leveling Up",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "437ce4600a9b33e0",
+      "headline": "Silence feels better than explaining yourself to people who refuse to understand.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "3013126389063357"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T08:34:38.638562+00:00",
+      "slot": 2,
+      "archetype_id": 39,
+      "archetype_name": "Detach From Outcomes, Attach to Effort",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "63d9fa2355b5e85e",
+      "headline": "Control the effort, let go of the result.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "1502076931273771"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T08:35:13.597421+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "combinatorial_carousel",
+      "content_hash": "0a93243ab2ab54b5",
+      "headline": "Never mistake temporary applause for people ready to stay kind with clear eyes while waiting for you",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "2243814566539673"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T08:35:48.906790+00:00",
+      "slot": 2,
+      "archetype_id": 10,
+      "archetype_name": "Stoic Emotional Control",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "2c8686edfdb75be0",
+      "headline": "Not every storm deserves your rain.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "30093944483557349"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T08:36:22.696634+00:00",
+      "slot": 2,
+      "archetype_id": 25,
+      "archetype_name": "Master Your Anger, Master Your Fate",
+      "post_type": "carousel",
+      "source": "llm_live",
+      "content_hash": "a087fad9f120235c",
+      "headline": "Anger is the poison you drink hoping someone else dies.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1728404612264659"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -12888,6 +12996,7 @@
     "2027-01-01:s2",
     "2027-01-01:s3",
     "2027-01-02:s4",
-    "2027-01-02:s1"
+    "2027-01-02:s1",
+    "2027-01-02:s2"
   ]
 }
