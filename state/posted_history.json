@@ -701,7 +701,13 @@
     "47aa20e132f0b93d",
     "cc02967b66e7b4b5",
     "8089e67ef227bf70",
-    "41ae010492867199"
+    "41ae010492867199",
+    "7a8b41797c07d2c2",
+    "bac9814eb4b02b89",
+    "c3dae0812572c96c",
+    "1d504011b1102210",
+    "fbfda8275a223c2c",
+    "b35c93828062299e"
   ],
   "posts": [
     {
@@ -12637,6 +12643,108 @@
           "id": "1741488627570259"
         }
       }
+    },
+    {
+      "timestamp_utc": "2027-01-02T04:32:13.404268+00:00",
+      "slot": 1,
+      "archetype_id": 5,
+      "archetype_name": "Eagle Vision — Fly Solo",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "7a8b41797c07d2c2",
+      "headline": "Sometimes the bravest thing is learning how to walk forward quietly without losing your warmth.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1425924360607118",
+        "result": {
+          "id": "1824128265343949"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T04:32:47.624695+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "bac9814eb4b02b89",
+      "headline": "Stop shrinking your honest heart around people afraid to dig deeper beneath doubt while waiting for ",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1506353209232244",
+        "result": {
+          "id": "1718099809865006"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T04:33:21.189809+00:00",
+      "slot": 1,
+      "archetype_id": 8,
+      "archetype_name": "Sunk Cost Trap — Walk Away",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "c3dae0812572c96c",
+      "headline": "Walking away is not giving up. It is knowing your worth.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1443084575557354",
+        "result": {
+          "id": "2420549892104310"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T04:33:55.783920+00:00",
+      "slot": 1,
+      "archetype_id": 6,
+      "archetype_name": "Hard Truths Every Man Learns Late",
+      "post_type": "single",
+      "source": "combinatorial_single",
+      "content_hash": "1d504011b1102210",
+      "headline": "Your past was only a hard lesson teaching you to keep rowing through the fog and keep building silen",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1375804475626072",
+        "result": {
+          "id": "1491980936404043"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T04:34:30.852855+00:00",
+      "slot": 1,
+      "archetype_id": 37,
+      "archetype_name": "They Doubted You — Let Them Watch",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "fbfda8275a223c2c",
+      "headline": "Let them doubt. Your results will speak.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "1423121790882352",
+        "result": {
+          "id": "1186290387516322"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T04:35:05.028541+00:00",
+      "slot": 1,
+      "archetype_id": 40,
+      "archetype_name": "Never Shrink to Make Others Comfortable",
+      "post_type": "single",
+      "source": "llm_live",
+      "content_hash": "b35c93828062299e",
+      "headline": "Never shrink your light to keep them comfortable.",
+      "remote_result": {
+        "action": "FACEBOOK_CREATE_VIDEO_POST",
+        "page_id": "237094056146383",
+        "result": {
+          "id": "1474699704746594"
+        }
+      }
     }
   ],
   "slot_days": [
@@ -12779,6 +12887,7 @@
     "2027-01-01:s1",
     "2027-01-01:s2",
     "2027-01-01:s3",
-    "2027-01-02:s4"
+    "2027-01-02:s4",
+    "2027-01-02:s1"
   ]
 }
